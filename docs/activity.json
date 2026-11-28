@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-28T10:24:25.905638+00:00",
+  "updated_at": "2026-11-28T18:56:00.700699+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -700,7 +700,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-11-28T10:24:11.453052+00:00",
+      "checked_at": "2026-11-28T18:55:31.618531+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -711,7 +711,18 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-11-28T10:24:23.997724+00:00",
+      "checked_at": "2026-11-28T18:55:45.570666+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-11-29": {
+      "state": "indexed",
+      "checked_at": "2026-11-28T18:55:59.139309+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -722,7 +733,605 @@
     }
   },
   "days": {
-    "2026-11-28": [],
+    "2026-11-29": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "03:11",
+        "at": "2026-11-29T03:11:31+09:00",
+        "title": "feat(frontend): 공개 문서(/docs) 빌드 시 프리렌더",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/202",
+        "number": 202,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/202/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "03:11",
+        "at": "2026-11-29T03:11:30+09:00",
+        "title": "feat(frontend): 공개 문서(/docs) 빌드 시 프리렌더 (#202)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ff5e70ce65087fa05ee1a510224f3a2d734ccabe",
+        "sha": "ff5e70ce6508",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "02:55",
+        "at": "2026-11-29T02:55:13+09:00",
+        "title": "chore(frontend): 시각 회귀 검사가 안티에일리어싱 차이로 흔들리지 않게 수정 (#201)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/011b9a2cba272bb1ff9b3f4e43db8ef0ed6acc72",
+        "sha": "011b9a2cba27",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "02:55",
+        "at": "2026-11-29T02:55:13+09:00",
+        "title": "chore(frontend): 시각 회귀 검사가 안티에일리어싱 차이로 흔들리지 않게 수정",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/201",
+        "number": 201,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/201/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "02:18",
+        "at": "2026-11-29T02:18:43+09:00",
+        "title": "feat(frontend): 접근성 - 모달 포커스 복귀, 화면 이동 포커스, 움직임 줄이기",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/200",
+        "number": 200,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/200/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "02:18",
+        "at": "2026-11-29T02:18:42+09:00",
+        "title": "feat(frontend): 접근성 - 모달 포커스 복귀, 화면 이동 포커스, 움직임 줄이기 (#200)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f8822977df0774e0d8e4acec355983c1d2673e3b",
+        "sha": "f8822977df07",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "02:13",
+        "at": "2026-11-29T02:13:31+09:00",
+        "title": "refactor(frontend): 다른 slice·segment를 공개 API로 import (FSD 위반 127→99건)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/199",
+        "number": 199,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/199/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "02:13",
+        "at": "2026-11-29T02:13:30+09:00",
+        "title": "refactor(frontend): 다른 slice·segment를 공개 API로 import (FSD 위반 127→99건) (#199)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/184bb24d9bef7966679f018522cc3f235d3f2063",
+        "sha": "184bb24d9bef",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:48",
+        "at": "2026-11-29T01:48:30+09:00",
+        "title": "refactor(frontend): DemoAppOverviewPage를 화면·구역별로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/198",
+        "number": 198,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/198/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:48",
+        "at": "2026-11-29T01:48:29+09:00",
+        "title": "refactor(frontend): DemoAppOverviewPage를 화면·구역별로 분리 (#198)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fd54e44accc87314b29a273aca115cdb862665b4",
+        "sha": "fd54e44accc8",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:42",
+        "at": "2026-11-29T01:42:57+09:00",
+        "title": "refactor(frontend): AdminInfrastructurePage를 구역별 컴포넌트로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/197",
+        "number": 197,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/197/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:42",
+        "at": "2026-11-29T01:42:56+09:00",
+        "title": "refactor(frontend): AdminInfrastructurePage를 구역별 컴포넌트로 분리 (#197)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7bef0d5166987368025d25c3da1a8bff29f585fa",
+        "sha": "7bef0d516698",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:22",
+        "at": "2026-11-29T01:22:32+09:00",
+        "title": "chore(frontend): e2e가 다른 작업 트리의 서버를 재사용하지 않게 수정",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/196",
+        "number": 196,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/196/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:22",
+        "at": "2026-11-29T01:22:31+09:00",
+        "title": "chore(frontend): e2e가 다른 작업 트리의 서버를 재사용하지 않게 수정 (#196)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0c9b264cadeaa584df3490455503704f34dff147",
+        "sha": "0c9b264cadea",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:18",
+        "at": "2026-11-29T01:18:30+09:00",
+        "title": "refactor(frontend): VMNetworkPage를 구역별 컴포넌트로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/195",
+        "number": 195,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/195/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:18",
+        "at": "2026-11-29T01:18:29+09:00",
+        "title": "refactor(frontend): VMNetworkPage를 구역별 컴포넌트로 분리 (#195)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/875f5b379d581e1f9d86ea66a566a4b2aa89e354",
+        "sha": "875f5b379d58",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:14",
+        "at": "2026-11-29T01:14:03+09:00",
+        "title": "refactor(frontend): PersonalResourcesPage를 구역별 컴포넌트로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/194",
+        "number": 194,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/194/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:14",
+        "at": "2026-11-29T01:14:02+09:00",
+        "title": "refactor(frontend): PersonalResourcesPage를 구역별 컴포넌트로 분리 (#194)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/21b197911172dc5ac83ab19e54dfa15a1076dda2",
+        "sha": "21b197911172",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "01:08",
+        "at": "2026-11-29T01:08:12+09:00",
+        "title": "refactor(frontend): TeamsHomePage를 구역별 컴포넌트로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/193",
+        "number": 193,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/193/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "01:08",
+        "at": "2026-11-29T01:08:11+09:00",
+        "title": "refactor(frontend): TeamsHomePage를 구역별 컴포넌트로 분리 (#193)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a00938269ac37327c17c1db4097bd39f5df9f3e0",
+        "sha": "a00938269ac3",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "00:58",
+        "at": "2026-11-29T00:58:35+09:00",
+        "title": "refactor(frontend): DemoServicePage를 탭별 컴포넌트로 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/192",
+        "number": 192,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/192/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "00:58",
+        "at": "2026-11-29T00:58:34+09:00",
+        "title": "refactor(frontend): DemoServicePage를 탭별 컴포넌트로 분리 (#192)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/31f6b82461eddf56b86d00b4cf88341e73a61e39",
+        "sha": "31f6b82461ed",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "00:54",
+        "at": "2026-11-29T00:54:04+09:00",
+        "title": "chore(frontend): CI에 시각 회귀 검사(base 브랜치와 픽셀 비교) 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/191",
+        "number": 191,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/191/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "00:54",
+        "at": "2026-11-29T00:54:03+09:00",
+        "title": "chore(frontend): CI에 시각 회귀 검사(base 브랜치와 픽셀 비교) 추가 (#191)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/860fb6a81a37d27103c7e6145843b541daf434d6",
+        "sha": "860fb6a81a37",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "00:35",
+        "at": "2026-11-29T00:35:10+09:00",
+        "title": "refactor(frontend): 페이지마다 다시 정의하던 글자·레이아웃 스타일을 공통 컴포넌트로 통일",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/190",
+        "number": 190,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/190/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "00:35",
+        "at": "2026-11-29T00:35:09+09:00",
+        "title": "refactor(frontend): 페이지마다 다시 정의하던 글자·레이아웃 스타일을 공통 컴포넌트로 통일 (#190)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7aa674162dc54b193fc066851d7dc93924c051e3",
+        "sha": "7aa674162dc5",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "00:24",
+        "at": "2026-11-29T00:24:29+09:00",
+        "title": "perf(frontend): VM 화면 lazy 로딩과 라우트 Suspense 반복 제거",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/189",
+        "number": 189,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/189/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "00:24",
+        "at": "2026-11-29T00:24:28+09:00",
+        "title": "perf(frontend): VM 화면 lazy 로딩과 라우트 Suspense 반복 제거 (#189)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b8f825cba589ea312f2dd88c0d34b1ad6a62067d",
+        "sha": "b8f825cba589",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-29",
+        "time": "00:09",
+        "at": "2026-11-29T00:09:58+09:00",
+        "title": "chore(frontend): 리팩터링 안전장치(린트·FSD 래칫·전체 화면 e2e·CI) 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/188",
+        "number": 188,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/188/commits",
+        "events": [
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-29",
+        "time": "00:09",
+        "at": "2026-11-29T00:09:57+09:00",
+        "title": "chore(frontend): 리팩터링 안전장치(린트·FSD 래칫·전체 화면 e2e·CI) 추가 (#188)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ffc6809889658c879195da09f8bc3ae11c234355",
+        "sha": "ffc680988965",
+        "source": "commit-search"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-11-28",
+        "time": "23:57",
+        "at": "2026-11-28T23:57:09+09:00",
+        "title": "chore(frontend): 리팩터링 안전장치(린트·FSD 래칫·전체 화면 e2e·CI) 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/188",
+        "number": 188,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/188/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-28",
+        "time": "23:41",
+        "at": "2026-11-28T23:41:55+09:00",
+        "title": "perf(frontend): 폰트 중복 로딩 제거와 SEO·GEO 기본 설정",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/187",
+        "number": 187,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/187/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-28",
+        "time": "23:41",
+        "at": "2026-11-28T23:41:54+09:00",
+        "title": "perf(frontend): 폰트 중복 로딩 제거와 SEO·GEO 기본 설정 (#187)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/90887731f19631dd5ec036437d5e97d1a8f2cf57",
+        "sha": "90887731f196",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-28",
+        "time": "23:37",
+        "at": "2026-11-28T23:37:05+09:00",
+        "title": "fix(frontend): 탭 간 목데이터 동기화가 체험 공간(v2) 키를 놓치던 문제",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/186",
+        "number": 186,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/186/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-28",
+        "time": "23:37",
+        "at": "2026-11-28T23:37:04+09:00",
+        "title": "fix(frontend): 탭 간 목데이터 동기화가 체험 공간(v2) 키를 놓치던 문제 (#186)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/60c79bb1bd477a2d31e5e1f8e2265ce0860a7378",
+        "sha": "60c79bb1bd47",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-28",
+        "time": "23:36",
+        "at": "2026-11-28T23:36:11+09:00",
+        "title": "refactor(frontend): API 레이어 안정화와 테스트 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/185",
+        "number": 185,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/185/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-28",
+        "time": "23:36",
+        "at": "2026-11-28T23:36:10+09:00",
+        "title": "refactor(frontend): API 레이어 안정화와 테스트 추가 (#185)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0c15fbc912cfd2f4314c40959e383398684d9518",
+        "sha": "0c15fbc912cf",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-28",
+        "time": "23:22",
+        "at": "2026-11-28T23:22:27+09:00",
+        "title": "refactor(frontend): 타이포그래피 font 선언을 공통 헬퍼로 통일",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/184",
+        "number": 184,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/184/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-28",
+        "time": "23:22",
+        "at": "2026-11-28T23:22:26+09:00",
+        "title": "refactor(frontend): 타이포그래피 font 선언을 공통 헬퍼로 통일 (#184)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2daae8e8b0b36201fccd0d9b73a18385f5cb9500",
+        "sha": "2daae8e8b0b3",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-28",
+        "time": "22:02",
+        "at": "2026-11-28T22:02:19+09:00",
+        "title": "refactor(frontend): 프론트에서 직접 돌리던 VM·Serverless·DB 실행 제거",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/183",
+        "number": 183,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/183/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-28",
+        "time": "22:02",
+        "at": "2026-11-28T22:02:18+09:00",
+        "title": "refactor(frontend): 프론트에서 직접 돌리던 VM·Serverless·DB 실행 제거 (#183)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0c3ab8570e6874d1067480ac72b82c01afa797aa",
+        "sha": "0c3ab8570e68",
+        "source": "commit-search"
+      }
+    ],
     "2026-11-27": [],
     "2026-11-26": [
       {
