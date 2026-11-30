@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T01:42:34.285024+00:00",
+  "updated_at": "2026-11-30T08:18:34.808352+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -709,37 +709,86 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-11-30T01:42:09.057145+00:00",
+      "checked_at": "2026-11-30T08:18:05.817873+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-11-30T01:42:22.399360+00:00",
+      "checked_at": "2026-11-30T08:18:19.459253+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-11-30T01:42:34.284963+00:00",
+      "checked_at": "2026-11-30T08:18:32.907023+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
-    "2026-11-30": [],
+    "2026-11-30": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-11-30",
+        "time": "17:17",
+        "at": "2026-11-30T17:17:36+09:00",
+        "title": "feat(assessment): 수행평가 문제별 배점과 학생별 수동 점수 입력 추가",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/pull/116",
+        "number": 116,
+        "status": "open",
+        "commits_url": "https://github.com/gsmoj/gsmoj/pull/116/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-30",
+        "time": "16:55",
+        "at": "2026-11-30T16:55:24+09:00",
+        "title": "Merge pull request #114 from gsmoj/feat/assessment-score-release",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/commit/8e57b3b372ba3032a4df067b67c1ea3767f97885",
+        "sha": "8e57b3b372ba",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-30",
+        "time": "16:55",
+        "at": "2026-11-30T16:55:24+09:00",
+        "title": "feat(assessment): 수행평가 점수 공개 기능 추가 및 비공개 문제 안내 화면 정리",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/pull/114",
+        "number": 114,
+        "status": "merged",
+        "commits_url": "https://github.com/gsmoj/gsmoj/pull/114/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-11-29": [
       {
         "kind": "pr",
