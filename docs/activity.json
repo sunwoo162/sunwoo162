@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T08:18:34.808352+00:00",
+  "updated_at": "2026-11-30T22:30:52.209098+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -720,7 +720,7 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-11-30T08:18:19.459253+00:00",
+      "checked_at": "2026-11-30T22:30:23.692243+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -731,7 +731,18 @@
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-11-30T08:18:32.907023+00:00",
+      "checked_at": "2026-11-30T22:30:37.127972+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-01": {
+      "state": "indexed",
+      "checked_at": "2026-11-30T22:30:50.397322+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -742,21 +753,35 @@
     }
   },
   "days": {
+    "2026-12-01": [],
     "2026-11-30": [
       {
-        "kind": "pr",
-        "event": "opened",
+        "kind": "commit",
+        "event": "committed",
         "date": "2026-11-30",
-        "time": "17:17",
-        "at": "2026-11-30T17:17:36+09:00",
+        "time": "17:20",
+        "at": "2026-11-30T17:20:57+09:00",
+        "title": "Merge pull request #116 from gsmoj/feat/assessment-points",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/commit/cba993bdcf34fbba9adc2cdbceedc46efb40a737",
+        "sha": "cba993bdcf34",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-11-30",
+        "time": "17:20",
+        "at": "2026-11-30T17:20:57+09:00",
         "title": "feat(assessment): 수행평가 문제별 배점과 학생별 수동 점수 입력 추가",
         "repo": "gsmoj/gsmoj",
         "url": "https://github.com/gsmoj/gsmoj/pull/116",
         "number": 116,
-        "status": "open",
+        "status": "merged",
         "commits_url": "https://github.com/gsmoj/gsmoj/pull/116/commits",
         "events": [
-          "opened"
+          "opened",
+          "merged"
         ]
       },
       {
