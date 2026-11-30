@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-11-30T00:11:11.891069+00:00",
+  "updated_at": "2026-11-30T01:42:34.285024+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -529,7 +529,7 @@
     },
     "2026-11-10": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:49:47.402326+00:00",
+      "checked_at": "2026-11-30T01:37:53.244918+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -539,7 +539,7 @@
     },
     "2026-11-11": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:50:02.468296+00:00",
+      "checked_at": "2026-11-30T01:38:07.808346+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -549,7 +549,7 @@
     },
     "2026-11-12": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:50:18.291568+00:00",
+      "checked_at": "2026-11-30T01:38:22.945261+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -559,7 +559,7 @@
     },
     "2026-11-13": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:50:33.285959+00:00",
+      "checked_at": "2026-11-30T01:38:37.501142+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -569,7 +569,7 @@
     },
     "2026-11-14": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:50:48.177623+00:00",
+      "checked_at": "2026-11-30T01:38:51.784455+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -579,7 +579,7 @@
     },
     "2026-11-15": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:51:14.811539+00:00",
+      "checked_at": "2026-11-30T01:39:17.382688+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -589,7 +589,7 @@
     },
     "2026-11-16": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:51:30.446084+00:00",
+      "checked_at": "2026-11-30T01:39:32.631805+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -599,7 +599,7 @@
     },
     "2026-11-17": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:51:44.928658+00:00",
+      "checked_at": "2026-11-30T01:39:46.970658+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -609,7 +609,7 @@
     },
     "2026-11-18": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:51:59.767935+00:00",
+      "checked_at": "2026-11-30T01:40:01.172130+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -619,7 +619,7 @@
     },
     "2026-11-19": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:52:13.855085+00:00",
+      "checked_at": "2026-11-30T01:40:15.290211+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -629,7 +629,7 @@
     },
     "2026-11-20": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:52:27.078239+00:00",
+      "checked_at": "2026-11-30T01:40:28.344552+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -639,7 +639,7 @@
     },
     "2026-11-21": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:52:39.961206+00:00",
+      "checked_at": "2026-11-30T01:40:40.870338+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -649,7 +649,7 @@
     },
     "2026-11-22": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:52:52.738142+00:00",
+      "checked_at": "2026-11-30T01:40:53.463199+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -659,7 +659,7 @@
     },
     "2026-11-23": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:53:04.904337+00:00",
+      "checked_at": "2026-11-30T01:41:05.485380+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -669,7 +669,7 @@
     },
     "2026-11-24": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:53:17.157719+00:00",
+      "checked_at": "2026-11-30T01:41:17.741493+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -679,7 +679,7 @@
     },
     "2026-11-25": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:53:30.094285+00:00",
+      "checked_at": "2026-11-30T01:41:29.825988+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-11-29T00:53:43.128433+00:00",
+      "checked_at": "2026-11-30T01:41:42.595492+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,47 +699,43 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-11-29T08:44:19.726197+00:00",
+      "checked_at": "2026-11-30T01:41:55.400891+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-11-30T00:10:43.404452+00:00",
+      "checked_at": "2026-11-30T01:42:09.057145+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-11-30T00:10:57.560078+00:00",
+      "checked_at": "2026-11-30T01:42:22.399360+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-11-30T00:11:09.834089+00:00",
+      "checked_at": "2026-11-30T01:42:34.284963+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
@@ -2008,8 +2004,8 @@
         "at": "2026-11-17T20:28:05+09:00",
         "title": "feat(frontend): Database를 브라우저 SQLite로 실제 실행 (#181)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f6c1ac8db25c950bd50487fdecfe8834ae8d85d3",
-        "sha": "f6c1ac8db25c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/39c24b224d5b2001e8085863b9f8cf8ce983d251",
+        "sha": "39c24b224d5b",
         "source": "commit-search"
       },
       {
@@ -2037,8 +2033,8 @@
         "at": "2026-11-17T20:26:57+09:00",
         "title": "feat(frontend): Serverless 함수를 Web Worker에서 실제로 실행 (#180)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/afc66d111ae5b1138f9d9ed5904011a6e44ca11b",
-        "sha": "afc66d111ae5",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/623b6ecc28947ec95a190bb790db0b7db25fac0f",
+        "sha": "623b6ecc2894",
         "source": "commit-search"
       },
       {
@@ -2049,8 +2045,8 @@
         "at": "2026-11-17T19:55:53+09:00",
         "title": "feat(frontend): 준비된 VM 9대를 용도별로 고정 (#179)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b60e4fdfdceae59a6e7deb486e8c638e83b468af",
-        "sha": "b60e4fdfdcea",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9dd3f277393639556e905fe49331b8dbd764d983",
+        "sha": "9dd3f2773936",
         "source": "commit-search"
       },
       {
@@ -2112,8 +2108,8 @@
         "at": "2026-11-17T19:36:52+09:00",
         "title": "일반 사이트에서 VM 생성 바로 사용 (#177)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/89df1716119758edff43cb5d5c0a69a1c46103e2",
-        "sha": "89df17161197",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7117d8de1309fa0ef1d2727d6213c4a291c4d346",
+        "sha": "7117d8de1309",
         "source": "commit-search"
       },
       {
@@ -2158,8 +2154,8 @@
         "at": "2026-11-17T18:34:38+09:00",
         "title": "feat(frontend): 사용자 입력 기반 체험 환경과 VM SSH 배정",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/98506ae823f1b4fe86f9a027475f2884a7e4e9bc",
-        "sha": "98506ae823f1",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8d5fc90e6075c0319e649c522efb92c1daafe9fd",
+        "sha": "8d5fc90e6075",
         "source": "commit-search"
       },
       {
@@ -2204,8 +2200,8 @@
         "at": "2026-11-17T16:10:31+09:00",
         "title": "fix: unblock develop Vercel build (#173)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8d98e6d92ad6c0f3635acf27e70a09d44d8dd0e0",
-        "sha": "8d98e6d92ad6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a8de9275fd37b5c7f4efe81a31b172d4014b27d6",
+        "sha": "a8de9275fd37",
         "source": "commit-search"
       },
       {
@@ -2267,8 +2263,8 @@
         "at": "2026-11-17T15:18:37+09:00",
         "title": "fix(frontend): VM 목데이터 상호작용 QA 수정 (#171)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e68c0b74bcee0caa4918bb638a5156e2befab726",
-        "sha": "e68c0b74bcee",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/070772773510c2fbd0519d6520d16349c574ec15",
+        "sha": "070772773510",
         "source": "commit-search"
       },
       {
@@ -2296,8 +2292,8 @@
         "at": "2026-11-17T15:16:05+09:00",
         "title": "feat(frontend): 로컬 개발·미리보기에서 /api를 V2 백엔드로 프록시 (#170)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/31110182aadd4ad3496fa319b357b27ba73aed13",
-        "sha": "31110182aadd",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/53fa987cf76117f489185eb39adc0779b38cab23",
+        "sha": "53fa987cf761",
         "source": "commit-search"
       },
       {
@@ -2308,8 +2304,8 @@
         "at": "2026-11-17T14:20:07+09:00",
         "title": "fix(frontend): 인증·팀·알림 API를 서버 main 계약에 맞춤 (#168)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cdda12067f946bd84ee08111bd3d980046817ffb",
-        "sha": "cdda12067f94",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/19015d961fcf06f55196b2c5e0bbe06efae4b764",
+        "sha": "19015d961fcf",
         "source": "commit-search"
       },
       {
@@ -2354,8 +2350,8 @@
         "at": "2026-11-17T14:17:43+09:00",
         "title": "fix(frontend): DB·앱·관리자 자원 API 계약을 서버 main에 맞춤 (#167)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6197d7ff1fa32db7fe9804e8ca8217772de9fefe",
-        "sha": "6197d7ff1fa3",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/64577aab0b7403986142f1b9a41d634ea413a17c",
+        "sha": "64577aab0b74",
         "source": "commit-search"
       },
       {
@@ -2383,8 +2379,8 @@
         "at": "2026-11-17T14:13:58+09:00",
         "title": "feat(frontend): 401 응답 시 토큰을 한 번 갱신하고 요청 재시도 (#166)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/124814ea556f23e2f76834dae0bf6e9bbcd411f9",
-        "sha": "124814ea556f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d758cd9dea96e759b2e878e79030b4120b3dcd9e",
+        "sha": "d758cd9dea96",
         "source": "commit-search"
       }
     ],
@@ -2559,8 +2555,8 @@
         "at": "2026-11-16T11:15:40+09:00",
         "title": "fix(frontend): 첫 접속 시 로그인 화면 표시 (#165)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/de56667ffdc2557d5f6751275173179e60db118c",
-        "sha": "de56667ffdc2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/66049003dcf21d85c6edee002fad82f0dc41ce85",
+        "sha": "66049003dcf2",
         "source": "commit-search"
       },
       {
@@ -2588,8 +2584,8 @@
         "at": "2026-11-16T09:08:28+09:00",
         "title": "fix(frontend): 검색·알림 팝오버 위치를 트리거에 정렬 (#164)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/40c499387182e850b653ea259891a47fb62c2c97",
-        "sha": "40c499387182",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a79ae512c1468189dba5ba452a9b77d9b03bc485",
+        "sha": "a79ae512c146",
         "source": "commit-search"
       },
       {
@@ -2633,8 +2629,8 @@
         "at": "2026-11-16T07:55:49+09:00",
         "title": "fix(frontend): 로그인·역할 선택 로고와 여백을 창 높이에 비례하게 조정 (#162)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/4bc169e038f577eacd19544d799a3c88f67a7e83",
-        "sha": "4bc169e038f5",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/22af03a0f0eaee092d1216a8e189a282387f7a5a",
+        "sha": "22af03a0f0ea",
         "source": "commit-search"
       },
       {
@@ -2662,8 +2658,8 @@
         "at": "2026-11-16T06:04:11+09:00",
         "title": "fix(frontend): 로딩 카드 배경·페이지 번호 생략·관리자 데모 이름 보완 (#161)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7df04ed9e9893c2f4e0ad46064ee5cd226668997",
-        "sha": "7df04ed9e989",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/3d9c100e99d0e3a7e2c083a8efed4619ad4bd06c",
+        "sha": "3d9c100e99d0",
         "source": "commit-search"
       },
       {
@@ -2674,8 +2670,8 @@
         "at": "2026-11-16T06:00:08+09:00",
         "title": "fix(frontend): Apps 화면을 Figma 배너·카드·폼 구성에 맞춤 (#158)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a8e3ec570da6cfa8725d2bb037f4c77553cec69e",
-        "sha": "a8e3ec570da6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/516c29d19cb638476c4d206f9603d899da775db4",
+        "sha": "516c29d19cb6",
         "source": "commit-search"
       },
       {
@@ -2703,8 +2699,8 @@
         "at": "2026-11-16T05:57:49+09:00",
         "title": "fix(frontend): Database 화면을 Figma 시안과 맞춤 (#160)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/29fdd2355d7a81e42a8662e7520f6a6409ebe7ce",
-        "sha": "29fdd2355d7a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/21fe981f5be619698f686674f9af5a78bb444a75",
+        "sha": "21fe981f5be6",
         "source": "commit-search"
       },
       {
@@ -2732,8 +2728,8 @@
         "at": "2026-11-16T05:57:30+09:00",
         "title": "fix(frontend): 팀·관리자 화면을 Figma 시각 기준에 맞춤 (#159)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d69cb20e4b4f8577291e442497e81afa7e6fec5f",
-        "sha": "d69cb20e4b4f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b3ccf875353df4d882b159e47677142b25c19e63",
+        "sha": "b3ccf875353d",
         "source": "commit-search"
       },
       {
@@ -2778,8 +2774,8 @@
         "at": "2026-11-16T05:57:07+09:00",
         "title": "fix(frontend): Serverless 화면 Figma 시각 차이 보완 (#157)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/483cd2b0edf4f3a0e386f8e63065d2632848a515",
-        "sha": "483cd2b0edf4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/20808f628217377300fac1a15365515b74ddd8e0",
+        "sha": "20808f628217",
         "source": "commit-search"
       },
       {
@@ -2807,8 +2803,8 @@
         "at": "2026-11-16T05:56:32+09:00",
         "title": "fix(frontend): 학생 셸·홈·Docs·문의·상태·CLI·계정 설정을 Figma에 맞춤 (#156)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/471260488342f587f9496425ace115da73eb20ff",
-        "sha": "471260488342",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8b64e1ba5667402265063a7b27dccaf7dc088c31",
+        "sha": "8b64e1ba5667",
         "source": "commit-search"
       },
       {
@@ -2836,8 +2832,8 @@
         "at": "2026-11-16T05:39:09+09:00",
         "title": "fix(frontend): VM 화면 Figma 레이아웃·정보 행·배너 맞춤 (#155)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e0343be7d9840d6a46df275722f2931fe15d4ceb",
-        "sha": "e0343be7d984",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/38d3d7234b7be83f219c5a6508c8b7db7e5a9ae1",
+        "sha": "38d3d7234b7b",
         "source": "commit-search"
       },
       {
@@ -2865,8 +2861,8 @@
         "at": "2026-11-16T01:18:28+09:00",
         "title": "fix(frontend): 학생 셸 Figma 통일·문의 여백·데모 이름·첫 방문 진입 보완 (#154)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e331d270822256a7ca011f6f44ee47b91181f8ed",
-        "sha": "e331d2708222",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/32b111a29c31ea024c0cc66e6eff9c64657acfc5",
+        "sha": "32b111a29c31",
         "source": "commit-search"
       },
       {
@@ -2894,8 +2890,8 @@
         "at": "2026-11-16T01:08:26+09:00",
         "title": "fix(frontend): 로그인·역할 선택·초대 수락 화면을 창 높이에 맞춤 (#153)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/306b01f81465cf7970a0381dbb212de7c70d0a6d",
-        "sha": "306b01f81465",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/aabe6d1709305c08e2e039540672fa1421f9b68f",
+        "sha": "aabe6d170930",
         "source": "commit-search"
       },
       {
@@ -2923,8 +2919,8 @@
         "at": "2026-11-16T00:49:39+09:00",
         "title": "fix(frontend): 관리자 전용형 Database 승인 로딩·오류 상태 연결 (#152)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d1c7f9671b1bc7538cd6f1361a0525adf7ee869a",
-        "sha": "d1c7f9671b1b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1341b2b375f39911b5bff1e44e13144a992301a4",
+        "sha": "1341b2b375f3",
         "source": "commit-search"
       },
       {
@@ -2935,8 +2931,8 @@
         "at": "2026-11-16T00:45:12+09:00",
         "title": "feat(frontend): Database 목데이터 상태·로딩·오류 흐름 연결 (#149)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/83f11d42129ffc3e8b7434ea12dd9cff2fee15a1",
-        "sha": "83f11d42129f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/596850dcdcf0aee20d1d3e8b841bdec6c65e8a1a",
+        "sha": "596850dcdcf0",
         "source": "commit-search"
       },
       {
@@ -2981,8 +2977,8 @@
         "at": "2026-11-16T00:44:12+09:00",
         "title": "feat(frontend): 팀·관리자 Figma 상태와 이동 경로 맞춤 (#148)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b9a44524649626ffc1638b7d81a858a4d96847f2",
-        "sha": "b9a445246496",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e6444ae79626f535214501164b568a6d0d49f759",
+        "sha": "e6444ae79626",
         "source": "commit-search"
       },
       {
@@ -2993,8 +2989,8 @@
         "at": "2026-11-16T00:43:54+09:00",
         "title": "feat(frontend): VM Figma 상태·흐름 목데이터 보완 (#151)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/43f797d4f3ce809a52475bfad5315013bf252f96",
-        "sha": "43f797d4f3ce",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2ed496ec71a5b45c8a7ace8936683f1b2d9d79e8",
+        "sha": "2ed496ec71a5",
         "source": "commit-search"
       },
       {
@@ -3039,8 +3035,8 @@
         "at": "2026-11-16T00:43:04+09:00",
         "title": "feat(frontend): Serverless Figma 상태·흐름 목데이터 연결 (#150)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ffb433530a7f28275818343150921c81ed426f52",
-        "sha": "ffb433530a7f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/496fbd926990d1da6b08178553b3c834c8b0d351",
+        "sha": "496fbd926990",
         "source": "commit-search"
       },
       {
@@ -3068,8 +3064,8 @@
         "at": "2026-11-16T00:33:53+09:00",
         "title": "feat(frontend): 홈·셸·Docs·CLI Figma 상태와 공통 예외 화면 연결 (#147)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f96f7988c098b4b30c91b85131ea490e380d7464",
-        "sha": "f96f7988c098",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6a55c3d002145d00a973260a6949d372c959355c",
+        "sha": "6a55c3d00214",
         "source": "commit-search"
       },
       {
@@ -3097,8 +3093,8 @@
         "at": "2026-11-16T00:26:41+09:00",
         "title": "feat(frontend): Apps·계정 설정 목데이터 로딩·오류 상태 연결 (#146)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/781dc44f36560c2820d52de5612f2b060df73f30",
-        "sha": "781dc44f3656",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/59e62ec9edb81cc7be335bbad96ec34d0155c99c",
+        "sha": "59e62ec9edb8",
         "source": "commit-search"
       },
       {
@@ -3126,8 +3122,8 @@
         "at": "2026-11-16T00:05:46+09:00",
         "title": "feat(frontend): 목데이터 로딩·오류 상태 시뮬레이션 기반 추가 (#145)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/67938503405aa4c0fdf1246dbf2bb19f63a05c3f",
-        "sha": "67938503405a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e484033b360f2fe0bb1545ca6e04d6b529e3b60e",
+        "sha": "e484033b360f",
         "source": "commit-search"
       }
     ],
@@ -3157,8 +3153,8 @@
         "at": "2026-11-15T23:52:23+09:00",
         "title": "feat(frontend): 계정·Docs·상태·Serverless·팀 목데이터 흐름 연결 (#144)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/73a35a0be103324c26da8efed1a20000f2569f20",
-        "sha": "73a35a0be103",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/db71c55a196e7c5b5f45f29974bde5936a41abf1",
+        "sha": "db71c55a196e",
         "source": "commit-search"
       },
       {
@@ -3186,8 +3182,8 @@
         "at": "2026-11-15T23:50:58+09:00",
         "title": "feat(frontend): 운영 목데이터 VM·CLI 흐름 연결 (#143)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fecb6d29a75266262e713529b2e47c831530a4af",
-        "sha": "fecb6d29a752",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/95495223ddc4bd87e5c9d858b65b1dfc5d81d522",
+        "sha": "95495223ddc4",
         "source": "commit-search"
       },
       {
@@ -3215,8 +3211,8 @@
         "at": "2026-11-15T23:47:42+09:00",
         "title": "fix(frontend): 운영 목데이터에서 Apps 흐름 연결 (#142)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cc72e2e4a307bf6451448489bda696e1fcbccc0b",
-        "sha": "cc72e2e4a307",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9d4bb68ee68720804f2a17a08f56ebbaee164905",
+        "sha": "9d4bb68ee687",
         "source": "commit-search"
       },
       {
@@ -3244,8 +3240,8 @@
         "at": "2026-11-15T23:17:48+09:00",
         "title": "feat(frontend): 배포 목데이터 모드 연결 (#140)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a19ec2efd0ad7a0328f856bb4f6bc6ef853d7de9",
-        "sha": "a19ec2efd0ad",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/11e0a8becbc3fd596cee1df10f432b254a4cd2e8",
+        "sha": "11e0a8becbc3",
         "source": "commit-search"
       },
       {
@@ -3273,8 +3269,8 @@
         "at": "2026-11-15T23:14:14+09:00",
         "title": "feat(frontend): Database·문의·관리자 목데이터 흐름 연결 (#141)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1ba780ea462ffee396ed288ed8099b42cc7530ab",
-        "sha": "1ba780ea462f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e8a68c7b581216c60feaa3ba54ed16650e2d2643",
+        "sha": "e8a68c7b5812",
         "source": "commit-search"
       },
       {
@@ -3302,8 +3298,8 @@
         "at": "2026-11-15T22:33:49+09:00",
         "title": "fix(frontend): Serverless 생성·테스트 흐름 보완 (#136)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6b7d00aaf5f720ded033da8ca5ffbde462af74d2",
-        "sha": "6b7d00aaf5f7",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/293fc899e27e82f0def9d8b56b0f97f220a76119",
+        "sha": "293fc899e27e",
         "source": "commit-search"
       },
       {
@@ -3314,8 +3310,8 @@
         "at": "2026-11-15T22:30:48+09:00",
         "title": "fix(frontend): CLI 승인 화면 모바일 헤더 대응 (#139)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0226f9f7056370d786d817b63866afdeb092cef0",
-        "sha": "0226f9f70563",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/20ebe13e36e42605312b81f946864314911a4eba",
+        "sha": "20ebe13e36e4",
         "source": "commit-search"
       },
       {
@@ -3343,8 +3339,8 @@
         "at": "2026-11-15T22:27:13+09:00",
         "title": "fix(frontend): 상태 페이지 운영 데이터 정확성 개선 (#138)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cc2799b8070a8760e51690a11287ea45ab19c0f7",
-        "sha": "cc2799b8070a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b7cf15eb1dfc11752c687e9328641e38af37a585",
+        "sha": "b7cf15eb1dfc",
         "source": "commit-search"
       },
       {
@@ -3389,8 +3385,8 @@
         "at": "2026-11-15T22:26:49+09:00",
         "title": "fix(frontend): Docs 안내 문구를 Figma 기준으로 정렬 (#137)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f32b126618843f268700ea127799948180d7a313",
-        "sha": "f32b12661884",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dc83fdd77e1aabbcc5759196c07dd692c13aa222",
+        "sha": "dc83fdd77e1a",
         "source": "commit-search"
       },
       {
@@ -3418,8 +3414,8 @@
         "at": "2026-11-15T22:18:45+09:00",
         "title": "fix(frontend): Apps 화면 모바일 레이아웃 수정 (#121)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/4181eb73dcacfb62c3b9ae7a4b267de63c787410",
-        "sha": "4181eb73dcac",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/13a7b903cbd33970b37f4b979657b02ea27ea88d",
+        "sha": "13a7b903cbd3",
         "source": "commit-search"
       },
       {
@@ -3430,8 +3426,8 @@
         "at": "2026-11-15T22:18:18+09:00",
         "title": "fix(frontend): 첫 방문 Serverless 흐름 초기화 및 완료 처리 (#133)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/45c8d63aff7a820498d1464e98aa13cd94e55cb4",
-        "sha": "45c8d63aff7a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dc6b5fc0827c6589b7adecf6e86e5fc50710da78",
+        "sha": "dc6b5fc0827c",
         "source": "commit-search"
       },
       {
@@ -3459,8 +3455,8 @@
         "at": "2026-11-15T22:17:41+09:00",
         "title": "fix(frontend): Apps 데모 화면 모바일 레이아웃 보완 (#135)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e6b6b02034bd5a06741646286d24855ea1f5c6f7",
-        "sha": "e6b6b02034bd",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/4f00ddb887dff3dcdb497c8dc323dc5f919e673e",
+        "sha": "4f00ddb887df",
         "source": "commit-search"
       },
       {
@@ -3505,8 +3501,8 @@
         "at": "2026-11-15T22:16:11+09:00",
         "title": "fix(frontend): 로그인 오류 모달 오버레이 투명도 수정 (#134)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/4e5fd10d55f40cca182b14c0963dab027872f4bd",
-        "sha": "4e5fd10d55f4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2f0074fc6a09327e183a369cf81e25ae1943a73e",
+        "sha": "2f0074fc6a09",
         "source": "commit-search"
       },
       {
@@ -3517,8 +3513,8 @@
         "at": "2026-11-15T22:07:35+09:00",
         "title": "fix(frontend): 관리자 팀 승인 화면 모바일 대응 (#132)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/88eef66c16e6d546655e6ecad9eb77102db0b661",
-        "sha": "88eef66c16e6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7d963e0926aeb048c8fdd0d6763e4fc8fe8055d7",
+        "sha": "7d963e0926ae",
         "source": "commit-search"
       },
       {
@@ -3563,8 +3559,8 @@
         "at": "2026-11-15T22:06:19+09:00",
         "title": "fix(frontend): Database 신청·쿼리·승인 화면 반응형 보완 (#131)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b9292d2c7d8f271c6961123805635b24357cb6c3",
-        "sha": "b9292d2c7d8f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b8f0ecd49253695e28b565e0981e6deffb23e72d",
+        "sha": "b8f0ecd49253",
         "source": "commit-search"
       },
       {
@@ -3575,8 +3571,8 @@
         "at": "2026-11-15T22:04:40+09:00",
         "title": "fix(frontend): 관리자 계정·VM 상세 모바일 레이아웃 개선 (#130)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7beaf1c73b8c3f998cf4adb7729684061aef94d0",
-        "sha": "7beaf1c73b8c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7d74b81182c2105c0307ea938d8cde15e769af46",
+        "sha": "7d74b81182c2",
         "source": "commit-search"
       },
       {
@@ -3621,8 +3617,8 @@
         "at": "2026-11-15T22:03:27+09:00",
         "title": "fix(frontend): 학생 사이드바 경로와 비활성 상태 정리 (#115)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cd11682d92aae345c381207844c6368cb2cbf494",
-        "sha": "cd11682d92aa",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bc8fc70848c6e340b6bed9375c881fba18be8aea",
+        "sha": "bc8fc70848c6",
         "source": "commit-search"
       },
       {
@@ -3650,8 +3646,8 @@
         "at": "2026-11-15T22:01:02+09:00",
         "title": "fix(frontend): Apps 서비스 화면 모바일 레이아웃 대응 (#128)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7c3d857d8a14f3fe363afa12343d7f1ffe530997",
-        "sha": "7c3d857d8a14",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b2c420a032818bb6b9cd743213d6382f5733daa4",
+        "sha": "b2c420a03281",
         "source": "commit-search"
       },
       {
@@ -3662,8 +3658,8 @@
         "at": "2026-11-15T22:00:15+09:00",
         "title": "fix(frontend): 문의 흐름 반응형 및 답변 확인 개선 (#129)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/41c40bc262b13895a50bb1a9460f2e48e0ae5a79",
-        "sha": "41c40bc262b1",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6eedba76a07cf4011e8434de47442a3ebc86e3d3",
+        "sha": "6eedba76a07c",
         "source": "commit-search"
       },
       {
@@ -3708,8 +3704,8 @@
         "at": "2026-11-15T21:55:57+09:00",
         "title": "fix(frontend): VM 화면 반응형 레이아웃 보완 (#127)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cd7ab5d5ff5e0b11e52d92f81ebf20253f4fd97a",
-        "sha": "cd7ab5d5ff5e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/053a249a089222afd51960cfd69fbcd7b9190754",
+        "sha": "053a249a0892",
         "source": "commit-search"
       },
       {
@@ -3720,8 +3716,8 @@
         "at": "2026-11-15T21:55:52+09:00",
         "title": "fix(frontend): 팀 홈 모바일 레이아웃 대응 (#126)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a1c7f204f42593c591eb08a629f83c7ee6b28801",
-        "sha": "a1c7f204f425",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/47380cc99864d0c0d7d7db098f180857a7b73b42",
+        "sha": "47380cc99864",
         "source": "commit-search"
       },
       {
@@ -3749,8 +3745,8 @@
         "at": "2026-11-15T21:48:26+09:00",
         "title": "fix(frontend): 좁은 화면 계정 알림 설정 레이아웃 (#125)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/94c2d6344678df7ddd8323efd92f14907e916289",
-        "sha": "94c2d6344678",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6ddd515692358bdbd635266349c96bc0f84bd173",
+        "sha": "6ddd51569235",
         "source": "commit-search"
       },
       {
@@ -3795,8 +3791,8 @@
         "at": "2026-11-15T21:48:21+09:00",
         "title": "fix(frontend): improve responsive Serverless detail pages (#124)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/538db3f3582b940a12944e90653e5099d64e7bfc",
-        "sha": "538db3f3582b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d9e8740b6a3c4d3298e12ec43444a9f01b02409a",
+        "sha": "d9e8740b6a3c",
         "source": "commit-search"
       },
       {
@@ -3824,8 +3820,8 @@
         "at": "2026-11-15T21:43:46+09:00",
         "title": "fix(frontend): CLI 로그인 승인 흐름 보완 (#118)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/da873e6cfd5a83eb0f7235cb70efd3927735cdd2",
-        "sha": "da873e6cfd5a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cf6c753d107846027ff8b254c13ebd4197682aba",
+        "sha": "cf6c753d1078",
         "source": "commit-search"
       },
       {
@@ -3853,8 +3849,8 @@
         "at": "2026-11-15T21:41:51+09:00",
         "title": "fix(frontend): database 좁은 화면 레이아웃 대응 (#123)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/478817e81cb69cdbd70b12372255ec598c629844",
-        "sha": "478817e81cb6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/579d2ac1c0326d83b769339174f5bf4ca14c55ac",
+        "sha": "579d2ac1c032",
         "source": "commit-search"
       },
       {
@@ -3865,8 +3861,8 @@
         "at": "2026-11-15T21:36:35+09:00",
         "title": "fix(frontend): prevent public status header overflow on mobile (#122)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/51ce2e16835de9e34eb02f219a4019e6a4be28a4",
-        "sha": "51ce2e16835d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b605f8d242db10ac6dc9c36d112c6651cb40394d",
+        "sha": "b605f8d242db",
         "source": "commit-search"
       },
       {
@@ -3894,8 +3890,8 @@
         "at": "2026-11-15T21:34:48+09:00",
         "title": "fix(frontend): 관리자 화면 모바일 레이아웃 개선 (#120)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cc492fda44195b127cf09dae2528cb74514db880",
-        "sha": "cc492fda4419",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a044db31126a62ca9bec35d90cd1c023b5e0bc89",
+        "sha": "a044db31126a",
         "source": "commit-search"
       },
       {
@@ -3923,8 +3919,8 @@
         "at": "2026-11-15T21:27:49+09:00",
         "title": "fix(frontend): 인증 Docs 모바일 여백 조정 (#119)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/698ce4a0d835dcf2e8bbcfaac5128409459cf91a",
-        "sha": "698ce4a0d835",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dce453e73f3b5e82b099aca0e76541061985a33f",
+        "sha": "dce453e73f3b",
         "source": "commit-search"
       },
       {
@@ -3952,8 +3948,8 @@
         "at": "2026-11-15T21:27:44+09:00",
         "title": "fix(frontend): 홈 VM 목록 모바일 표시 개선 (#117)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5fe6639a94b0cdc9ee8b9c4ce41701ab769bda3f",
-        "sha": "5fe6639a94b0",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/78fe8cb4bd93db669e0efe7db9088e8c32940e29",
+        "sha": "78fe8cb4bd93",
         "source": "commit-search"
       },
       {
@@ -3998,8 +3994,8 @@
         "at": "2026-11-15T21:22:51+09:00",
         "title": "fix(frontend): Serverless 목록 좁은 화면 넘침 수정 (#116)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cc14bddc34658b9ac6bd035b3bfc49915de6fe6e",
-        "sha": "cc14bddc3465",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e492df799664b4f5a748392e6cc12b82e121d10a",
+        "sha": "e492df799664",
         "source": "commit-search"
       },
       {
@@ -4027,8 +4023,8 @@
         "at": "2026-11-15T21:17:50+09:00",
         "title": "fix(frontend): VM 상태별 관리 흐름 구현 (#109)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/789d084626b08b424c9f0ac8a43689cdfce02e30",
-        "sha": "789d084626b0",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/590e4af93cd2fb9a97ea25a17f184b79d0fc8772",
+        "sha": "590e4af93cd2",
         "source": "commit-search"
       },
       {
@@ -4039,8 +4035,8 @@
         "at": "2026-11-15T21:16:49+09:00",
         "title": "fix(frontend): Serverless 실행 확인 흐름 보완 (#108)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/18ee2ed0a1577ca55af75a17a6c42ca4ee96b9b6",
-        "sha": "18ee2ed0a157",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/eb7d7e14aef5f6fd89966a4e2fb7e5747ae32d95",
+        "sha": "eb7d7e14aef5",
         "source": "commit-search"
       },
       {
@@ -4085,8 +4081,8 @@
         "at": "2026-11-15T21:11:54+09:00",
         "title": "fix(frontend): 목록 화면 반응형 개선 (#114)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7f2f4c3c963b4a9bef42673dec8b76df7d4d9d27",
-        "sha": "7f2f4c3c963b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0cb325bb93167c9166625c50a75162a47f85127c",
+        "sha": "0cb325bb9316",
         "source": "commit-search"
       },
       {
@@ -4114,8 +4110,8 @@
         "at": "2026-11-15T21:11:14+09:00",
         "title": "fix(frontend): 반응형 공통 셸과 로그인 화면 개선 (#107)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d00cf78f1f8070ef4372e53469bebc013a34c73f",
-        "sha": "d00cf78f1f80",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/08fddb2a946793e03bad22470207f1897422f998",
+        "sha": "08fddb2a9467",
         "source": "commit-search"
       },
       {
@@ -4126,8 +4122,8 @@
         "at": "2026-11-15T21:09:13+09:00",
         "title": "fix(frontend): 팀 설정 화면 반응형 적용 (#113)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/10318bc258b93e6b0dbcb32f6b617089cce861c9",
-        "sha": "10318bc258b9",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/674cadd2093fa3f5c6787a0aed8d0d0750263bb4",
+        "sha": "674cadd2093f",
         "source": "commit-search"
       },
       {
@@ -4172,8 +4168,8 @@
         "at": "2026-11-15T21:08:21+09:00",
         "title": "fix(frontend): 관리자 계정 점검 흐름 구현 (#111)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5ebfc8995e04f19eb82245f05d6e94f384b2186c",
-        "sha": "5ebfc8995e04",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d245424979b54fbaaf99a7a3001f376992262db0",
+        "sha": "d245424979b5",
         "source": "commit-search"
       },
       {
@@ -4184,8 +4180,8 @@
         "at": "2026-11-15T20:52:34+09:00",
         "title": "fix(frontend): 팀 초대 화면 반응형 적용 (#112)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/87522c92f0e336603cac88216f28f13c71e673ff",
-        "sha": "87522c92f0e3",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/621d0e2d08f10eae33d60e191232af8e738a4a7d",
+        "sha": "621d0e2d08f1",
         "source": "commit-search"
       },
       {
@@ -4230,8 +4226,8 @@
         "at": "2026-11-15T20:52:20+09:00",
         "title": "fix(frontend): Apps 데모 흐름 접근성 보완 (#110)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/3d13c4cacd8ecb15e380bdb46721ab3bbba8107e",
-        "sha": "3d13c4cacd8e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/db0dc37cea6e31a85b3a510efa8117a7e7cacca0",
+        "sha": "db0dc37cea6e",
         "source": "commit-search"
       },
       {
@@ -4259,8 +4255,8 @@
         "at": "2026-11-15T17:09:04+09:00",
         "title": "fix(frontend): 문의와 관리자 삭제 확인 흐름 보완 (#106)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fdf34bf373f458fbffb9a0ad08a77b61988ae573",
-        "sha": "fdf34bf373f4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/611016900e6372c87bfa1710f7654328cc9cb702",
+        "sha": "611016900e63",
         "source": "commit-search"
       },
       {
@@ -4288,8 +4284,8 @@
         "at": "2026-11-15T17:01:13+09:00",
         "title": "fix(frontend): 첫 방문 VM 안내 문구를 Figma와 일치 (#105)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/99e4cf6abad2cabb5b51507ce6d0665a9a1cc361",
-        "sha": "99e4cf6abad2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1a617c5abda01ea1e93c41ad2b75483334cb4012",
+        "sha": "1a617c5abda0",
         "source": "commit-search"
       },
       {
@@ -4317,8 +4313,8 @@
         "at": "2026-11-15T16:37:24+09:00",
         "title": "fix(frontend): 데모 로그아웃과 공개 화면 접근 수정 (#103)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/942e598c73095512213db76a5ba162209b01cc3b",
-        "sha": "942e598c7309",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/44cc6243f734a92cd9ff645f05b9664a5783596e",
+        "sha": "44cc6243f734",
         "source": "commit-search"
       },
       {
@@ -4346,8 +4342,8 @@
         "at": "2026-11-15T16:36:14+09:00",
         "title": "feat(frontend): 미리보기 진입 제거 및 관리자 경로 연결 (#104)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/22c54cc1e7a780c839ea4c09751dc42d4b65c7df",
-        "sha": "22c54cc1e7a7",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d616a8471f58ecfa3e9f7c70b4a752cb7fb3084b",
+        "sha": "d616a8471f58",
         "source": "commit-search"
       },
       {
@@ -4375,8 +4371,8 @@
         "at": "2026-11-15T00:19:25+09:00",
         "title": "feat(frontend): Database 발급 완료 흐름 연결 (#101)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/19f5876aaa55174b62a15d307d316b3fb50f0ae5",
-        "sha": "19f5876aaa55",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c81cf8660873fc94311a76b76f7e3ed5354420bb",
+        "sha": "c81cf8660873",
         "source": "commit-search"
       },
       {
@@ -4403,8 +4399,8 @@
         "at": "2026-11-15T00:15:37+09:00",
         "title": "fix(frontend): 팀 전용 Database 한도 적용 (#99)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2c7ec88a18979e9ccb38b6176fabc021c853a046",
-        "sha": "2c7ec88a1897",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/04c3ece351130c378cd8059bf40f5622a0170b97",
+        "sha": "04c3ece35113",
         "source": "commit-search"
       },
       {
@@ -4432,8 +4428,8 @@
         "at": "2026-11-15T00:13:08+09:00",
         "title": "fix(frontend): 개인 VM 생성 흐름 연결 (#102)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bb69db9729d345dba3d2696905334e7d7a253a2e",
-        "sha": "bb69db9729d3",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1031e6a59ab8e470b843ccd692f1d89a5d412796",
+        "sha": "1031e6a59ab8",
         "source": "commit-search"
       },
       {
@@ -4444,8 +4440,8 @@
         "at": "2026-11-15T00:10:45+09:00",
         "title": "fix(frontend): Database 상세 쿼리 설정 연결 (#100)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/4dd850171c40af8aa23ff2397cd7c0511bdff398",
-        "sha": "4dd850171c40",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/61c9d520935557e7a0cc18f7e0d4d220b7df96d5",
+        "sha": "61c9d5209355",
         "source": "commit-search"
       },
       {
@@ -4488,8 +4484,8 @@
         "at": "2026-11-15T00:07:25+09:00",
         "title": "fix(frontend): 관리자 전체 VM 경로 연결 (#98)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2e410e52e6b92d53bd39a965b1e13fec7228c743",
-        "sha": "2e410e52e6b9",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b7596d786f872dd21b7b987cc20e0c0e4fb8f0f7",
+        "sha": "b7596d786f87",
         "source": "commit-search"
       }
     ],
@@ -4534,8 +4530,8 @@
         "at": "2026-11-14T23:49:01+09:00",
         "title": "feat(frontend): 앱 설정 로컬 저장 연결 (#97)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/44509d62cf75c5ab2231c46ec1be4f1cb67ac847",
-        "sha": "44509d62cf75",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/333b790a0afd60aa6e7163d1c1de1cab0c369a56",
+        "sha": "333b790a0afd",
         "source": "commit-search"
       },
       {
@@ -4596,8 +4592,8 @@
         "at": "2026-11-14T23:36:46+09:00",
         "title": "fix(frontend): 문의 및 CLI 승인 만료 처리 (#94)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7c2e8efb604b69020f84add627cfde50b4eff7a8",
-        "sha": "7c2e8efb604b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/770964ea72308e67b8610e79db43502d3e62590f",
+        "sha": "770964ea7230",
         "source": "commit-search"
       },
       {
@@ -4608,8 +4604,8 @@
         "at": "2026-11-14T23:35:52+09:00",
         "title": "feat(frontend): 역할 선택 화면 연결 (#95)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/046001d80620f618f2902070e30e4c0cc4bc0846",
-        "sha": "046001d80620",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0bf30f0b9fa10234287730cba645eebf7dcd95d0",
+        "sha": "0bf30f0b9fa1",
         "source": "commit-search"
       },
       {
@@ -4654,8 +4650,8 @@
         "at": "2026-11-14T23:35:03+09:00",
         "title": "fix(frontend): VM Figma 상태 흐름 연결 (#96)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0200df51106aba301ed7db3e2e7dc2aceb2afc61",
-        "sha": "0200df51106a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fec9a750cd28a3f656b3a6935012915aa9ccdfff",
+        "sha": "fec9a750cd28",
         "source": "commit-search"
       },
       {
@@ -4683,8 +4679,8 @@
         "at": "2026-11-14T23:25:02+09:00",
         "title": "fix(frontend): Database 목데이터 저장 실패 처리 (#93)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9a9a11409df76e84a334ae7e0b216485eaef3375",
-        "sha": "9a9a11409df7",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c837e2a7fbf6049bbc73ae4b46403a291998ecd8",
+        "sha": "c837e2a7fbf6",
         "source": "commit-search"
       },
       {
@@ -4695,8 +4691,8 @@
         "at": "2026-11-14T23:24:51+09:00",
         "title": "fix(frontend): 전용 Database 신청 팀 역할 제한 (#92)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/68a62e6fcc68b6bccf3b20940976bc93aaa9015d",
-        "sha": "68a62e6fcc68",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/80917c0a073a05d6120487176f576394834eefb6",
+        "sha": "80917c0a073a",
         "source": "commit-search"
       },
       {
@@ -4741,8 +4737,8 @@
         "at": "2026-11-14T23:18:59+09:00",
         "title": "fix(frontend): Serverless Database 예시 Figma와 일치 (#91)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9b9acfd762d5f72641d776e30ccec417fee4c55b",
-        "sha": "9b9acfd762d5",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2905c32a66789a1dee8f6e13f17658efbfdcca71",
+        "sha": "2905c32a6678",
         "source": "commit-search"
       },
       {
@@ -4753,8 +4749,8 @@
         "at": "2026-11-14T22:55:51+09:00",
         "title": "feat(frontend): 전용 Database 승인 생성 연결 (#90)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6e556eab0e80e249119a287a16b1ce419681b807",
-        "sha": "6e556eab0e80",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e0feaac3ed9bfb73ce19aa30c6a6ee1ef86c2ba1",
+        "sha": "e0feaac3ed9b",
         "source": "commit-search"
       },
       {
@@ -4799,8 +4795,8 @@
         "at": "2026-11-14T22:55:10+09:00",
         "title": "feat(frontend): 팀 신청 및 승인 흐름 연결 (#89)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ba9aaa7b6b1ff374ebaf9d5c1af25a8fd47a6ea3",
-        "sha": "ba9aaa7b6b1f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/65986aeb666b2f71d31a374d45877f57b339b27c",
+        "sha": "65986aeb666b",
         "source": "commit-search"
       },
       {
@@ -4828,8 +4824,8 @@
         "at": "2026-11-14T22:48:16+09:00",
         "title": "fix(frontend): 팀원 스냅샷 관리 제한 (#88)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/07e737234c5af23736d3c04d01e6bb131bd21993",
-        "sha": "07e737234c5a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bf5832a409f679256fdbbb98fda5c0388828c186",
+        "sha": "bf5832a409f6",
         "source": "commit-search"
       },
       {
@@ -4840,8 +4836,8 @@
         "at": "2026-11-14T22:42:14+09:00",
         "title": "fix(frontend): Serverless 환경변수 편집 연결 (#87)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c8f49e6692e8dbe31c11d8ee576146f80f02418b",
-        "sha": "c8f49e6692e8",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a80a5a5ff8e72489f643d5f8bd23f87a2516387c",
+        "sha": "a80a5a5ff8e7",
         "source": "commit-search"
       },
       {
@@ -4886,8 +4882,8 @@
         "at": "2026-11-14T22:24:26+09:00",
         "title": "fix(frontend): 프로덕션 목데이터 번들 분리 (#86)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f0a44d49bd8ea6dd9e046a32d4d3a74242fa028f",
-        "sha": "f0a44d49bd8e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5c2aaa333cf43c3b6f49984782ce4cd178d9032c",
+        "sha": "5c2aaa333cf4",
         "source": "commit-search"
       },
       {
@@ -4915,8 +4911,8 @@
         "at": "2026-11-14T21:42:19+09:00",
         "title": "feat(frontend): 로컬 데모 범위 선택 연결 (#85)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7ef81e1e341a7701b63a8d05edb8aa2e73dc0bd4",
-        "sha": "7ef81e1e341a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/45f60f915f46d95d2407e5ffe97559174d26f61d",
+        "sha": "45f60f915f46",
         "source": "commit-search"
       },
       {
@@ -4944,8 +4940,8 @@
         "at": "2026-11-14T21:12:16+09:00",
         "title": "feat(frontend): Serverless 환경변수와 도메인 흐름 목데이터 연결 (#80)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/940bc974dfd4dc846bc8d5d82a681efc9f2c808a",
-        "sha": "940bc974dfd4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1ce6bea87a8917c86940960822596c56e831ee17",
+        "sha": "1ce6bea87a89",
         "source": "commit-search"
       },
       {
@@ -4973,8 +4969,8 @@
         "at": "2026-11-14T21:11:57+09:00",
         "title": "feat(frontend): VM 설정과 전원 흐름 목데이터 연결 (#79)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c0b55985bbe5c2ed38528ce23bd65dbd305f6493",
-        "sha": "c0b55985bbe5",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f9c9f33168ab282641ced6d8b63d734f3f654800",
+        "sha": "f9c9f33168ab",
         "source": "commit-search"
       },
       {
@@ -5002,8 +4998,8 @@
         "at": "2026-11-14T21:08:45+09:00",
         "title": "feat(frontend): 팀 할당량 요청과 Docs 문의 연결 (#84)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/99c39167470ee71b94032892c2f899ed4593ecc9",
-        "sha": "99c39167470e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/92a5c0664b6a5a553912bda4c9893f973a3729c2",
+        "sha": "92a5c0664b6a",
         "source": "commit-search"
       },
       {
@@ -5031,8 +5027,8 @@
         "at": "2026-11-14T21:02:06+09:00",
         "title": "feat(frontend): 공통 화면 이동 이탈 확인 적용 (#83)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a87016a012899d04ecff6e740a7e68d58bace308",
-        "sha": "a87016a01289",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fc4e021bbfc8d4d3d1d1a3a981971bfa4d832b1b",
+        "sha": "fc4e021bbfc8",
         "source": "commit-search"
       },
       {
@@ -5060,8 +5056,8 @@
         "at": "2026-11-14T20:48:27+09:00",
         "title": "feat(frontend): 설정 이탈 확인 대화상자 적용 (#82)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f596dbf48c62c246f3cf48b75df4f3ef6766616e",
-        "sha": "f596dbf48c62",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/176d88ffdf4e55a524695b13e87607754fad2d89",
+        "sha": "176d88ffdf4e",
         "source": "commit-search"
       },
       {
@@ -5072,8 +5068,8 @@
         "at": "2026-11-14T20:44:23+09:00",
         "title": "feat(frontend): 앱 설정 입력 흐름 개선 (#81)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6b9e78ace8db886d56118e14762c0b9be432e77f",
-        "sha": "6b9e78ace8db",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/3d51d5ccac36c34fd397ab3b155bd69f493fdbf5",
+        "sha": "3d51d5ccac36",
         "source": "commit-search"
       },
       {
@@ -5101,8 +5097,8 @@
         "at": "2026-11-14T20:35:41+09:00",
         "title": "feat(frontend): VM Network와 Snapshot 상태 흐름 연결 (#78)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/859d0f0f1f710401d13fc7ba7ca6d08c28b2841d",
-        "sha": "859d0f0f1f71",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f249122d04a7257cac6d46ce6bef212007257d1c",
+        "sha": "f249122d04a7",
         "source": "commit-search"
       },
       {
@@ -5147,8 +5143,8 @@
         "at": "2026-11-14T20:25:37+09:00",
         "title": "feat(frontend): 데이터베이스 상태 목데이터 보완 (#77)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/12b117548b812953c3ccc78850dc497e178d534a",
-        "sha": "12b117548b81",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/86196c8ba5d5eb578f726b8f3c00b02725baa9b0",
+        "sha": "86196c8ba5d5",
         "source": "commit-search"
       },
       {
@@ -5159,8 +5155,8 @@
         "at": "2026-11-14T20:23:57+09:00",
         "title": "feat(frontend): 관리자 VM 상세 목데이터 흐름 연결 (#76)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/160640d611494d8c07daec334838127560391f42",
-        "sha": "160640d61149",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c99e400a8253b8fc8235d4c5c90f65780034fcaf",
+        "sha": "c99e400a8253",
         "source": "commit-search"
       },
       {
@@ -5188,8 +5184,8 @@
         "at": "2026-11-14T20:09:02+09:00",
         "title": "feat(frontend): Apps 생성과 운영 상태 목데이터 연결 (#73)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2d695c79052c87fc03b62c525e9f47f554b17716",
-        "sha": "2d695c79052c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fb7b99af5c3a59e3e1325e0301965d8a8fcbff22",
+        "sha": "fb7b99af5c3a",
         "source": "commit-search"
       },
       {
@@ -5234,8 +5230,8 @@
         "at": "2026-11-14T19:38:10+09:00",
         "title": "feat(frontend): 계정 설정 상태와 흐름 목데이터 연결 (#72)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f1d59ca11fc4d14effe0af6dee45cafcb85cdefe",
-        "sha": "f1d59ca11fc4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f4049b4b0b8a389ae7090947bc4f255c6bc41538",
+        "sha": "f4049b4b0b8a",
         "source": "commit-search"
       },
       {
@@ -5263,8 +5259,8 @@
         "at": "2026-11-14T18:05:31+09:00",
         "title": "fix(frontend): 백업 화면 쿼리 콘솔 이동 연결 (#75)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/29227772c5898b328bc046b8a375c6bd5795b81d",
-        "sha": "29227772c589",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/95873c81a4169d1adc989b59071c30b68783ad56",
+        "sha": "95873c81a416",
         "source": "commit-search"
       },
       {
@@ -5292,8 +5288,8 @@
         "at": "2026-11-14T18:04:42+09:00",
         "title": "feat(frontend): 공개 상태 이력 목데이터 연결 (#74)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5a1d2ae3157a01d477c68e23ecb7d189c54d2d65",
-        "sha": "5a1d2ae3157a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9b57ce27477e103377fcae5dcd3a1e6131e967a5",
+        "sha": "9b57ce27477e",
         "source": "commit-search"
       },
       {
@@ -5304,8 +5300,8 @@
         "at": "2026-11-14T17:19:22+09:00",
         "title": "feat(frontend): Serverless Trigger 추가 흐름 연결 (#71)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6b63d3bfe601ee533315fe0e7ffa67fb4da084f3",
-        "sha": "6b63d3bfe601",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5c446e56c9e1e1b3b11c9d6440545df8f424e2a4",
+        "sha": "5c446e56c9e1",
         "source": "commit-search"
       },
       {
@@ -5350,8 +5346,8 @@
         "at": "2026-11-14T15:26:35+09:00",
         "title": "feat(frontend): 팀·개인 VM 목데이터 흐름 정합 (#69)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/33a7a9d0806033b4912040691ce702eb8b7a0564",
-        "sha": "33a7a9d08060",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/aca9be40abcb891c125173aad528111b36ff207a",
+        "sha": "aca9be40abcb",
         "source": "commit-search"
       },
       {
@@ -5379,8 +5375,8 @@
         "at": "2026-11-14T15:21:07+09:00",
         "title": "feat(frontend): Database 목록과 관리 흐름 목데이터 연결 (#64)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dd5d0b7410c02c83f6af54fd013e48f070c4a78c",
-        "sha": "dd5d0b7410c0",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7031a0837ba70cff6a6112f7735b186d48e0a0cd",
+        "sha": "7031a0837ba7",
         "source": "commit-search"
       },
       {
@@ -5391,8 +5387,8 @@
         "at": "2026-11-14T14:35:39+09:00",
         "title": "feat(frontend): 관리자 인프라 목데이터 화면 연결 (#70)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/680e697063158eabc4b6bbcbe0ba22cb21ecad6b",
-        "sha": "680e69706315",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/7bb4fab89eaa73c53c78fd9cd0bd8f1cfebfc558",
+        "sha": "7bb4fab89eaa",
         "source": "commit-search"
       },
       {
@@ -5420,8 +5416,8 @@
         "at": "2026-11-14T14:00:35+09:00",
         "title": "fix(frontend): 데모 메뉴 경로 연결 (#68)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e7a43d4157a6a199988d39c048b885c8225a2ea5",
-        "sha": "e7a43d4157a6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ddbbfe8890b4592b278b1431c5723079d0326c38",
+        "sha": "ddbbfe8890b4",
         "source": "commit-search"
       },
       {
@@ -5466,8 +5462,8 @@
         "at": "2026-11-14T13:53:00+09:00",
         "title": "fix(frontend): 계정 데모 fixture 프로덕션 분리 (#67)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/94a731318ef647e8828c10723f9e6afbcf41fd8e",
-        "sha": "94a731318ef6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c066f27ae1fcdee05f273721de96aa31d3b414e5",
+        "sha": "c066f27ae1fc",
         "source": "commit-search"
       },
       {
@@ -5495,8 +5491,8 @@
         "at": "2026-11-14T13:52:50+09:00",
         "title": "feat(frontend): 데모 홈과 팀 범위 연결 (#66)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/85e1f5d171536b809981acb88baffc0c4e4a207c",
-        "sha": "85e1f5d17153",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/054bc0efa2d008f587413e575574bece5e693fb3",
+        "sha": "054bc0efa2d0",
         "source": "commit-search"
       },
       {
@@ -5524,8 +5520,8 @@
         "at": "2026-11-14T13:33:16+09:00",
         "title": "feat(frontend): Serverless 데모 흐름을 저장형으로 연결 (#65)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f5fc9cec5d96dbc43baa02651ce627786525f687",
-        "sha": "f5fc9cec5d96",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/95fffa4899b5aa13e46c01a7479d707716643572",
+        "sha": "95fffa4899b5",
         "source": "commit-search"
       },
       {
@@ -5553,8 +5549,8 @@
         "at": "2026-11-14T13:27:06+09:00",
         "title": "feat(frontend): 팀 로컬 데모 흐름 연결 (#63)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ae1835e22d3beaa0bff3e7058f27d5f1c972c5e7",
-        "sha": "ae1835e22d3b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/52f0b3a70cbc5595dc0dab611cd3a1ad5dd02579",
+        "sha": "52f0b3a70cbc",
         "source": "commit-search"
       },
       {
@@ -5565,8 +5561,8 @@
         "at": "2026-11-14T13:12:42+09:00",
         "title": "feat(frontend): Apps 목록 목데이터 연결 (#62)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/51af43d1f284ac78e62b0f49bc8ff87feb6b4897",
-        "sha": "51af43d1f284",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8b3a278402adcf6e2a7e1fa610ed69ae49afb5d5",
+        "sha": "8b3a278402ad",
         "source": "commit-search"
       },
       {
@@ -5594,8 +5590,8 @@
         "at": "2026-11-14T13:03:12+09:00",
         "title": "feat(frontend): 홈 데모 상태와 화면 경로 연결 (#61)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bac7d485e549f44853b42c518124bb2cae63eaa3",
-        "sha": "bac7d485e549",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/86081f4655e480a553d977742c8058a6cc59e2f9",
+        "sha": "86081f4655e4",
         "source": "commit-search"
       },
       {
@@ -5623,8 +5619,8 @@
         "at": "2026-11-14T12:51:55+09:00",
         "title": "feat(frontend): DB·관리자 데모 워크플로 구현 (#59)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b58e266453dc6bd26b773e42b6146ae6a3338e5f",
-        "sha": "b58e266453dc",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2bf9488314d95e5dcf3679d1ad2fd887c73c228c",
+        "sha": "2bf9488314d9",
         "source": "commit-search"
       },
       {
@@ -5652,8 +5648,8 @@
         "at": "2026-11-14T12:51:19+09:00",
         "title": "feat(frontend): Apps 서비스 목데이터 화면 구현 (#60)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ce74ee57efc169ec09f21e9547af0f04cca88169",
-        "sha": "ce74ee57efc1",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0e7ff182c4f9166e5d30304cee90835c5b039100",
+        "sha": "0e7ff182c4f9",
         "source": "commit-search"
       },
       {
@@ -5698,8 +5694,8 @@
         "at": "2026-11-14T12:51:14+09:00",
         "title": "feat(frontend): VM 화면 목데이터 흐름 구현 (#58)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/19de4857f11db2f047fa571afcfa35fa5d8934a8",
-        "sha": "19de4857f11d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b4c1b3d175764af93bb779cdd07c0417039a3160",
+        "sha": "b4c1b3d17576",
         "source": "commit-search"
       },
       {
@@ -5727,8 +5723,8 @@
         "at": "2026-11-14T12:39:25+09:00",
         "title": "feat(frontend): 계정 설정 목데이터 화면 구현 (#57)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2351026f140a827fc2abf3a81510aa18732b2dcc",
-        "sha": "2351026f140a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/eebc58b475ba0fa5065aed0ca867ad398377a52b",
+        "sha": "eebc58b475ba",
         "source": "commit-search"
       },
       {
@@ -5756,8 +5752,8 @@
         "at": "2026-11-14T12:09:05+09:00",
         "title": "feat(frontend): 로컬 목데이터 미리보기 기반 추가 (#56)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e528cc267b446c417927569f12e2a0c014c34841",
-        "sha": "e528cc267b44",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/20b5fd826c49882510f5348ab4ae0f1bdacd636d",
+        "sha": "20b5fd826c49",
         "source": "commit-search"
       },
       {
@@ -5785,8 +5781,8 @@
         "at": "2026-11-14T11:51:47+09:00",
         "title": "fix(frontend): 팀 VM 생성 버튼의 미지원 경로 방지 (#55)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ad8a16744c57849fade7f76ad83a24890f15d6d9",
-        "sha": "ad8a16744c57",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2fce86a92b08b5250ab9a2e4a5912722cc272895",
+        "sha": "2fce86a92b08",
         "source": "commit-search"
       }
     ],
@@ -5816,8 +5812,8 @@
         "at": "2026-11-13T13:58:46+09:00",
         "title": "fix(frontend): Apps 생성 화면의 샘플 입력 제거 (#54)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a4eb50cce2196d4cd8e9760a6644e59c962b08c4",
-        "sha": "a4eb50cce219",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9ed68dfc04e2f4e7a9b9041541b7d58262bced7a",
+        "sha": "9ed68dfc04e2",
         "source": "commit-search"
       },
       {
@@ -5845,8 +5841,8 @@
         "at": "2026-11-13T13:52:47+09:00",
         "title": "fix(frontend): 앱 삭제 안내를 Figma 문구에 맞춤 (#53)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/93a953b5f7effa358c4c7f9b45b86885fc7ffe8c",
-        "sha": "93a953b5f7ef",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8538acee1a7c59f8a01a2875c434ac03023e16e9",
+        "sha": "8538acee1a7c",
         "source": "commit-search"
       },
       {
@@ -5857,8 +5853,8 @@
         "at": "2026-11-13T13:46:20+09:00",
         "title": "fix(frontend): 앱 상태 표시를 화면 전체에 통일 (#52)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6eaa5a6021a8b0fe609893b79cd300b48e549c5c",
-        "sha": "6eaa5a6021a8",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/73c858ae62a605ec8d775227a4c53c3f14dfb0fb",
+        "sha": "73c858ae62a6",
         "source": "commit-search"
       },
       {
@@ -5903,8 +5899,8 @@
         "at": "2026-11-13T13:42:07+09:00",
         "title": "fix(frontend): 앱 카드 상태를 API 값으로 표시 (#51)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b07892e4a3f73d64ceeda96ed84d5d2c57a2bd52",
-        "sha": "b07892e4a3f7",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dc23929770cec8a58772afd339f7bb1202b4a261",
+        "sha": "dc23929770ce",
         "source": "commit-search"
       },
       {
@@ -5932,8 +5928,8 @@
         "at": "2026-11-13T13:40:01+09:00",
         "title": "fix(frontend): Database 상세 화면을 Figma에 맞춤 (#50)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/23e0b691c65f2565b182e3305d6da81ba60a4acf",
-        "sha": "23e0b691c65f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/38cbc457de40328cc2a76c1fd73e0061b9ef7be6",
+        "sha": "38cbc457de40",
         "source": "commit-search"
       },
       {
@@ -5961,8 +5957,8 @@
         "at": "2026-11-13T13:31:23+09:00",
         "title": "fix(frontend): 관리자 인프라 요약 Figma 구성 복원 (#49)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/40b539173c274774dd4e55355a2c3c01fc66948e",
-        "sha": "40b539173c27",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e8b5a7df37b85ab3f9ce9822c48b2c7764364ac6",
+        "sha": "e8b5a7df37b8",
         "source": "commit-search"
       },
       {
@@ -5973,8 +5969,8 @@
         "at": "2026-11-13T13:23:08+09:00",
         "title": "feat(frontend): 관리자 전체 VM 목록 연결 (#48)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/02f73047613de168a61104b6dd16b2054e761dec",
-        "sha": "02f73047613d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e778becca61ada126e9121fb9107ca5f79879712",
+        "sha": "e778becca61a",
         "source": "commit-search"
       },
       {
@@ -6019,8 +6015,8 @@
         "at": "2026-11-13T12:53:05+09:00",
         "title": "feat(frontend): Serverless 관리 화면 구현 (#47)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/665ce17fc2245ffb96b5c0529b3aa26eed8fd349",
-        "sha": "665ce17fc224",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b1513e0b8076caa9cd9947c7bbbe599fa6ced057",
+        "sha": "b1513e0b8076",
         "source": "commit-search"
       },
       {
@@ -6031,8 +6027,8 @@
         "at": "2026-11-13T11:29:42+09:00",
         "title": "fix(frontend): Database 백업 용량 단위 수정 (#46)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fa2b3cebeb2557fd54563fe04a967df3fb3d5574",
-        "sha": "fa2b3cebeb25",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a35edd4a0c83721f5299c531c684f5b188896591",
+        "sha": "a35edd4a0c83",
         "source": "commit-search"
       },
       {
@@ -6077,8 +6073,8 @@
         "at": "2026-11-13T11:24:44+09:00",
         "title": "feat(frontend): 공개 상태 1분 자동 갱신 (#45)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6d29896761df24a98adf3430c30538c24a0b1b05",
-        "sha": "6d29896761df",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0f07da9fb1be1a230922f13a830c57c345689bfc",
+        "sha": "0f07da9fb1be",
         "source": "commit-search"
       },
       {
@@ -6106,8 +6102,8 @@
         "at": "2026-11-13T11:10:38+09:00",
         "title": "feat(frontend): 전역 리소스 검색 패널 연결 (#44)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/28340ce519974f5879399ac8bb4b3b39c7ca4afb",
-        "sha": "28340ce51997",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5fb4de93710299019a312f50351977937d0e77ea",
+        "sha": "5fb4de937102",
         "source": "commit-search"
       },
       {
@@ -6135,8 +6131,8 @@
         "at": "2026-11-13T08:28:52+09:00",
         "title": "feat(frontend): 승인 대기 팀의 초대 멤버 표시 (#43)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f081ef5e07377dbffd280f0288f57354a197b74c",
-        "sha": "f081ef5e0737",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9cffe2fecc896ca9af7e24bca98bafdd762c6052",
+        "sha": "9cffe2fecc89",
         "source": "commit-search"
       },
       {
@@ -6164,8 +6160,8 @@
         "at": "2026-11-13T08:24:24+09:00",
         "title": "feat(frontend): 팀 Apps 사용량 표시 (#42)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/60f700606483b4e9a9208fabca20b6ddfc6097cf",
-        "sha": "60f700606483",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8380aac719c64e6843e3cac4e3ca49db23b33dc3",
+        "sha": "8380aac719c6",
         "source": "commit-search"
       },
       {
@@ -6193,8 +6189,8 @@
         "at": "2026-11-13T08:21:59+09:00",
         "title": "fix(frontend): Database 접속 안내 수정 (#41)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6c54d972846bbf4d1346e13794459f140f93f86d",
-        "sha": "6c54d972846b",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9a9b96b20bcd5da0fd2fef34e5928cafb8cb5a79",
+        "sha": "9a9b96b20bcd",
         "source": "commit-search"
       },
       {
@@ -6222,8 +6218,8 @@
         "at": "2026-11-13T08:00:02+09:00",
         "title": "feat(frontend): 인증 Docs와 FAQ 화면 연결 (#40)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/99e1340ec6de1ef6a8ab3a6f456d24d12a1158c9",
-        "sha": "99e1340ec6de",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/df29413c5fb2bd695d401c78adc8b5807e63c83b",
+        "sha": "df29413c5fb2",
         "source": "commit-search"
       },
       {
@@ -6234,8 +6230,8 @@
         "at": "2026-11-13T07:36:43+09:00",
         "title": "feat(frontend): 공개 Docs 화면 연결 (#39)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b3a8a565a14cbb55a840d1a06d63c357f6fd7e1e",
-        "sha": "b3a8a565a14c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f0dca0b51dc4afbec1f0e1fab8c20b0fc5188bae",
+        "sha": "f0dca0b51dc4",
         "source": "commit-search"
       },
       {
@@ -6280,8 +6276,8 @@
         "at": "2026-11-13T07:09:59+09:00",
         "title": "feat(frontend): 팀 Database 생성 진입 연결 (#38)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1e5cc925968fa5186b8513bf4969fbe1b128f101",
-        "sha": "1e5cc925968f",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/37ab9d7dca3334353afd1382bdb306a6eaf0cb38",
+        "sha": "37ab9d7dca33",
         "source": "commit-search"
       },
       {
@@ -6292,8 +6288,8 @@
         "at": "2026-11-13T07:01:37+09:00",
         "title": "feat(frontend): 계정 설정 화면 연결 (#36)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/addc809462d4452133fa0550a801829c8465610b",
-        "sha": "addc809462d4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/6876140930ed2cf7b27f89bd195be37ce0d77d18",
+        "sha": "6876140930ed",
         "source": "commit-search"
       },
       {
@@ -6338,8 +6334,8 @@
         "at": "2026-11-13T06:43:40+09:00",
         "title": "feat(frontend): 승인 대기 팀의 초대 진입 연결 (#37)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/de47ad0c09da259bc5aa4f2122965356364f4a14",
-        "sha": "de47ad0c09da",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8061e5b04ee65667b1090c669e92a0a741400552",
+        "sha": "8061e5b04ee6",
         "source": "commit-search"
       },
       {
@@ -6367,8 +6363,8 @@
         "at": "2026-11-13T01:10:59+09:00",
         "title": "feat(frontend): 프로필 패널 연결 (#35)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9c8c6414f7714be215b5d2342f4c058c57e61d0a",
-        "sha": "9c8c6414f771",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f71584ebd99a8a489711d5aedb84f94074c98d52",
+        "sha": "f71584ebd99a",
         "source": "commit-search"
       },
       {
@@ -6396,8 +6392,8 @@
         "at": "2026-11-13T01:10:22+09:00",
         "title": "feat(frontend): 팀 홈 Database 사용량 연결 (#34)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/df49749cbda7c9fdd47ce20c47d92d52b8d7391f",
-        "sha": "df49749cbda7",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/85bf4e33a5769270118d1ba535f0572c7e04343f",
+        "sha": "85bf4e33a576",
         "source": "commit-search"
       },
       {
@@ -6408,8 +6404,8 @@
         "at": "2026-11-13T01:01:45+09:00",
         "title": "fix(frontend): 관리자 인프라 재시도 동작 수정 (#33)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0b9a8beb42e31e6ed3cb2d832ae4479bdc3ffa88",
-        "sha": "0b9a8beb42e3",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/88333459b50078c19861fa729eb5718fbb903f97",
+        "sha": "88333459b500",
         "source": "commit-search"
       },
       {
@@ -6454,8 +6450,8 @@
         "at": "2026-11-13T00:44:24+09:00",
         "title": "feat(frontend): 앱 생성 범위 선택 연결 (#32)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9acf6f624da05bcf735eb2026b807896469e19e8",
-        "sha": "9acf6f624da0",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/16579dce1e127781a2031971585bca37f72ee67f",
+        "sha": "16579dce1e12",
         "source": "commit-search"
       },
       {
@@ -6483,8 +6479,8 @@
         "at": "2026-11-13T00:36:50+09:00",
         "title": "feat(frontend): Database 화면 범위 선택 연결 (#30)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f8842dec584aa8ffd7bc27ceed3df518edf2cdbc",
-        "sha": "f8842dec584a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2b4879d825efe66ff9a6d4aa820074eb8117941a",
+        "sha": "2b4879d825ef",
         "source": "commit-search"
       },
       {
@@ -6512,8 +6508,8 @@
         "at": "2026-11-13T00:34:26+09:00",
         "title": "fix(frontend): 계정 화면 범위 이동 연결 (#31)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/3a9fd4b5ba8decb21915e4f5d269b7e5a13a8543",
-        "sha": "3a9fd4b5ba8d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/043ec056a11f15d87bd9b4a84cf62a3bff3de43a",
+        "sha": "043ec056a11f",
         "source": "commit-search"
       },
       {
@@ -6524,8 +6520,8 @@
         "at": "2026-11-13T00:27:31+09:00",
         "title": "feat(frontend): 팀 Apps 생성 연결 (#24)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d56d48ba1b67d7d9846865d6fd4f9d04d1e9ed7e",
-        "sha": "d56d48ba1b67",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5defa8efa80bbd54112fe0f6dfed03f3e93268c3",
+        "sha": "5defa8efa80b",
         "source": "commit-search"
       },
       {
@@ -6569,8 +6565,8 @@
         "at": "2026-11-13T00:22:14+09:00",
         "title": "fix(frontend): 팀 설정 앱 이동 범위 유지 (#29)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0171ced57b216cc7ed48fb49369c9aa341b95fd8",
-        "sha": "0171ced57b21",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/32ebb4deb41b726561b5e87a8f8700ee618e3207",
+        "sha": "32ebb4deb41b",
         "source": "commit-search"
       },
       {
@@ -6581,8 +6577,8 @@
         "at": "2026-11-13T00:21:22+09:00",
         "title": "feat(frontend): 앱 상세 범위 선택 연결 (#28)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0414776984e4c52b7c5f97a814e1556047c68556",
-        "sha": "0414776984e4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a7c514f5c11197890a51c1becc779888c2f61602",
+        "sha": "a7c514f5c111",
         "source": "commit-search"
       },
       {
@@ -6627,8 +6623,8 @@
         "at": "2026-11-13T00:15:03+09:00",
         "title": "fix(frontend): 팀 Database 상세 이동 범위 유지 (#27)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c9f5b0c46b4e8c96bcd9b2705fb9280897bfe49a",
-        "sha": "c9f5b0c46b4e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/cf343ed374e9368186cedf742065145427f62831",
+        "sha": "cf343ed374e9",
         "source": "commit-search"
       },
       {
@@ -6655,8 +6651,8 @@
         "at": "2026-11-13T00:12:05+09:00",
         "title": "feat(frontend): Database 팀 범위 연결 (#23)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a70947f086a29650a8146ae3c5c4de3c4655731d",
-        "sha": "a70947f086a2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f8b9e9b217057f8cf7f9e9c8a5523ab8f1132184",
+        "sha": "f8b9e9b21705",
         "source": "commit-search"
       },
       {
@@ -6683,8 +6679,8 @@
         "at": "2026-11-13T00:04:11+09:00",
         "title": "fix(frontend): 팀 앱 상세 이동 범위 유지 (#26)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/145d4637a4d3cb9bc31ab88c9a03dec8c24f23f8",
-        "sha": "145d4637a4d3",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/41bcd65bf0a1eb7ebfdb11eb9a049fc200ba5c79",
+        "sha": "41bcd65bf0a1",
         "source": "commit-search"
       },
       {
@@ -6711,8 +6707,8 @@
         "at": "2026-11-13T00:03:54+09:00",
         "title": "feat(frontend): 팀 Database 발급 연결 (#25)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8efd646ef034a2cddcc0b1c5b445243d947d424c",
-        "sha": "8efd646ef034",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/8bcec3ccff25b0cfac0ed7f500a5c8fade048614",
+        "sha": "8bcec3ccff25",
         "source": "commit-search"
       }
     ],
@@ -6806,8 +6802,8 @@
         "at": "2026-11-12T23:47:45+09:00",
         "title": "fix(frontend): 네트워크 범위 선택 상태 표시 (#22)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/76c80ed74260319b382bdfbe33de396199c5c48c",
-        "sha": "76c80ed74260",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c3a18bdb06b716b5fffdd24f180f47ba9d170ed4",
+        "sha": "c3a18bdb06b7",
         "source": "commit-search"
       },
       {
@@ -6835,8 +6831,8 @@
         "at": "2026-11-12T23:30:39+09:00",
         "title": "fix(frontend): 팀 만들기와 상태 페이지 이동 연결 (#20)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b674c527fe5a1cf5927733b379b61c894672beb1",
-        "sha": "b674c527fe5a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1e0d0e26bedfea7b0ddc8cfd8e2fbbd9d8ab760d",
+        "sha": "1e0d0e26bedf",
         "source": "commit-search"
       },
       {
@@ -6864,8 +6860,8 @@
         "at": "2026-11-12T23:29:12+09:00",
         "title": "feat(frontend): 팀 Apps 목록 연결 (#21)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/c45dd58eed1ad8d64e2f17b9437b1277af2917bc",
-        "sha": "c45dd58eed1a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f0a139cf039a67429f27b377b37d35ee2a34d717",
+        "sha": "f0a139cf039a",
         "source": "commit-search"
       },
       {
@@ -6876,8 +6872,8 @@
         "at": "2026-11-12T23:05:00+09:00",
         "title": "feat(frontend): 개인 홈에서 팀 범위 선택 (#19)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5908e465ce1d3dcefa07b8572bb339dfc510c492",
-        "sha": "5908e465ce1d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/0f740bb5df971ba6c180591945bd6ee7b45789a3",
+        "sha": "0f740bb5df97",
         "source": "commit-search"
       },
       {
@@ -6905,8 +6901,8 @@
         "at": "2026-11-12T22:48:24+09:00",
         "title": "fix(frontend): 상태 페이지 내비게이션 연결 (#18)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ab737f34a03e3179649b5a8d46e13131ff38214d",
-        "sha": "ab737f34a03e",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/574e1aec32a54eb680c720ba9054726c2ead7d76",
+        "sha": "574e1aec32a5",
         "source": "commit-search"
       },
       {
@@ -6951,8 +6947,8 @@
         "at": "2026-11-12T22:07:07+09:00",
         "title": "feat(frontend): implement admin infrastructure overview (#17)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ae24ff3a0be493881b899377238cb17a55f4ab90",
-        "sha": "ae24ff3a0be4",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/badeec9d46eab2070d8e9ea3b6262802eedc0f2b",
+        "sha": "badeec9d46ea",
         "source": "commit-search"
       },
       {
@@ -6963,8 +6959,8 @@
         "at": "2026-11-12T21:54:23+09:00",
         "title": "feat(frontend): implement public API status page (#16)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a68be9dff21670c0d07567f164b491834a9e5099",
-        "sha": "a68be9dff216",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d73332f1d56f4dea18ca4eb5cb15cd1c0a1dc53b",
+        "sha": "d73332f1d56f",
         "source": "commit-search"
       },
       {
@@ -7009,8 +7005,8 @@
         "at": "2026-11-12T21:45:03+09:00",
         "title": "feat(frontend): implement notifications and notification settings (#15)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e3d59f245ed5f5753b256a160fee085c21b9f5fd",
-        "sha": "e3d59f245ed5",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d396145338943d94515f9842a051a260f1de4d81",
+        "sha": "d39614533894",
         "source": "commit-search"
       },
       {
@@ -7021,8 +7017,8 @@
         "at": "2026-11-12T21:32:06+09:00",
         "title": "feat(frontend): implement contracted network controls (#14)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/90d54ceb34b6b197406aa49e913021fbc2ef78e9",
-        "sha": "90d54ceb34b6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2512c9f3d9f3048c1543d0642b85eef4fbd65f7c",
+        "sha": "2512c9f3d9f3",
         "source": "commit-search"
       },
       {
@@ -7067,8 +7063,8 @@
         "at": "2026-11-12T20:52:02+09:00",
         "title": "feat(frontend): implement team contract operations (#13)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/5b3ecd3a910301223fedd2c97ec2771db99d703b",
-        "sha": "5b3ecd3a9103",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/79da13ffdc1948df1f937fad894f733de7e83db2",
+        "sha": "79da13ffdc19",
         "source": "commit-search"
       },
       {
@@ -7096,8 +7092,8 @@
         "at": "2026-11-12T20:45:04+09:00",
         "title": "feat(frontend): implement personal resources overview (#12)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/221895ce7b11c2ed8851b0c828cc37c8d6e235e7",
-        "sha": "221895ce7b11",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a89fbc04fe9350bd6eed7617e258bb4ab3232d20",
+        "sha": "a89fbc04fe93",
         "source": "commit-search"
       },
       {
@@ -7125,8 +7121,8 @@
         "at": "2026-11-12T20:22:35+09:00",
         "title": "feat: Apps 계약 기능 구현 (#11)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/b8af39a6be4c4e872e8a0665d19c5ba5bef10a77",
-        "sha": "b8af39a6be4c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2a911570e6090ec661ca38023917ee7cbb85e7ec",
+        "sha": "2a911570e609",
         "source": "commit-search"
       },
       {
@@ -7154,8 +7150,8 @@
         "at": "2026-11-12T19:50:05+09:00",
         "title": "feat: Database 계약 기능 구현 (#10)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bdbf4160d812adaa146c6017610166032e6be3d8",
-        "sha": "bdbf4160d812",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/04e40db855e368529e9e77af98fa05b5944c986e",
+        "sha": "04e40db855e3",
         "source": "commit-search"
       },
       {
@@ -7183,8 +7179,8 @@
         "at": "2026-11-12T16:38:56+09:00",
         "title": "feat: Database 목록 화면 구현 (#9)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e7377bd3f1571c246d5b4eb56f8aaa7041d91d54",
-        "sha": "e7377bd3f157",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/e420d49ef22f45ba60de0e4812f8cd37cc593032",
+        "sha": "e420d49ef22f",
         "source": "commit-search"
       },
       {
@@ -7195,8 +7191,8 @@
         "at": "2026-11-12T16:14:00+09:00",
         "title": "feat: Database 목록 API 기반 추가 (#8)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2c5d247672a679c1f1f23810ff20968ae3cb7488",
-        "sha": "2c5d247672a6",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/274457c107e24c18f4ee5ad499cfa2647d4bd9e4",
+        "sha": "274457c107e2",
         "source": "commit-search"
       },
       {
@@ -7241,8 +7237,8 @@
         "at": "2026-11-12T16:02:47+09:00",
         "title": "feat: 인증 사용자 정보 세션 연결 (#7)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/571b85692bedf475a8e7d69a9ecfc6882ea7c598",
-        "sha": "571b85692bed",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/fb6446cd37beb18f45eb9f027c73a12445d4da9b",
+        "sha": "fb6446cd37be",
         "source": "commit-search"
       },
       {
@@ -7270,8 +7266,8 @@
         "at": "2026-11-12T15:57:12+09:00",
         "title": "feat: 학생 앱 공통 셸 구현 (#6)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/a8a99fd3c50d22805317dda66f83ad8f560427f8",
-        "sha": "a8a99fd3c50d",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/ccd116281f875373d01efd0d443f43d849a787d1",
+        "sha": "ccd116281f87",
         "source": "commit-search"
       },
       {
@@ -7299,8 +7295,8 @@
         "at": "2026-11-12T15:46:14+09:00",
         "title": "feat: DataGSM 인증 콜백과 오류 처리 (#5)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/15d48b0025c1e5cd8ef2a54dee41360c47e0c7c6",
-        "sha": "15d48b0025c1",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f891e8c99ff20f1493dc5ba36b6ceba8e9651763",
+        "sha": "f891e8c99ff2",
         "source": "commit-search"
       },
       {
@@ -7328,8 +7324,8 @@
         "at": "2026-11-12T15:36:47+09:00",
         "title": "feat: DataGSM 로그인 화면 구현 (#4)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/dccc78293fa16ccbd6b88ea8238d8242b5be090f",
-        "sha": "dccc78293fa1",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/40a5665c28d090913a26213a81c4a2549f4125ff",
+        "sha": "40a5665c28d0",
         "source": "commit-search"
       },
       {
@@ -7357,8 +7353,8 @@
         "at": "2026-11-12T15:17:42+09:00",
         "title": "fix: Figma 공통 컴포넌트 디자인 대조 반영 (#3)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/022ad82c7c2ab27b69c60d9e7b6b7188966f676b",
-        "sha": "022ad82c7c2a",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d857ffe83d6538cda970afb3c44a39c8b3cf611f",
+        "sha": "d857ffe83d65",
         "source": "commit-search"
       },
       {
@@ -7386,8 +7382,8 @@
         "at": "2026-11-12T14:43:22+09:00",
         "title": "feat: Figma 공통 컴포넌트 기반 추가 (#2)",
         "repo": "GSMSV/GSMSV-Client-V2",
-        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/f3468d23bb4c03a6bfb50875b43dfa0694d36f8a",
-        "sha": "f3468d23bb4c",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/51ee1a1a792ee23945481e697f0855c7aeb7d260",
+        "sha": "51ee1a1a792e",
         "source": "commit-search"
       }
     ],
