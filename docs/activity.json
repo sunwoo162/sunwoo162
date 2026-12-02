@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-01T11:46:47.341200+00:00",
+  "updated_at": "2026-12-02T10:49:25.363506+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -729,29 +729,47 @@
       "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-11-30": {
-      "state": "indexed",
-      "checked_at": "2026-12-01T11:46:29.916816+00:00",
+      "state": "limited",
+      "checked_at": "2026-12-02T10:48:42.209068+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [],
+      "notes": [
+        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
+      ],
       "commit_scope": "GitHub commit-search index (not all unmerged branches)",
       "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-01": {
-      "state": "indexed",
-      "checked_at": "2026-12-01T11:46:45.017981+00:00",
+      "state": "limited",
+      "checked_at": "2026-12-02T10:48:56.098729+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [],
+      "notes": [
+        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
+      ],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-02": {
+      "state": "limited",
+      "checked_at": "2026-12-02T10:49:08.960728+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [
+        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
+      ],
       "commit_scope": "GitHub commit-search index (not all unmerged branches)",
       "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
+    "2026-12-02": [],
     "2026-12-01": [],
     "2026-11-30": [
       {
