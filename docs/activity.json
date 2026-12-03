@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-02T10:49:25.363506+00:00",
+  "updated_at": "2026-12-03T13:22:12.864534+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -743,7 +743,7 @@
     },
     "2026-12-01": {
       "state": "limited",
-      "checked_at": "2026-12-02T10:48:56.098729+00:00",
+      "checked_at": "2026-12-03T13:21:05.260391+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -756,7 +756,20 @@
     },
     "2026-12-02": {
       "state": "limited",
-      "checked_at": "2026-12-02T10:49:08.960728+00:00",
+      "checked_at": "2026-12-03T13:21:18.735007+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [
+        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
+      ],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-03": {
+      "state": "limited",
+      "checked_at": "2026-12-03T13:21:55.189874+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -769,6 +782,119 @@
     }
   },
   "days": {
+    "2026-12-03": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-03",
+        "time": "18:22",
+        "at": "2026-12-03T18:22:17+09:00",
+        "title": "feat(admin): 공지 등록·수정 후 저장 완료 안내 모달 표시",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/pull/122",
+        "number": 122,
+        "status": "merged",
+        "commits_url": "https://github.com/gsmoj/gsmoj/pull/122/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-03",
+        "time": "18:22",
+        "at": "2026-12-03T18:22:16+09:00",
+        "title": "Merge pull request #122 from gsmoj/feat/news-save-modal",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/commit/92dd614d1b47d02a6643b5d8b803db024f43f335",
+        "sha": "92dd614d1b47",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-03",
+        "time": "18:03",
+        "at": "2026-12-03T18:03:52+09:00",
+        "title": "Merge pull request #120 from gsmoj/fix/editor-visual-default",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/commit/a1662d569d9da23877df41fd07a0b244b3ea7ffb",
+        "sha": "a1662d569d9d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-03",
+        "time": "18:03",
+        "at": "2026-12-03T18:03:52+09:00",
+        "title": "fix(admin): 공지·대회 설명 입력칸이 문법 대신 글만 보이도록 수정",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/pull/120",
+        "number": 120,
+        "status": "merged",
+        "commits_url": "https://github.com/gsmoj/gsmoj/pull/120/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-03",
+        "time": "17:00",
+        "at": "2026-12-03T17:00:30+09:00",
+        "title": "Merge pull request #118 from gsmoj/fix/admin-edit-editor",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/commit/afea3ea0c90f4efb3fb14dadc8d85ad71f25af48",
+        "sha": "afea3ea0c90f",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-03",
+        "time": "17:00",
+        "at": "2026-12-03T17:00:30+09:00",
+        "title": "feat(admin): 공지·대회 등록·수정 화면을 문제 등록과 같은 편집기로 통일",
+        "repo": "gsmoj/gsmoj",
+        "url": "https://github.com/gsmoj/gsmoj/pull/118",
+        "number": 118,
+        "status": "merged",
+        "commits_url": "https://github.com/gsmoj/gsmoj/pull/118/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-03",
+        "time": "09:29",
+        "at": "2026-12-03T09:29:46+09:00",
+        "title": "Add Chrome integration smoke test",
+        "repo": "sunwoo162/personal-workspace",
+        "url": "https://github.com/sunwoo162/personal-workspace/commit/68c32f3f8d4285187276741aa2f9de04d673b783",
+        "sha": "68c32f3f8d42",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-03",
+        "time": "09:28",
+        "at": "2026-12-03T09:28:40+09:00",
+        "title": "Build local-first personal workspace",
+        "repo": "sunwoo162/personal-workspace",
+        "url": "https://github.com/sunwoo162/personal-workspace/commit/b8c9aa2657e79efdffc2c780a7fea00fd24d22a1",
+        "sha": "b8c9aa2657e7",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-02": [],
     "2026-12-01": [],
     "2026-11-30": [
