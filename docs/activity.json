@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-03T13:22:12.864534+00:00",
+  "updated_at": "2026-12-03T20:26:21.838273+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -569,7 +569,7 @@
     },
     "2026-11-14": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:06:46.545376+00:00",
+      "checked_at": "2026-12-03T20:17:48.344700+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -579,7 +579,7 @@
     },
     "2026-11-15": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:07:17.184999+00:00",
+      "checked_at": "2026-12-03T20:18:18.046711+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -589,7 +589,7 @@
     },
     "2026-11-16": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:07:35.887142+00:00",
+      "checked_at": "2026-12-03T20:18:57.603842+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -599,7 +599,7 @@
     },
     "2026-11-17": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:07:52.962525+00:00",
+      "checked_at": "2026-12-03T20:19:14.173687+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -609,7 +609,7 @@
     },
     "2026-11-18": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:08:10.067446+00:00",
+      "checked_at": "2026-12-03T20:19:53.968112+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -619,7 +619,7 @@
     },
     "2026-11-19": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:08:26.761167+00:00",
+      "checked_at": "2026-12-03T20:20:10.563557+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -629,7 +629,7 @@
     },
     "2026-11-20": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:09:06.620346+00:00",
+      "checked_at": "2026-12-03T20:20:25.979893+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -639,7 +639,7 @@
     },
     "2026-11-21": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:09:21.449304+00:00",
+      "checked_at": "2026-12-03T20:21:44.804058+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -649,7 +649,7 @@
     },
     "2026-11-22": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:09:59.736794+00:00",
+      "checked_at": "2026-12-03T20:21:58.497778+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -659,7 +659,7 @@
     },
     "2026-11-23": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:10:13.892113+00:00",
+      "checked_at": "2026-12-03T20:22:12.457130+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -669,7 +669,7 @@
     },
     "2026-11-24": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:10:27.653740+00:00",
+      "checked_at": "2026-12-03T20:22:48.552354+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -679,7 +679,7 @@
     },
     "2026-11-25": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:10:41.416896+00:00",
+      "checked_at": "2026-12-03T20:23:02.723902+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:11:19.256248+00:00",
+      "checked_at": "2026-12-03T20:23:17.938815+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,7 +699,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:11:34.327471+00:00",
+      "checked_at": "2026-12-03T20:23:54.837128+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -709,7 +709,7 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-12-01T09:11:50.590556+00:00",
+      "checked_at": "2026-12-03T20:24:10.303766+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -719,69 +719,67 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-12-01T11:46:15.325940+00:00",
+      "checked_at": "2026-12-03T20:24:25.645274+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-11-30": {
-      "state": "limited",
-      "checked_at": "2026-12-02T10:48:42.209068+00:00",
+      "state": "indexed",
+      "checked_at": "2026-12-03T20:25:02.561671+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [
-        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
-      ],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-01": {
-      "state": "limited",
-      "checked_at": "2026-12-03T13:21:05.260391+00:00",
+      "state": "indexed",
+      "checked_at": "2026-12-03T20:25:17.500883+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [
-        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
-      ],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-02": {
-      "state": "limited",
-      "checked_at": "2026-12-03T13:21:18.735007+00:00",
+      "state": "indexed",
+      "checked_at": "2026-12-03T20:25:30.617642+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [
-        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
-      ],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-03": {
-      "state": "limited",
-      "checked_at": "2026-12-03T13:21:55.189874+00:00",
+      "state": "indexed",
+      "checked_at": "2026-12-03T20:26:07.634322+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [
-        "sunwoo162/iseol-bot 브랜치가 20개를 넘어 일부만 조회"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+    },
+    "2026-12-04": {
+      "state": "indexed",
+      "checked_at": "2026-12-03T20:26:21.838183+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
       ],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
+    "2026-12-04": [],
     "2026-12-03": [
       {
         "kind": "pr",
@@ -1617,7 +1615,84 @@
         ]
       }
     ],
-    "2026-11-25": [],
+    "2026-11-25": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-11-25",
+        "time": "18:29",
+        "at": "2026-11-25T18:29:22+09:00",
+        "title": "DEV-01 / CAL-01: isolated enterprise calendar pilot",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/1",
+        "number": 1,
+        "status": "open",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/1/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-25",
+        "time": "18:21",
+        "at": "2026-11-25T18:21:35+09:00",
+        "title": "docs: register initial Tutorio and contest intake",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/commit/88482c3cb8f822431cff22b80ff13a8482ef9a22",
+        "sha": "88482c3cb8f8",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-25",
+        "time": "18:10",
+        "at": "2026-11-25T18:10:41+09:00",
+        "title": "docs: define safe development entry and verification gates",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/commit/3cf72bfc07969d390453a911e95994332dcfb511",
+        "sha": "3cf72bfc0796",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-25",
+        "time": "18:09",
+        "at": "2026-11-25T18:09:39+09:00",
+        "title": "docs: import verified v3.1 design baseline (30 originals)",
+        "repo": "guinyoon/company-handbook",
+        "url": "https://github.com/guinyoon/company-handbook/commit/aa959cdff5c1e0db8bb1702af291ecdc65032f09",
+        "sha": "aa959cdff5c1",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-25",
+        "time": "18:08",
+        "at": "2026-11-25T18:08:24+09:00",
+        "title": "docs: initialize enterprise development boundary",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/commit/a7d840ae729d27c7a142a812e0a41c14fa259327",
+        "sha": "a7d840ae729d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-11-25",
+        "time": "18:08",
+        "at": "2026-11-25T18:08:09+09:00",
+        "title": "docs: initialize private company handbook",
+        "repo": "guinyoon/company-handbook",
+        "url": "https://github.com/guinyoon/company-handbook/commit/05d2ec204547bd2e1a413ee3dd5390f60a051ef7",
+        "sha": "05d2ec204547",
+        "source": "commit-search"
+      }
+    ],
     "2026-11-24": [],
     "2026-11-23": [
       {
