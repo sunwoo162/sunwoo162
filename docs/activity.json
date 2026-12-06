@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T07:28:29.589856+00:00",
+  "updated_at": "2026-12-06T17:06:16.206486+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -780,7 +780,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-06T07:28:11.027869+00:00",
+      "checked_at": "2026-12-06T17:05:42.084212+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -791,7 +791,18 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-06T07:28:23.045744+00:00",
+      "checked_at": "2026-12-06T17:05:55.203195+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-07": {
+      "state": "indexed",
+      "checked_at": "2026-12-06T17:06:08.404770+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -802,6 +813,28 @@
     }
   },
   "days": {
+    "2026-12-07": [
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-07",
+        "time": "01:41",
+        "at": "2026-12-07T01:41:02+09:00",
+        "title": "[QA][M07] 공고 링크 없는 HTML 응답을 정상 수집 완료로 오판",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/issues/3"
+      },
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-07",
+        "time": "01:41",
+        "at": "2026-12-07T01:41:00+09:00",
+        "title": "[QA][M07] 일부 수집처가 누락된 원장에서 전체 확인 완료로 표시됨",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/issues/2"
+      }
+    ],
     "2026-12-06": [],
     "2026-12-05": [],
     "2026-12-04": [],
