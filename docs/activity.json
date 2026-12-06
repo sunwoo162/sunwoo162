@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-06T17:06:16.206486+00:00",
+  "updated_at": "2026-12-06T23:20:39.686630+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -780,7 +780,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-06T17:05:42.084212+00:00",
+      "checked_at": "2026-12-06T23:20:05.830740+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -791,7 +791,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-06T17:05:55.203195+00:00",
+      "checked_at": "2026-12-06T23:20:18.772072+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -802,7 +802,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-06T17:06:08.404770+00:00",
+      "checked_at": "2026-12-06T23:20:31.702684+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -814,6 +814,26 @@
   },
   "days": {
     "2026-12-07": [
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-07",
+        "time": "06:50",
+        "at": "2026-12-07T06:50:49+09:00",
+        "title": "[QA][M10/M11] R-2 organizer 필드 추가 후 이전 v1 공고 소비자가 신규 공고를 거부",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/issues/5"
+      },
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-07",
+        "time": "06:49",
+        "at": "2026-12-07T06:49:37+09:00",
+        "title": "[QA][M04] 최신 공식 확인 결과가 있는데 이전 마감 정보가 확정됨",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/issues/4"
+      },
       {
         "kind": "issue",
         "event": "opened",
