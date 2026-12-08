@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T07:40:54.074093+00:00",
+  "updated_at": "2026-12-08T20:24:08.428369+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -800,7 +800,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-08T07:40:38.624877+00:00",
+      "checked_at": "2026-12-08T20:23:27.190101+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -811,7 +811,18 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-08T07:40:52.084250+00:00",
+      "checked_at": "2026-12-08T20:23:43.306694+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-09": {
+      "state": "indexed",
+      "checked_at": "2026-12-08T20:23:59.303893+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -822,21 +833,393 @@
     }
   },
   "days": {
+    "2026-12-09": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "01:03",
+        "at": "2026-12-09T01:03:24+09:00",
+        "title": "docs(program): record mobile lease fix",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/27",
+        "number": 27,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/27/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:59",
+        "at": "2026-12-09T00:59:52+09:00",
+        "title": "fix(discord): align mobile worker lease clock",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/26",
+        "number": 26,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/26/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:53",
+        "at": "2026-12-09T00:53:44+09:00",
+        "title": "docs(program): record composed debate walkthrough",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/25",
+        "number": 25,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/25/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:51",
+        "at": "2026-12-09T00:51:18+09:00",
+        "title": "feat(discord): demo composed debate application",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/24",
+        "number": 24,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/24/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:44",
+        "at": "2026-12-09T00:44:42+09:00",
+        "title": "docs(program): record default-off debate gate",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/23",
+        "number": 23,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/23/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:40",
+        "at": "2026-12-09T00:40:46+09:00",
+        "title": "feat(discord): gate dual-bot debate startup",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/22",
+        "number": 22,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/22/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:36",
+        "at": "2026-12-09T00:36:31+09:00",
+        "title": "docs(program): record synthetic debate transport demo",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/21",
+        "number": 21,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/21/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "00:32",
+        "at": "2026-12-09T00:32:28+09:00",
+        "title": "feat(discord): add synthetic debate transport demo",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/20",
+        "number": 20,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/20/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-12-08": [
       {
         "kind": "pr",
-        "event": "opened",
+        "event": "merged",
         "date": "2026-12-08",
-        "time": "15:16",
-        "at": "2026-12-08T15:16:37+09:00",
+        "time": "20:58",
+        "at": "2026-12-08T20:58:35+09:00",
+        "title": "docs(program): record dual-bot application bundle",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/19",
+        "number": 19,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/19/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:54",
+        "at": "2026-12-08T20:54:35+09:00",
+        "title": "feat(discord): compose dual-bot debate application",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/18",
+        "number": 18,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/18/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:46",
+        "at": "2026-12-08T20:46:48+09:00",
+        "title": "feat(discord): add owner publication recovery actions",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/17",
+        "number": 17,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/17/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:41",
+        "at": "2026-12-08T20:41:18+09:00",
+        "title": "feat(discord): add durable debate turn publication",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/16",
+        "number": 16,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/16/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:34",
+        "at": "2026-12-08T20:34:34+09:00",
+        "title": "feat(discord): add owner debate slash adapter",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/15",
+        "number": 15,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/15/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:28",
+        "at": "2026-12-08T20:28:16+09:00",
+        "title": "feat(discord): add owner debate session controller",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/14",
+        "number": 14,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/14/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:24",
+        "at": "2026-12-08T20:24:04+09:00",
+        "title": "feat(discord): pass mention text into debate agents",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/13",
+        "number": 13,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/13/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:15",
+        "at": "2026-12-08T20:15:32+09:00",
+        "title": "docs(program): record BOT-01 runtime integration",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/12",
+        "number": 12,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/12/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:11",
+        "at": "2026-12-08T20:11:31+09:00",
+        "title": "feat(discord): resolve active debate message bindings",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/11",
+        "number": 11,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/11/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:06",
+        "at": "2026-12-08T20:06:40+09:00",
+        "title": "feat(discord): compose durable debate mention runtime",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/10",
+        "number": 10,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/10/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "20:02",
+        "at": "2026-12-08T20:02:03+09:00",
+        "title": "docs(program): record MRO integration results",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/9",
+        "number": 9,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/9/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "19:53",
+        "at": "2026-12-08T19:53:24+09:00",
+        "title": "feat(mro): connect Jebris mobile command entry",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/pull/1",
+        "number": 1,
+        "status": "merged",
+        "commits_url": "https://github.com/sunwoo162/jebris/pull/1/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-08",
+        "time": "19:53",
+        "at": "2026-12-08T19:53:23+09:00",
+        "title": "feat(mro): connect Jebris mobile command entry (#1)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/4b19a8905fe7f8b258c439dd352c6c6aed215dab",
+        "sha": "4b19a8905fe7",
+        "source": "branch-scan"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "19:53",
+        "at": "2026-12-08T19:53:08+09:00",
+        "title": "feat(mro): align mobile reads and persist debate mentions",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/8",
+        "number": 8,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/8/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-08",
+        "time": "19:20",
+        "at": "2026-12-08T19:20:56+09:00",
         "title": "feat: contest flow and mobile operations prototype",
         "repo": "guinyoon/career-on",
         "url": "https://github.com/guinyoon/career-on/pull/7",
         "number": 7,
-        "status": "open",
+        "status": "merged",
         "commits_url": "https://github.com/guinyoon/career-on/pull/7/commits",
         "events": [
-          "opened"
+          "opened",
+          "merged"
         ]
       },
       {

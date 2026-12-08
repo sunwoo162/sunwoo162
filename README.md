@@ -1,10 +1,16 @@
-### Today · 2026-12-08
+### Today · 2026-12-09
 
-**0 Commits** · **2 PRs** · **0 Issues**
+**0 Commits** · **8 PRs** · **0 Issues**
 
 | 시간(KST) | 종류 | 작업 | 저장소 |
 |:--:|:--|:--|:--|
-| 15:16 | PR | [feat: contest flow and mobile operations prototype (opened)](https://github.com/guinyoon/career-on/pull/7) | guinyoon/career-on |
-| 11:50 | PR | [docs(program): 2026-12-08 전체 현황·앞으로 할 일 인수인계 (opened)](https://github.com/guinyoon/career-on/pull/6) | guinyoon/career-on |
+| 01:03 | PR | [docs(program): record mobile lease fix (opened/merged)](https://github.com/guinyoon/career-on/pull/27) | guinyoon/career-on |
+| 00:59 | PR | [fix(discord): align mobile worker lease clock (opened/merged)](https://github.com/guinyoon/career-on/pull/26) | guinyoon/career-on |
+| 00:53 | PR | [docs(program): record composed debate walkthrough (opened/merged)](https://github.com/guinyoon/career-on/pull/25) | guinyoon/career-on |
+| 00:51 | PR | [feat(discord): demo composed debate application (opened/merged)](https://github.com/guinyoon/career-on/pull/24) | guinyoon/career-on |
+| 00:44 | PR | [docs(program): record default-off debate gate (opened/merged)](https://github.com/guinyoon/career-on/pull/23) | guinyoon/career-on |
+| 00:40 | PR | [feat(discord): gate dual-bot debate startup (opened/merged)](https://github.com/guinyoon/career-on/pull/22) | guinyoon/career-on |
+| 00:36 | PR | [docs(program): record synthetic debate transport demo (opened/merged)](https://github.com/guinyoon/career-on/pull/21) | guinyoon/career-on |
+| 00:32 | PR | [feat(discord): add synthetic debate transport demo (opened/merged)](https://github.com/guinyoon/career-on/pull/20) | guinyoon/career-on |
 
 [View all activity →](https://sunwoo162.github.io/sunwoo162/)
