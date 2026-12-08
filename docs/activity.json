@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-08T06:38:03.398186+00:00",
+  "updated_at": "2026-12-08T07:40:54.074093+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -789,33 +789,36 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-08T06:37:36.451575+00:00",
+      "checked_at": "2026-12-08T07:40:24.841796+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-08T06:37:49.875669+00:00",
+      "checked_at": "2026-12-08T07:40:38.624877+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-08T06:38:03.398095+00:00",
+      "checked_at": "2026-12-08T07:40:52.084250+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
@@ -826,7 +829,7 @@
         "date": "2026-12-08",
         "time": "15:16",
         "at": "2026-12-08T15:16:37+09:00",
-        "title": "feat: contest actions and dual bot debate engine",
+        "title": "feat: contest flow and mobile operations prototype",
         "repo": "guinyoon/career-on",
         "url": "https://github.com/guinyoon/career-on/pull/7",
         "number": 7,
