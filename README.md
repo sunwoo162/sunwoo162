@@ -1,9 +1,13 @@
 ### Today · 2026-12-09
 
-**0 Commits** · **8 PRs** · **0 Issues**
+**0 Commits** · **12 PRs** · **0 Issues**
 
 | 시간(KST) | 종류 | 작업 | 저장소 |
 |:--:|:--|:--|:--|
+| 13:22 | PR | [feat(discord): add remote result refresh button (opened/merged)](https://github.com/guinyoon/career-on/pull/31) | guinyoon/career-on |
+| 13:17 | PR | [fix(discord): bound relay response reads (opened/merged)](https://github.com/guinyoon/career-on/pull/30) | guinyoon/career-on |
+| 13:05 | PR | [docs(program): record mobile factory handler port (opened/merged)](https://github.com/guinyoon/career-on/pull/29) | guinyoon/career-on |
+| 13:02 | PR | [feat(discord): add remote factory handler port (opened/merged)](https://github.com/guinyoon/career-on/pull/28) | guinyoon/career-on |
 | 01:03 | PR | [docs(program): record mobile lease fix (opened/merged)](https://github.com/guinyoon/career-on/pull/27) | guinyoon/career-on |
 | 00:59 | PR | [fix(discord): align mobile worker lease clock (opened/merged)](https://github.com/guinyoon/career-on/pull/26) | guinyoon/career-on |
 | 00:53 | PR | [docs(program): record composed debate walkthrough (opened/merged)](https://github.com/guinyoon/career-on/pull/25) | guinyoon/career-on |
