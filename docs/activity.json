@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-09T05:42:55.260145+00:00",
+  "updated_at": "2026-12-09T20:54:06.285416+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -810,7 +810,7 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-09T05:42:32.889133+00:00",
+      "checked_at": "2026-12-09T20:53:26.580852+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -821,7 +821,18 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-09T05:42:47.697518+00:00",
+      "checked_at": "2026-12-09T20:53:42.061283+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-10": {
+      "state": "indexed",
+      "checked_at": "2026-12-09T20:53:56.935754+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -832,21 +843,114 @@
     }
   },
   "days": {
+    "2026-12-10": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "00:47",
+        "at": "2026-12-10T00:47:14+09:00",
+        "title": "feat(contracts): add F-4 evidence response fixture",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/44",
+        "number": 44,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/44/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "00:36",
+        "at": "2026-12-10T00:36:56+09:00",
+        "title": "feat(evidence): bind artifacts to submission manifests",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/pull/3",
+        "number": 3,
+        "status": "merged",
+        "commits_url": "https://github.com/sunwoo162/jebris/pull/3/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-10",
+        "time": "00:36",
+        "at": "2026-12-10T00:36:55+09:00",
+        "title": "feat(evidence): bind artifacts to submission manifests (#3)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/9b62f7801479fdee09fd6419f20d46cae469c1f8",
+        "sha": "9b62f7801479",
+        "source": "branch-scan"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "00:26",
+        "at": "2026-12-10T00:26:38+09:00",
+        "title": "feat(evidence): add confirmed artifact declarations",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/pull/2",
+        "number": 2,
+        "status": "merged",
+        "commits_url": "https://github.com/sunwoo162/jebris/pull/2/commits",
+        "events": [
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-10",
+        "time": "00:26",
+        "at": "2026-12-10T00:26:38+09:00",
+        "title": "feat(evidence): add confirmed artifact declarations (#2)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/c9e21df2031f229faa5ecb527e6a2b6c71f60128",
+        "sha": "c9e21df2031f",
+        "source": "branch-scan"
+      }
+    ],
     "2026-12-09": [
       {
         "kind": "pr",
         "event": "opened",
         "date": "2026-12-09",
-        "time": "14:41",
-        "at": "2026-12-09T14:41:03+09:00",
+        "time": "14:59",
+        "at": "2026-12-09T14:59:18+09:00",
+        "title": "feat(evidence): add confirmed artifact declarations",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/pull/2",
+        "number": 2,
+        "status": "merged",
+        "commits_url": "https://github.com/sunwoo162/jebris/pull/2/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-09",
+        "time": "14:42",
+        "at": "2026-12-09T14:42:54+09:00",
         "title": "docs(program): record Codex cancellation merge",
         "repo": "guinyoon/career-on",
         "url": "https://github.com/guinyoon/career-on/pull/43",
         "number": 43,
-        "status": "open",
+        "status": "merged",
         "commits_url": "https://github.com/guinyoon/career-on/pull/43/commits",
         "events": [
-          "opened"
+          "opened",
+          "merged"
         ]
       },
       {
