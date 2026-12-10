@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-09T20:54:06.285416+00:00",
+  "updated_at": "2026-12-10T08:42:30.627244+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -629,7 +629,7 @@
     },
     "2026-11-20": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:18:42.205207+00:00",
+      "checked_at": "2026-12-10T08:35:15.701445+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -639,7 +639,7 @@
     },
     "2026-11-21": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:18:55.661329+00:00",
+      "checked_at": "2026-12-10T08:35:32.541227+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -649,7 +649,7 @@
     },
     "2026-11-22": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:19:09.157008+00:00",
+      "checked_at": "2026-12-10T08:35:47.146896+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -659,7 +659,7 @@
     },
     "2026-11-23": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:19:22.452282+00:00",
+      "checked_at": "2026-12-10T08:36:23.284806+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -669,7 +669,7 @@
     },
     "2026-11-24": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:19:35.363199+00:00",
+      "checked_at": "2026-12-10T08:36:36.948655+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -679,7 +679,7 @@
     },
     "2026-11-25": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:19:48.733002+00:00",
+      "checked_at": "2026-12-10T08:36:51.264457+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:20:04.287657+00:00",
+      "checked_at": "2026-12-10T08:37:29.339253+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,7 +699,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:20:18.440818+00:00",
+      "checked_at": "2026-12-10T08:37:44.020049+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -709,7 +709,7 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:20:32.919000+00:00",
+      "checked_at": "2026-12-10T08:38:00.404865+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -719,7 +719,7 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:20:47.307926+00:00",
+      "checked_at": "2026-12-10T08:38:39.704571+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -729,7 +729,7 @@
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:21:01.086809+00:00",
+      "checked_at": "2026-12-10T08:38:54.250411+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -739,7 +739,7 @@
     },
     "2026-12-01": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:21:14.944996+00:00",
+      "checked_at": "2026-12-10T08:39:09.518227+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -749,7 +749,7 @@
     },
     "2026-12-02": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:21:27.929292+00:00",
+      "checked_at": "2026-12-10T08:39:46.312576+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -759,7 +759,7 @@
     },
     "2026-12-03": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:21:41.754563+00:00",
+      "checked_at": "2026-12-10T08:40:00.564171+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -769,7 +769,7 @@
     },
     "2026-12-04": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:21:55.777289+00:00",
+      "checked_at": "2026-12-10T08:40:16.213305+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -779,7 +779,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:22:08.464537+00:00",
+      "checked_at": "2026-12-10T08:40:51.943554+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -789,7 +789,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-09T04:22:21.800365+00:00",
+      "checked_at": "2026-12-10T08:41:06.101980+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -799,51 +799,115 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-09T05:42:17.793769+00:00",
+      "checked_at": "2026-12-10T08:41:20.095339+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-09T20:53:26.580852+00:00",
+      "checked_at": "2026-12-10T08:41:35.888405+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-09T20:53:42.061283+00:00",
+      "checked_at": "2026-12-10T08:42:15.076287+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-09T20:53:56.935754+00:00",
+      "checked_at": "2026-12-10T08:42:30.627144+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
     "2026-12-10": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "08:49",
+        "at": "2026-12-10T08:49:24+09:00",
+        "title": "BOT-01: plan debate commands for both bot apps",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/47",
+        "number": 47,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/47/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "08:32",
+        "at": "2026-12-10T08:32:47+09:00",
+        "title": "MRO-02: abort relay requests on shutdown",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/46",
+        "number": 46,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/46/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "08:18",
+        "at": "2026-12-10T08:18:07+09:00",
+        "title": "PS-I5: bypass proxies for loopback Studio calls",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/pull/4",
+        "number": 4,
+        "status": "merged",
+        "commits_url": "https://github.com/sunwoo162/jebris/pull/4/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-10",
+        "time": "08:18",
+        "at": "2026-12-10T08:18:01+09:00",
+        "title": "BOT-01: guard dual-bot client identity",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/45",
+        "number": 45,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/45/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
       {
         "kind": "pr",
         "event": "merged",
@@ -879,18 +943,6 @@
         ]
       },
       {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-10",
-        "time": "00:36",
-        "at": "2026-12-10T00:36:55+09:00",
-        "title": "feat(evidence): bind artifacts to submission manifests (#3)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/9b62f7801479fdee09fd6419f20d46cae469c1f8",
-        "sha": "9b62f7801479",
-        "source": "branch-scan"
-      },
-      {
         "kind": "pr",
         "event": "merged",
         "date": "2026-12-10",
@@ -905,18 +957,6 @@
         "events": [
           "merged"
         ]
-      },
-      {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-10",
-        "time": "00:26",
-        "at": "2026-12-10T00:26:38+09:00",
-        "title": "feat(evidence): add confirmed artifact declarations (#2)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/c9e21df2031f229faa5ecb527e6a2b6c71f60128",
-        "sha": "c9e21df2031f",
-        "source": "branch-scan"
       }
     ],
     "2026-12-09": [
@@ -1549,18 +1589,6 @@
           "opened",
           "merged"
         ]
-      },
-      {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-08",
-        "time": "19:53",
-        "at": "2026-12-08T19:53:23+09:00",
-        "title": "feat(mro): connect Jebris mobile command entry (#1)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/4b19a8905fe7f8b258c439dd352c6c6aed215dab",
-        "sha": "4b19a8905fe7",
-        "source": "branch-scan"
       },
       {
         "kind": "pr",
