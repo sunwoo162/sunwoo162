@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T08:42:30.627244+00:00",
+  "updated_at": "2026-12-10T09:33:50.827527+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -809,33 +809,36 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-10T08:41:35.888405+00:00",
+      "checked_at": "2026-12-10T09:33:05.613808+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-10T08:42:15.076287+00:00",
+      "checked_at": "2026-12-10T09:33:23.104581+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-10T08:42:30.627144+00:00",
+      "checked_at": "2026-12-10T09:33:39.884947+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
@@ -892,6 +895,18 @@
         ]
       },
       {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-10",
+        "time": "08:18",
+        "at": "2026-12-10T08:18:06+09:00",
+        "title": "PS-I5: bypass proxies for loopback Studio calls (#4)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/e057f89ef31dabbf9c8eac586a03667bab4bae42",
+        "sha": "e057f89ef31d",
+        "source": "branch-scan"
+      },
+      {
         "kind": "pr",
         "event": "merged",
         "date": "2026-12-10",
@@ -943,6 +958,18 @@
         ]
       },
       {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-10",
+        "time": "00:36",
+        "at": "2026-12-10T00:36:55+09:00",
+        "title": "feat(evidence): bind artifacts to submission manifests (#3)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/9b62f7801479fdee09fd6419f20d46cae469c1f8",
+        "sha": "9b62f7801479",
+        "source": "branch-scan"
+      },
+      {
         "kind": "pr",
         "event": "merged",
         "date": "2026-12-10",
@@ -957,6 +984,18 @@
         "events": [
           "merged"
         ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-10",
+        "time": "00:26",
+        "at": "2026-12-10T00:26:38+09:00",
+        "title": "feat(evidence): add confirmed artifact declarations (#2)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/c9e21df2031f229faa5ecb527e6a2b6c71f60128",
+        "sha": "c9e21df2031f",
+        "source": "branch-scan"
       }
     ],
     "2026-12-09": [
@@ -1589,6 +1628,18 @@
           "opened",
           "merged"
         ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-08",
+        "time": "19:53",
+        "at": "2026-12-08T19:53:23+09:00",
+        "title": "feat(mro): connect Jebris mobile command entry (#1)",
+        "repo": "sunwoo162/jebris",
+        "url": "https://github.com/sunwoo162/jebris/commit/4b19a8905fe7f8b258c439dd352c6c6aed215dab",
+        "sha": "4b19a8905fe7",
+        "source": "branch-scan"
       },
       {
         "kind": "pr",
