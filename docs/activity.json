@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-10T09:33:50.827527+00:00",
+  "updated_at": "2026-12-11T03:24:45.543883+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -820,7 +820,7 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-10T09:33:23.104581+00:00",
+      "checked_at": "2026-12-11T03:24:09.051508+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -831,7 +831,18 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-10T09:33:39.884947+00:00",
+      "checked_at": "2026-12-11T03:24:24.570649+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-11": {
+      "state": "indexed",
+      "checked_at": "2026-12-11T03:24:37.891013+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -842,6 +853,59 @@
     }
   },
   "days": {
+    "2026-12-11": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-11",
+        "time": "11:55",
+        "at": "2026-12-11T11:55:29+09:00",
+        "title": "Accept formatted contest emails and add /목록",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/50",
+        "number": 50,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/50/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-11",
+        "time": "11:11",
+        "at": "2026-12-11T11:11:32+09:00",
+        "title": "feat(contest): receive founder-submitted Gmail notices",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/49",
+        "number": 49,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/49/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-11",
+        "time": "04:27",
+        "at": "2026-12-11T04:27:42+09:00",
+        "title": "feat(discord): connect Iseol and Guinyoon workflow",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/48",
+        "number": 48,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/48/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-12-10": [
       {
         "kind": "pr",
