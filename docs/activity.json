@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-11T20:50:06.827158+00:00",
+  "updated_at": "2026-12-12T10:22:24.871239+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -649,7 +649,7 @@
     },
     "2026-11-22": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:51:59.804026+00:00",
+      "checked_at": "2026-12-12T10:18:05.277171+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -659,7 +659,7 @@
     },
     "2026-11-23": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:52:12.733013+00:00",
+      "checked_at": "2026-12-12T10:18:17.418465+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -669,7 +669,7 @@
     },
     "2026-11-24": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:52:25.658743+00:00",
+      "checked_at": "2026-12-12T10:18:29.335834+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -679,7 +679,7 @@
     },
     "2026-11-25": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:52:39.007592+00:00",
+      "checked_at": "2026-12-12T10:18:42.164911+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:52:53.350006+00:00",
+      "checked_at": "2026-12-12T10:18:55.368885+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,7 +699,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:53:06.784320+00:00",
+      "checked_at": "2026-12-12T10:19:08.345189+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -709,7 +709,7 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:53:21.939959+00:00",
+      "checked_at": "2026-12-12T10:19:21.807105+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -719,7 +719,7 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:53:36.106733+00:00",
+      "checked_at": "2026-12-12T10:19:35.039423+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -729,7 +729,7 @@
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:53:49.462834+00:00",
+      "checked_at": "2026-12-12T10:19:48.979525+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -739,7 +739,7 @@
     },
     "2026-12-01": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:54:03.232157+00:00",
+      "checked_at": "2026-12-12T10:20:02.045406+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -749,7 +749,7 @@
     },
     "2026-12-02": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:54:15.941922+00:00",
+      "checked_at": "2026-12-12T10:20:13.952725+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -759,7 +759,7 @@
     },
     "2026-12-03": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:54:29.283639+00:00",
+      "checked_at": "2026-12-12T10:20:26.912132+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -769,7 +769,7 @@
     },
     "2026-12-04": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:54:42.660256+00:00",
+      "checked_at": "2026-12-12T10:20:40.074174+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -779,7 +779,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:54:55.925557+00:00",
+      "checked_at": "2026-12-12T10:20:51.914028+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -789,7 +789,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:55:09.619577+00:00",
+      "checked_at": "2026-12-12T10:21:04.392337+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -799,7 +799,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:55:22.846600+00:00",
+      "checked_at": "2026-12-12T10:21:16.853339+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -808,18 +808,20 @@
       "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-08": {
-      "state": "indexed",
-      "checked_at": "2026-12-11T09:55:37.702749+00:00",
+      "state": "limited",
+      "checked_at": "2026-12-12T10:21:30.668840+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [],
+      "notes": [
+        "커밋 (검색 결과 제한/불완전)"
+      ],
       "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-11T09:55:53.349508+00:00",
+      "checked_at": "2026-12-12T10:21:44.868840+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -829,40 +831,276 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-11T20:49:31.881015+00:00",
+      "checked_at": "2026-12-12T10:21:58.809770+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-11": {
       "state": "indexed",
-      "checked_at": "2026-12-11T20:49:45.110246+00:00",
+      "checked_at": "2026-12-12T10:22:11.779435+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-11T20:49:58.435808+00:00",
+      "checked_at": "2026-12-12T10:22:24.871127+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
-    "2026-12-12": [],
+    "2026-12-12": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "19:02",
+        "at": "2026-12-12T19:02:46+09:00",
+        "title": "Fix durable contest planning quality gates",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/69",
+        "number": 69,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/69/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-12",
+        "time": "19:00",
+        "at": "2026-12-12T19:00:50+09:00",
+        "title": "Fix durable contest planning quality gates",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/68",
+        "number": 68,
+        "status": "closed",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/68/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "18:30",
+        "at": "2026-12-12T18:30:49+09:00",
+        "title": "fix(plan): 기획 토론을 단계별 저장으로 끝까지 수행",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/67",
+        "number": 67,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/67/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "17:33",
+        "at": "2026-12-12T17:33:47+09:00",
+        "title": "fix(workflow): keep research task wire stage compatible",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/66",
+        "number": 66,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/66/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "17:10",
+        "at": "2026-12-12T17:10:54+09:00",
+        "title": "fix(workflow): route debate research tasks correctly",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/65",
+        "number": 65,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/65/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "16:32",
+        "at": "2026-12-12T16:32:44+09:00",
+        "title": "chore(discord): sync app lockfile",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/64",
+        "number": 64,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/64/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "16:27",
+        "at": "2026-12-12T16:27:06+09:00",
+        "title": "fix(contest): accept citations from either research",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/63",
+        "number": 63,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/63/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "16:05",
+        "at": "2026-12-12T16:05:39+09:00",
+        "title": "fix(contest): repair malformed planning JSON once",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/62",
+        "number": 62,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/62/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "15:38",
+        "at": "2026-12-12T15:38:14+09:00",
+        "title": "fix(contest): repair plan rubric schema mismatch",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/61",
+        "number": 61,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/61/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "15:04",
+        "at": "2026-12-12T15:04:59+09:00",
+        "title": "fix(contest): recover paused planning workflows",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/60",
+        "number": 60,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/60/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-12",
+        "time": "15:02",
+        "at": "2026-12-12T15:02:21+09:00",
+        "title": "fix(contest): recover paused planning workflows",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/59",
+        "number": 59,
+        "status": "closed",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/59/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "13:02",
+        "at": "2026-12-12T13:02:20+09:00",
+        "title": "docs(BOT-03): record release and live verification status",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/58",
+        "number": 58,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/58/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "12:33",
+        "at": "2026-12-12T12:33:02+09:00",
+        "title": "fix(plan): repair citation mismatches once",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/57",
+        "number": 57,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/57/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-12",
+        "time": "11:30",
+        "at": "2026-12-12T11:30:58+09:00",
+        "title": "fix(contest): restart legacy planning with secure deps",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/56",
+        "number": 56,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/56/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-12-11": [
       {
         "kind": "pr",
@@ -1054,18 +1292,6 @@
         ]
       },
       {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-10",
-        "time": "08:18",
-        "at": "2026-12-10T08:18:06+09:00",
-        "title": "PS-I5: bypass proxies for loopback Studio calls (#4)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/e057f89ef31dabbf9c8eac586a03667bab4bae42",
-        "sha": "e057f89ef31d",
-        "source": "branch-scan"
-      },
-      {
         "kind": "pr",
         "event": "merged",
         "date": "2026-12-10",
@@ -1117,18 +1343,6 @@
         ]
       },
       {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-10",
-        "time": "00:36",
-        "at": "2026-12-10T00:36:55+09:00",
-        "title": "feat(evidence): bind artifacts to submission manifests (#3)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/9b62f7801479fdee09fd6419f20d46cae469c1f8",
-        "sha": "9b62f7801479",
-        "source": "branch-scan"
-      },
-      {
         "kind": "pr",
         "event": "merged",
         "date": "2026-12-10",
@@ -1143,18 +1357,6 @@
         "events": [
           "merged"
         ]
-      },
-      {
-        "kind": "commit",
-        "event": "committed",
-        "date": "2026-12-10",
-        "time": "00:26",
-        "at": "2026-12-10T00:26:38+09:00",
-        "title": "feat(evidence): add confirmed artifact declarations (#2)",
-        "repo": "sunwoo162/jebris",
-        "url": "https://github.com/sunwoo162/jebris/commit/c9e21df2031f229faa5ecb527e6a2b6c71f60128",
-        "sha": "c9e21df2031f",
-        "source": "branch-scan"
       }
     ],
     "2026-12-09": [
