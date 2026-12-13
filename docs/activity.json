@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-13T08:15:25.326083+00:00",
+  "updated_at": "2026-12-13T17:36:19.504151+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -849,27 +849,142 @@
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-13T08:15:11.200986+00:00",
+      "checked_at": "2026-12-13T17:35:38.423766+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-13T08:15:25.325997+00:00",
+      "checked_at": "2026-12-13T17:35:54.008168+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-14": {
+      "state": "indexed",
+      "checked_at": "2026-12-13T17:36:08.957402+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
+    "2026-12-14": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-14",
+        "time": "01:27",
+        "at": "2026-12-14T01:27:03+09:00",
+        "title": "fix(discord): show concise planning progress",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/101",
+        "number": 101,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/101/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-14",
+        "time": "01:00",
+        "at": "2026-12-14T01:00:43+09:00",
+        "title": "[schedule] 말로 일정 수정·취소·완료와 되돌리기",
+        "repo": "yeondon125/jebris",
+        "url": "https://github.com/yeondon125/jebris/pull/3",
+        "number": 3,
+        "status": "open",
+        "commits_url": "https://github.com/yeondon125/jebris/pull/3/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-14",
+        "time": "00:17",
+        "at": "2026-12-14T00:17:11+09:00",
+        "title": "fix(BOT-03): recover raw plan Markdown JSON",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/100",
+        "number": 100,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/100/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-12-13": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-13",
+        "time": "22:42",
+        "at": "2026-12-13T22:42:57+09:00",
+        "title": "fix(discord): recover spaced stray plan JSON brace",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/99",
+        "number": 99,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/99/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-13",
+        "time": "22:10",
+        "at": "2026-12-13T22:10:32+09:00",
+        "title": "docs(BOT-03): record JSON recovery deployment",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/98",
+        "number": 98,
+        "status": "open",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/98/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-13",
+        "time": "17:48",
+        "at": "2026-12-13T17:48:55+09:00",
+        "title": "fix(discord): normalize stray planning JSON suffix",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/97",
+        "number": 97,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/97/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
       {
         "kind": "pr",
         "event": "merged",
