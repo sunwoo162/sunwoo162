@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-14T08:51:35.732793+00:00",
+  "updated_at": "2026-12-15T05:03:56.066441+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -859,27 +859,497 @@
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:51:20.189766+00:00",
+      "checked_at": "2026-12-15T05:02:42.601736+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-14": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:51:35.732689+00:00",
+      "checked_at": "2026-12-15T05:03:00.802602+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-15": {
+      "state": "limited",
+      "checked_at": "2026-12-15T05:03:43.751738+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [
+        "커밋 (검색 결과 제한/불완전)"
+      ],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
+    "2026-12-15": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:00",
+        "at": "2026-12-15T14:00:37+09:00",
+        "title": "fix(contest): retry invalid official research results",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/144",
+        "number": 144,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/144/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "13:34",
+        "at": "2026-12-15T13:34:09+09:00",
+        "title": "docs: record Guinyoon worker live verification",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/143",
+        "number": 143,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/143/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "11:47",
+        "at": "2026-12-15T11:47:16+09:00",
+        "title": "docs: record live partial-source sync result",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/142",
+        "number": 142,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/142/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "11:37",
+        "at": "2026-12-15T11:37:55+09:00",
+        "title": "fix(contest): report partial source sync results",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/141",
+        "number": 141,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/141/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-15",
+        "time": "11:27",
+        "at": "2026-12-15T11:27:55+09:00",
+        "title": "docs: record manual contest sync live verification",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/139",
+        "number": 139,
+        "status": "closed",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/139/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "11:27",
+        "at": "2026-12-15T11:27:51+09:00",
+        "title": "docs: record manual contest sync live verification",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/140",
+        "number": 140,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/140/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "11:12",
+        "at": "2026-12-15T11:12:09+09:00",
+        "title": "fix(contest): reuse collection results during manual sync",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/138",
+        "number": 138,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/138/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "10:36",
+        "at": "2026-12-15T10:36:58+09:00",
+        "title": "docs(BOT-03): record manual contest sync deployment",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/137",
+        "number": 137,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/137/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "10:36",
+        "at": "2026-12-15T10:36:50+09:00",
+        "title": "chore: develop을 main에 릴리스 (목데이터 운영 전환·Analytics)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/219",
+        "number": 219,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/219/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-15",
+        "time": "10:31",
+        "at": "2026-12-15T10:31:50+09:00",
+        "title": "chore: main의 직접 커밋을 develop에 병합",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/218",
+        "number": 218,
+        "status": "closed",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/218/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "10:31",
+        "at": "2026-12-15T10:31:03+09:00",
+        "title": "feat(frontend): Vercel Analytics로 방문자·페이지 조회수 수집 (#217)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/bb7c410b84e4d23d135e167b6a11c77a43d9597a",
+        "sha": "bb7c410b84e4",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "10:31",
+        "at": "2026-12-15T10:31:03+09:00",
+        "title": "feat(frontend): Vercel Analytics로 방문자·페이지 조회수 수집",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/217",
+        "number": 217,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/217/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "10:04",
+        "at": "2026-12-15T10:04:23+09:00",
+        "title": "feat(discord): add manual contest feed sync",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/136",
+        "number": 136,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/136/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "08:51",
+        "at": "2026-12-15T08:51:38+09:00",
+        "title": "docs: record contest feed gate merge and deployment block",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/135",
+        "number": 135,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/135/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "08:48",
+        "at": "2026-12-15T08:48:03+09:00",
+        "title": "feat(contests): promote only researched current listings",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/134",
+        "number": 134,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/134/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "07:50",
+        "at": "2026-12-15T07:50:43+09:00",
+        "title": "docs: record contest automation deployment status",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/133",
+        "number": 133,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/133/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "07:26",
+        "at": "2026-12-15T07:26:30+09:00",
+        "title": "feat(contest): validate structured research promotion",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/132",
+        "number": 132,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/132/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "07:19",
+        "at": "2026-12-15T07:19:50+09:00",
+        "title": "feat(contests): validate structured official research",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/131",
+        "number": 131,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/131/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "07:15",
+        "at": "2026-12-15T07:15:42+09:00",
+        "title": "fix(contests): guard stale planning cards by scope",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/130",
+        "number": 130,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/130/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "07:02",
+        "at": "2026-12-15T07:02:20+09:00",
+        "title": "fix(contests): research uncertain deadline and requirements",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/129",
+        "number": 129,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/129/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "06:41",
+        "at": "2026-12-15T06:41:22+09:00",
+        "title": "fix(contests): gate research handoff on feed eligibility",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/128",
+        "number": 128,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/128/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "03:12",
+        "at": "2026-12-15T03:12:06+09:00",
+        "title": "feat(contests): connect intake research and verify workflow",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/127",
+        "number": 127,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/127/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "00:53",
+        "at": "2026-12-15T00:53:27+09:00",
+        "title": "fix(contests): block expired notices and stale actions",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/126",
+        "number": 126,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/126/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      }
+    ],
     "2026-12-14": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-14",
+        "time": "23:00",
+        "at": "2026-12-14T23:00:36+09:00",
+        "title": "feat: 접속 상태·푸시 알림·현재 위치 날씨 연결",
+        "repo": "project-hyoit/hyoit-FE",
+        "url": "https://github.com/project-hyoit/hyoit-FE/pull/28",
+        "number": 28,
+        "status": "open",
+        "commits_url": "https://github.com/project-hyoit/hyoit-FE/pull/28/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-14",
+        "time": "21:58",
+        "at": "2026-12-14T21:58:40+09:00",
+        "title": "feat(BOT-03): strengthen contest planning and browser PoC",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/125",
+        "number": 125,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/125/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-14",
+        "time": "20:36",
+        "at": "2026-12-14T20:36:20+09:00",
+        "title": "fix(BOT-03): document contest automation and publish full review notes",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/124",
+        "number": 124,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/124/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-14",
+        "time": "19:36",
+        "at": "2026-12-14T19:36:09+09:00",
+        "title": "fix(project): bound workflow retries and map GUINYOON",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/123",
+        "number": 123,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/123/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
       {
         "kind": "pr",
         "event": "merged",
