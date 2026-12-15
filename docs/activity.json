@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-15T05:03:56.066441+00:00",
+  "updated_at": "2026-12-15T14:57:48.308644+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -679,7 +679,7 @@
     },
     "2026-11-25": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:45:35.685452+00:00",
+      "checked_at": "2026-12-15T14:48:37.463121+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:45:50.379003+00:00",
+      "checked_at": "2026-12-15T14:48:52.915298+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,7 +699,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:46:26.398941+00:00",
+      "checked_at": "2026-12-15T14:49:07.596793+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -709,7 +709,7 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:46:41.224371+00:00",
+      "checked_at": "2026-12-15T14:49:45.103943+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -719,7 +719,7 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:46:55.608582+00:00",
+      "checked_at": "2026-12-15T14:50:00.757013+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -729,7 +729,7 @@
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:47:09.715827+00:00",
+      "checked_at": "2026-12-15T14:50:15.224424+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -739,7 +739,7 @@
     },
     "2026-12-01": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:47:45.212215+00:00",
+      "checked_at": "2026-12-15T14:50:29.512065+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -749,7 +749,7 @@
     },
     "2026-12-02": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:47:57.672871+00:00",
+      "checked_at": "2026-12-15T14:51:05.381996+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -759,7 +759,7 @@
     },
     "2026-12-03": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:48:11.176689+00:00",
+      "checked_at": "2026-12-15T14:51:19.564085+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -769,7 +769,7 @@
     },
     "2026-12-04": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:48:24.826158+00:00",
+      "checked_at": "2026-12-15T14:51:33.994165+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -779,7 +779,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:48:37.142119+00:00",
+      "checked_at": "2026-12-15T14:52:09.771226+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -789,7 +789,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:48:50.823884+00:00",
+      "checked_at": "2026-12-15T14:53:31.213048+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -799,7 +799,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:49:04.260113+00:00",
+      "checked_at": "2026-12-15T14:53:45.994414+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -809,7 +809,7 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:49:18.989416+00:00",
+      "checked_at": "2026-12-15T14:54:01.701340+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -819,7 +819,7 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:49:57.000070+00:00",
+      "checked_at": "2026-12-15T14:55:23.854930+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -829,7 +829,7 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:50:12.318845+00:00",
+      "checked_at": "2026-12-15T14:55:39.703352+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -839,7 +839,7 @@
     },
     "2026-12-11": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:50:27.141524+00:00",
+      "checked_at": "2026-12-15T14:55:54.435564+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -849,7 +849,7 @@
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-14T08:50:41.524487+00:00",
+      "checked_at": "2026-12-15T14:56:10.351961+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -859,42 +859,361 @@
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-15T05:02:42.601736+00:00",
+      "checked_at": "2026-12-15T14:56:50.195102+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-14": {
       "state": "indexed",
-      "checked_at": "2026-12-15T05:03:00.802602+00:00",
+      "checked_at": "2026-12-15T14:57:08.561382+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-15": {
-      "state": "limited",
-      "checked_at": "2026-12-15T05:03:43.751738+00:00",
+      "state": "indexed",
+      "checked_at": "2026-12-15T14:57:48.308534+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
-      "notes": [
-        "커밋 (검색 결과 제한/불완전)"
-      ],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
     "2026-12-15": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-15",
+        "time": "15:27",
+        "at": "2026-12-15T15:27:04+09:00",
+        "title": "refactor(frontend): 목데이터 저장소 공용 헬퍼로 묶고 예전 저장 형식 옮기기 코드 지우기",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/227",
+        "number": 227,
+        "status": "open",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/227/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:59",
+        "at": "2026-12-15T14:59:09+09:00",
+        "title": "docs(BOT-03): record circuit breaker live validation",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/150",
+        "number": 150,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/150/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-15",
+        "time": "14:57",
+        "at": "2026-12-15T14:57:03+09:00",
+        "title": "docs(BOT-03): record circuit breaker live validation",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/149",
+        "number": 149,
+        "status": "closed",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/149/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:49",
+        "at": "2026-12-15T14:49:36+09:00",
+        "title": "fix(contest): stop detail fetches after source failures",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/148",
+        "number": 148,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/148/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-15",
+        "time": "14:46",
+        "at": "2026-12-15T14:46:46+09:00",
+        "title": "fix(contest): stop detail fetches after source failures",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/147",
+        "number": 147,
+        "status": "closed",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/147/commits",
+        "events": [
+          "opened",
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-15",
+        "time": "14:44",
+        "at": "2026-12-15T14:44:08+09:00",
+        "title": "refactor(frontend): 모달 오버레이를 ModalSurface 하나로 통합",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/226",
+        "number": 226,
+        "status": "open",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/226/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:40",
+        "at": "2026-12-15T14:40:19+09:00",
+        "title": "refactor(frontend): 공용 입력 필드·키보드 이동·숨김 텍스트 스타일 정리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/225",
+        "number": 225,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/225/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:40",
+        "at": "2026-12-15T14:40:18+09:00",
+        "title": "refactor(frontend): 공용 입력 필드·키보드 이동·숨김 텍스트 스타일 정리 (#225)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/9fd974ab0300e31c9acae880a28a5c19184b36e5",
+        "sha": "9fd974ab0300",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:34",
+        "at": "2026-12-15T14:34:37+09:00",
+        "title": "fix(contest): log safe collector failure codes",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/146",
+        "number": 146,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/146/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:27",
+        "at": "2026-12-15T14:27:57+09:00",
+        "title": "build: 의존성 버전 고정과 e2e·Playwright 설정 타입 검사 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/224",
+        "number": 224,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/224/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:27",
+        "at": "2026-12-15T14:27:56+09:00",
+        "title": "build: 의존성 버전 고정과 e2e·Playwright 설정 타입 검사 추가 (#224)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/84eb0554b0fec686bf59661b0ed3808060bb173a",
+        "sha": "84eb0554b0fe",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:26",
+        "at": "2026-12-15T14:26:51+09:00",
+        "title": "docs(BOT-03): record live research retry sync test",
+        "repo": "guinyoon/career-on",
+        "url": "https://github.com/guinyoon/career-on/pull/145",
+        "number": 145,
+        "status": "merged",
+        "commits_url": "https://github.com/guinyoon/career-on/pull/145/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:26",
+        "at": "2026-12-15T14:26:13+09:00",
+        "title": "fix(frontend): 팀·관리자 목데이터 화면의 저장·표시 오류 고치기",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/223",
+        "number": 223,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/223/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:26",
+        "at": "2026-12-15T14:26:12+09:00",
+        "title": "fix(frontend): 팀·관리자 목데이터 화면의 저장·표시 오류 고치기 (#223)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/21dda4e57482d2e99dff1804e0c4bf3793ed9b82",
+        "sha": "21dda4e57482",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:35+09:00",
+        "title": "fix(frontend): Serverless·검색·VM 시작 동작 오류 수정",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/222",
+        "number": 222,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/222/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:34+09:00",
+        "title": "fix(frontend): Serverless·검색·VM 시작 동작 오류 수정 (#222)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d4ec3b89e72e47e58f54bdb79af8e56d5481bcda",
+        "sha": "d4ec3b89e72e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:29+09:00",
+        "title": "fix(frontend): 팝오버 바깥 닫기와 입력 필드 id·로그아웃 오류 표시 바로잡기",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/221",
+        "number": 221,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/221/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:28+09:00",
+        "title": "fix(frontend): 팝오버 바깥 닫기와 입력 필드 id·로그아웃 오류 표시 바로잡기 (#221)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/2029055d9b3ebcb6490ba181b67e186525b2a5e0",
+        "sha": "2029055d9b3e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:24+09:00",
+        "title": "docs: README 정리와 저장소 공통 파일 추가",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/220",
+        "number": 220,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/220/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-15",
+        "time": "14:21",
+        "at": "2026-12-15T14:21:23+09:00",
+        "title": "docs: README 정리와 저장소 공통 파일 추가 (#220)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/12c01a9822261dabc81d98540c5756177f4586ac",
+        "sha": "12c01a982226",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-15",
+        "time": "14:12",
+        "at": "2026-12-15T14:12:35+09:00",
+        "title": "docs(frontend): Figma 커버리지 현황 최신화",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/163",
+        "number": 163,
+        "status": "closed",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/163/commits",
+        "events": [
+          "closed"
+        ]
+      },
       {
         "kind": "pr",
         "event": "merged",
