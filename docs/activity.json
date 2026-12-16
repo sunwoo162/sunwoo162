@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-15T14:57:48.308644+00:00",
+  "updated_at": "2026-12-16T09:04:40.888121+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -689,7 +689,7 @@
     },
     "2026-11-26": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:48:52.915298+00:00",
+      "checked_at": "2026-12-16T08:59:20.026116+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -699,7 +699,7 @@
     },
     "2026-11-27": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:49:07.596793+00:00",
+      "checked_at": "2026-12-16T08:59:33.882227+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -709,7 +709,7 @@
     },
     "2026-11-28": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:49:45.103943+00:00",
+      "checked_at": "2026-12-16T08:59:48.172649+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -719,7 +719,7 @@
     },
     "2026-11-29": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:50:00.757013+00:00",
+      "checked_at": "2026-12-16T09:00:02.915274+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -729,7 +729,7 @@
     },
     "2026-11-30": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:50:15.224424+00:00",
+      "checked_at": "2026-12-16T09:00:16.780963+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -739,7 +739,7 @@
     },
     "2026-12-01": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:50:29.512065+00:00",
+      "checked_at": "2026-12-16T09:00:30.574023+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -749,7 +749,7 @@
     },
     "2026-12-02": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:51:05.381996+00:00",
+      "checked_at": "2026-12-16T09:00:42.942114+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -759,7 +759,7 @@
     },
     "2026-12-03": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:51:19.564085+00:00",
+      "checked_at": "2026-12-16T09:00:56.846037+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -769,7 +769,7 @@
     },
     "2026-12-04": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:51:33.994165+00:00",
+      "checked_at": "2026-12-16T09:01:10.921152+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -779,7 +779,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:52:09.771226+00:00",
+      "checked_at": "2026-12-16T09:01:23.897345+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -789,7 +789,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:53:31.213048+00:00",
+      "checked_at": "2026-12-16T09:01:37.041746+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -799,7 +799,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:53:45.994414+00:00",
+      "checked_at": "2026-12-16T09:01:49.903487+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -809,7 +809,7 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:54:01.701340+00:00",
+      "checked_at": "2026-12-16T09:02:05.527915+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -819,7 +819,7 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:55:23.854930+00:00",
+      "checked_at": "2026-12-16T09:02:22.556790+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -829,7 +829,7 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:55:39.703352+00:00",
+      "checked_at": "2026-12-16T09:02:38.030064+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -839,7 +839,7 @@
     },
     "2026-12-11": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:55:54.435564+00:00",
+      "checked_at": "2026-12-16T09:02:52.168966+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -849,7 +849,7 @@
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:56:10.351961+00:00",
+      "checked_at": "2026-12-16T09:03:07.313554+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -859,7 +859,7 @@
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:56:50.195102+00:00",
+      "checked_at": "2026-12-16T09:03:49.915450+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -869,7 +869,7 @@
     },
     "2026-12-14": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:57:08.561382+00:00",
+      "checked_at": "2026-12-16T09:04:07.890490+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -879,7 +879,17 @@
     },
     "2026-12-15": {
       "state": "indexed",
-      "checked_at": "2026-12-15T14:57:48.308534+00:00",
+      "checked_at": "2026-12-16T09:04:25.503686+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+    },
+    "2026-12-16": {
+      "state": "indexed",
+      "checked_at": "2026-12-16T09:04:40.888038+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -889,6 +899,7 @@
     }
   },
   "days": {
+    "2026-12-16": [],
     "2026-12-15": [
       {
         "kind": "pr",
