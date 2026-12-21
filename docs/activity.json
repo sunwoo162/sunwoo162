@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T02:02:01.910900+00:00",
+  "updated_at": "2026-12-21T08:51:36.243186+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -919,7 +919,7 @@
     },
     "2026-12-19": {
       "state": "indexed",
-      "checked_at": "2026-12-21T02:01:35.305370+00:00",
+      "checked_at": "2026-12-21T08:51:09.890768+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -930,7 +930,7 @@
     },
     "2026-12-20": {
       "state": "indexed",
-      "checked_at": "2026-12-21T02:01:48.275421+00:00",
+      "checked_at": "2026-12-21T08:51:21.878472+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -941,7 +941,7 @@
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-21T02:02:00.685468+00:00",
+      "checked_at": "2026-12-21T08:51:34.814445+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -952,7 +952,122 @@
     }
   },
   "days": {
-    "2026-12-21": [],
+    "2026-12-21": [
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-21",
+        "time": "17:32",
+        "at": "2026-12-21T17:32:40+09:00",
+        "title": "refactor: 화면 갱신 타이머와 요청 수명 정리",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/20",
+        "number": 20,
+        "status": "open",
+        "commits_url": "https://github.com/rentrella/frontend/pull/20/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "opened",
+        "date": "2026-12-21",
+        "time": "17:32",
+        "at": "2026-12-21T17:32:37+09:00",
+        "title": "refactor: 중복 API 조회 요청 공유",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/19",
+        "number": 19,
+        "status": "open",
+        "commits_url": "https://github.com/rentrella/frontend/pull/19/commits",
+        "events": [
+          "opened"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-21",
+        "time": "17:13",
+        "at": "2026-12-21T17:13:56+09:00",
+        "title": "Merge pull request #18 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/ccce395c697e188e845d96f128711985860a9aff",
+        "sha": "ccce395c697e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-21",
+        "time": "17:13",
+        "at": "2026-12-21T17:13:56+09:00",
+        "title": "release: 학생 메인 날씨 화면과 마이페이지 UX 개선 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/18",
+        "number": 18,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/18/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-21",
+        "time": "17:12",
+        "at": "2026-12-21T17:12:58+09:00",
+        "title": "Merge pull request #17 from rentrella/codex/student-weather-ux",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/a84cd5584d386eb19af5673654756412da6e1436",
+        "sha": "a84cd5584d38",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-21",
+        "time": "17:12",
+        "at": "2026-12-21T17:12:58+09:00",
+        "title": "feat: 학생 메인 날씨 화면과 마이페이지 알림 UX 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/17",
+        "number": 17,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/17/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-21",
+        "time": "17:10",
+        "at": "2026-12-21T17:10:25+09:00",
+        "title": "merge: 최신 devleop과 학생 화면 변경 통합",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/03a092ca1d6e14c26720e424cf148a03e3ad4e66",
+        "sha": "03a092ca1d6e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-21",
+        "time": "17:01",
+        "at": "2026-12-21T17:01:42+09:00",
+        "title": "feat: 학생 메인 날씨 화면과 마이페이지 알림 UX 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0d5886c8c6044ea8075c72e54f194058d6f0c9df",
+        "sha": "0d5886c8c604",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-20": [],
     "2026-12-19": [],
     "2026-12-18": [],
