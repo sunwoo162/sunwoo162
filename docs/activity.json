@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-21T18:55:36.582950+00:00",
+  "updated_at": "2026-12-22T01:23:18.808668+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -930,7 +930,7 @@
     },
     "2026-12-20": {
       "state": "indexed",
-      "checked_at": "2026-12-21T18:55:08.818694+00:00",
+      "checked_at": "2026-12-22T01:22:50.365406+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -941,7 +941,7 @@
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-21T18:55:22.206318+00:00",
+      "checked_at": "2026-12-22T01:23:03.604468+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -952,7 +952,7 @@
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-21T18:55:35.357512+00:00",
+      "checked_at": "2026-12-22T01:23:17.428176+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -963,7 +963,172 @@
     }
   },
   "days": {
-    "2026-12-22": [],
+    "2026-12-22": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "09:56",
+        "at": "2026-12-22T09:56:30+09:00",
+        "title": "fix: 문의·신고 로딩 개선 및 맑음 배경 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/30",
+        "number": 30,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/30/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:56",
+        "at": "2026-12-22T09:56:29+09:00",
+        "title": "Merge pull request #30 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/359ef3be258a34db9382753e0610baadf8c9b3fa",
+        "sha": "359ef3be258a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:55",
+        "at": "2026-12-22T09:55:47+09:00",
+        "title": "Merge pull request #29 from rentrella/codex/inquiry-sunny-sky",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/8fab6271c180e507ef69a8e9a1f64b4892643da8",
+        "sha": "8fab6271c180",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "09:55",
+        "at": "2026-12-22T09:55:47+09:00",
+        "title": "fix: 문의·신고 로딩 개선 및 맑음 배경 조정",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/29",
+        "number": 29,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/29/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:54",
+        "at": "2026-12-22T09:54:46+09:00",
+        "title": "fix: 맑음 메인 배경을 밝은 하늘색으로 조정",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/eca316807f9faa10c4fbcd44c0dd2d4b9422f9f0",
+        "sha": "eca316807f9f",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:54",
+        "at": "2026-12-22T09:54:46+09:00",
+        "title": "fix: 문의 및 신고 내역을 독립적으로 표시",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/29278fd0dd3025dee06231fc567009395c9625bc",
+        "sha": "29278fd0dd30",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:10",
+        "at": "2026-12-22T09:10:57+09:00",
+        "title": "Merge pull request #28 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/3b6f60cd7823a5d44af39ccb2f2f38d806401b2e",
+        "sha": "3b6f60cd7823",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "09:10",
+        "at": "2026-12-22T09:10:57+09:00",
+        "title": "release: 웹 푸시 알림 연동 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/28",
+        "number": 28,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/28/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:10",
+        "at": "2026-12-22T09:10:17+09:00",
+        "title": "Merge pull request #27 from rentrella/codex/web-push-notifications",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/2f5c6a40bff04db6bba9fbc5ecfac2dff312fe6e",
+        "sha": "2f5c6a40bff0",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "09:10",
+        "at": "2026-12-22T09:10:17+09:00",
+        "title": "feat: 브라우저 알림 권한 및 FCM 웹 푸시 연결",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/27",
+        "number": 27,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/27/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:09",
+        "at": "2026-12-22T09:09:14+09:00",
+        "title": "feat: 브라우저 알림 권한과 FCM 토큰 연동",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/372807e94386e114cdf562312c13a2391e4e41b7",
+        "sha": "372807e94386",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "09:09",
+        "at": "2026-12-22T09:09:13+09:00",
+        "title": "fix: 메인 대여 버튼 글씨를 검정으로 변경",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/7089a1a4de8fc5d228e15169d4adc1e7876c855f",
+        "sha": "7089a1a4de8f",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-21": [
       {
         "kind": "pr",
