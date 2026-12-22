@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-22T01:57:38.902555+00:00",
+  "updated_at": "2026-12-22T08:51:59.734718+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -929,37 +929,1322 @@
     },
     "2026-12-20": {
       "state": "indexed",
-      "checked_at": "2026-12-22T01:57:11.969409+00:00",
+      "checked_at": "2026-12-22T08:51:29.120317+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-22T01:57:25.441561+00:00",
+      "checked_at": "2026-12-22T08:51:43.564149+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-22T01:57:38.902464+00:00",
+      "checked_at": "2026-12-22T08:51:58.476314+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
     "2026-12-22": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:19",
+        "at": "2026-12-22T16:19:34+09:00",
+        "title": "fix: 우산 카드 레이아웃 복구 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/65",
+        "number": 65,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/65/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:19",
+        "at": "2026-12-22T16:19:33+09:00",
+        "title": "Merge pull request #65 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/c95d783f2d61428a9c1f32ef3d2eb66c2d053e1b",
+        "sha": "c95d783f2d61",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:18",
+        "at": "2026-12-22T16:18:57+09:00",
+        "title": "fix: 우산 카드 기존 레이아웃 복구",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/64",
+        "number": 64,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/64/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:18",
+        "at": "2026-12-22T16:18:56+09:00",
+        "title": "Merge pull request #64 from rentrella/codex/restore-rental-card-layout",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/efd69e467ace8ec82bcbb5813d7002fff6fb4fb5",
+        "sha": "efd69e467ace",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:18",
+        "at": "2026-12-22T16:18:16+09:00",
+        "title": "fix: restore rental card layout without extra time rows",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/518469eb146a251d1cc0579b599b64dec6d0a476",
+        "sha": "518469eb146a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:13",
+        "at": "2026-12-22T16:13:57+09:00",
+        "title": "Merge pull request #63 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/f212dc296b844e4853b0b679745381af69176d79",
+        "sha": "f212dc296b84",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:13",
+        "at": "2026-12-22T16:13:57+09:00",
+        "title": "style: 대여 상태 디자인 토큰 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/63",
+        "number": 63,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/63/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:13",
+        "at": "2026-12-22T16:13:20+09:00",
+        "title": "Merge pull request #62 from rentrella/codex/rental-design-tokens",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/5c9d084991cb4191855a514fbb431cef55c8eb33",
+        "sha": "5c9d084991cb",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:13",
+        "at": "2026-12-22T16:13:20+09:00",
+        "title": "style: 대여 상태 색상을 디자인 시스템 토큰으로 교체",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/62",
+        "number": 62,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/62/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:12",
+        "at": "2026-12-22T16:12:40+09:00",
+        "title": "style: use design system tokens for rental status and deadlines",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/76792c158a6d0c8449b5815a25c9b8ff5cb536c9",
+        "sha": "76792c158a6d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:08",
+        "at": "2026-12-22T16:08:35+09:00",
+        "title": "style: 대여 상태 색상 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/61",
+        "number": 61,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/61/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:08",
+        "at": "2026-12-22T16:08:34+09:00",
+        "title": "Merge pull request #61 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/3b78cc50dd054329729ad7f0bf58c3b8f7d64e43",
+        "sha": "3b78cc50dd05",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:08",
+        "at": "2026-12-22T16:08:05+09:00",
+        "title": "style: 대여 상태 색상 완화 및 기한 텍스트 구분",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/60",
+        "number": 60,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/60/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:08",
+        "at": "2026-12-22T16:08:04+09:00",
+        "title": "Merge pull request #60 from rentrella/codex/muted-rental-colors",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0ed14f8ac2bb2a36ea74a5121202cd0cf79ba509",
+        "sha": "0ed14f8ac2bb",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:07",
+        "at": "2026-12-22T16:07:24+09:00",
+        "title": "style: soften rental colors and distinguish deadline text",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/cf246017cbc14a82e2c78b00a45ed52c6f198bbb",
+        "sha": "cf246017cbc1",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:02",
+        "at": "2026-12-22T16:02:52+09:00",
+        "title": "feat: 대여 시간 및 상태 색상 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/59",
+        "number": 59,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/59/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:02",
+        "at": "2026-12-22T16:02:51+09:00",
+        "title": "Merge pull request #59 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/7a9c228da313154466f0727a66d846f5efc04443",
+        "sha": "7a9c228da313",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "16:02",
+        "at": "2026-12-22T16:02:14+09:00",
+        "title": "feat: 대여 잔여·연체 시간과 상태 색상 통일",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/58",
+        "number": 58,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/58/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:02",
+        "at": "2026-12-22T16:02:13+09:00",
+        "title": "Merge pull request #58 from rentrella/codex/rental-time-colors",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/53d8e8e9df59521201ba24eccd02a08e2725590c",
+        "sha": "53d8e8e9df59",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "16:01",
+        "at": "2026-12-22T16:01:34+09:00",
+        "title": "feat: align rental status colors and show remaining or overdue time",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/7f1a575bc5515c048fdd7447724002ce60822514",
+        "sha": "7f1a575bc551",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "15:49",
+        "at": "2026-12-22T15:49:36+09:00",
+        "title": "fix: 관리자 복귀 메뉴 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/57",
+        "number": 57,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/57/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:49",
+        "at": "2026-12-22T15:49:35+09:00",
+        "title": "Merge pull request #57 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/80b7d6c4e7edb8d0748281d5841265ebb30c9452",
+        "sha": "80b7d6c4e7ed",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "15:48",
+        "at": "2026-12-22T15:48:56+09:00",
+        "title": "fix: 학생 화면에서 관리자 페이지 복귀 지원",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/56",
+        "number": 56,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/56/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:48",
+        "at": "2026-12-22T15:48:55+09:00",
+        "title": "Merge pull request #56 from rentrella/codex/admin-student-return",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/157430878a4b8bf8c22bf4ca5bd7469f70e3677a",
+        "sha": "157430878a4b",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:48",
+        "at": "2026-12-22T15:48:23+09:00",
+        "title": "fix: restore admin navigation from student screens",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/434e67802c0a809e9e960aabf3641cf1a880fc16",
+        "sha": "434e67802c0a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "15:01",
+        "at": "2026-12-22T15:01:40+09:00",
+        "title": "fix: 구름 전환 선명도 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/55",
+        "number": 55,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/55/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:01",
+        "at": "2026-12-22T15:01:39+09:00",
+        "title": "Merge pull request #55 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/dc0b0dc130c84b7999bff26b47a80dfba3551cd6",
+        "sha": "dc0b0dc130c8",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "15:01",
+        "at": "2026-12-22T15:01:06+09:00",
+        "title": "fix: 맑은 날 구름 전환 선명도 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/54",
+        "number": 54,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/54/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:01",
+        "at": "2026-12-22T15:01:05+09:00",
+        "title": "Merge pull request #54 from rentrella/codex/cloud-passage-contrast",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/fb532f1ae0307658b637913fdc68d20369352031",
+        "sha": "fb532f1ae030",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "15:00",
+        "at": "2026-12-22T15:00:31+09:00",
+        "title": "fix: make sunny cloud transition more visible",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/36343e2be6537ebda6cd39ed863adb29ebda07c4",
+        "sha": "36343e2be653",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:54",
+        "at": "2026-12-22T14:54:33+09:00",
+        "title": "Merge pull request #53 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e1af55f5f32fc9ca40ecccbfeae4a58d15b2b3ea",
+        "sha": "e1af55f5f32f",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:54",
+        "at": "2026-12-22T14:54:33+09:00",
+        "title": "관리자 대여·모바일 전환·분실 신고 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/53",
+        "number": 53,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/53/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:54",
+        "at": "2026-12-22T14:54:02+09:00",
+        "title": "Merge pull request #52 from rentrella/codex/admin-rental-mobile-loss",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/c343bca20dca52f01523ce60651a7e124793f2a1",
+        "sha": "c343bca20dca",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:54",
+        "at": "2026-12-22T14:54:02+09:00",
+        "title": "관리자 대여 진입 및 모바일 전환·분실 신고 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/52",
+        "number": 52,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/52/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:53",
+        "at": "2026-12-22T14:53:15+09:00",
+        "title": "fix: 본인 대여 우산의 분실 신고로 제한",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/1355933b5fc99ef7d82fe9bd28af305b404956fc",
+        "sha": "1355933b5fc9",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:53",
+        "at": "2026-12-22T14:53:15+09:00",
+        "title": "fix: 모바일 스와이프와 메인 화면 전환 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/3540b1c4de8d3e1cb12dbdf8f85265e034eb6201",
+        "sha": "3540b1c4de8d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:53",
+        "at": "2026-12-22T14:53:15+09:00",
+        "title": "feat: 관리자 화면에서 본인 우산 대여와 반납 바로가기",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/433e3471b14d4ded72fe4fe01748cc7d8c239fa1",
+        "sha": "433e3471b14d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:33",
+        "at": "2026-12-22T14:33:15+09:00",
+        "title": "학생 화면 최적화와 알림별 읽음 처리 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/51",
+        "number": 51,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/51/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:33",
+        "at": "2026-12-22T14:33:14+09:00",
+        "title": "Merge pull request #51 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/fbfccb59721e05d46b694a442a85c991903f0971",
+        "sha": "fbfccb59721e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:32",
+        "at": "2026-12-22T14:32:23+09:00",
+        "title": "Merge pull request #50 from rentrella/codex/frontend-render-read",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/d264b02af2cb4b047b34487611dfa4c3c6b82578",
+        "sha": "d264b02af2cb",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:32",
+        "at": "2026-12-22T14:32:23+09:00",
+        "title": "학생 화면 로딩과 알림 읽음 처리 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/50",
+        "number": 50,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/50/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:31",
+        "at": "2026-12-22T14:31:22+09:00",
+        "title": "fix: 알림별 읽음 저장과 문의 답변 강조 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/5f64b1344b77888205d4e45d791a273c7c645228",
+        "sha": "5f64b1344b77",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:31",
+        "at": "2026-12-22T14:31:22+09:00",
+        "title": "perf: 학생 화면 로딩 분리와 관리자 분실 신고 조회 최적화",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/50886b006a7e6b0c53741ba27b837f33562cc9c7",
+        "sha": "50886b006a7e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:31",
+        "at": "2026-12-22T14:31:22+09:00",
+        "title": "fix: 날씨 애니메이션 초기화와 화면 가시성 구독 정리",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/4f581a7f98394b2572775287e5fdfa7fb4cfa5f3",
+        "sha": "4f581a7f9839",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:02",
+        "at": "2026-12-22T14:02:24+09:00",
+        "title": "알림 읽음 및 학생·관리자 화면 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/49",
+        "number": 49,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/49/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:02",
+        "at": "2026-12-22T14:02:23+09:00",
+        "title": "Merge pull request #49 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/cbdc8424c5cfe357576930a578a48146aadc18a1",
+        "sha": "cbdc8424c5cf",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "14:01",
+        "at": "2026-12-22T14:01:40+09:00",
+        "title": "알림 읽음·문의 연결 및 학생 화면 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/48",
+        "number": 48,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/48/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:01",
+        "at": "2026-12-22T14:01:39+09:00",
+        "title": "Merge pull request #48 from rentrella/codex/frontend-flow-polish",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/acb8b22789d098fd61243b27860e5ef6f9bdc953",
+        "sha": "acb8b22789d0",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:00",
+        "at": "2026-12-22T14:00:56+09:00",
+        "title": "feat: 학생과 관리자 알림 갱신 및 문의 답변 이동 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/77d2e05d9d43e1788b99e3574ac421484c8ab4f2",
+        "sha": "77d2e05d9d43",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "14:00",
+        "at": "2026-12-22T14:00:56+09:00",
+        "title": "fix: 계정 이메일 조회와 우산 카드 상태 표시 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/f9af6e15825081b9f110baec558b0dab635be9a0",
+        "sha": "f9af6e158250",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "13:34",
+        "at": "2026-12-22T13:34:23+09:00",
+        "title": "회원 탈퇴 기능 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/47",
+        "number": 47,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/47/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "13:34",
+        "at": "2026-12-22T13:34:22+09:00",
+        "title": "Merge pull request #47 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/403366a7f4cebb970999f7ac706ac578bbcad4d8",
+        "sha": "403366a7f4ce",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "13:33",
+        "at": "2026-12-22T13:33:29+09:00",
+        "title": "Merge pull request #46 from rentrella/codex/account-withdrawal",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/2bad8ae0a5f61effe0fe4be51d57b4c8305c15aa",
+        "sha": "2bad8ae0a5f6",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "13:33",
+        "at": "2026-12-22T13:33:29+09:00",
+        "title": "회원 탈퇴 기능 연동",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/46",
+        "number": 46,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/46/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "13:32",
+        "at": "2026-12-22T13:32:19+09:00",
+        "title": "feat: 회원 탈퇴 확인창과 API 연동 추가",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/a04e20e90b08635ee7fdf00ccce013146e9f1eda",
+        "sha": "a04e20e90b08",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:29",
+        "at": "2026-12-22T12:29:59+09:00",
+        "title": "기기별 렌더링 및 알림 접근성 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/45",
+        "number": 45,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/45/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:29",
+        "at": "2026-12-22T12:29:58+09:00",
+        "title": "Merge pull request #45 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/8e638ccddd465c4747887698ab524a8079f137ec",
+        "sha": "8e638ccddd46",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:29",
+        "at": "2026-12-22T12:29:11+09:00",
+        "title": "기기별 날씨 효과 경량화 및 네트워크 복구 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/44",
+        "number": 44,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/44/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:29",
+        "at": "2026-12-22T12:29:10+09:00",
+        "title": "Merge pull request #44 from rentrella/codex/adaptive-scene-network",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/dcd5abebaaa792918b824adce96047437e04d1e1",
+        "sha": "dcd5abebaaa7",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:28",
+        "at": "2026-12-22T12:28:22+09:00",
+        "title": "feat: 메인 알림 바로가기 추가 및 헤더 그림자 제거",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/76bfab216be2e755fcd0836db879119cc9c49675",
+        "sha": "76bfab216be2",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:25",
+        "at": "2026-12-22T12:25:39+09:00",
+        "title": "fix: 네트워크 요청 제한과 연결 복구 시 데이터 갱신",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/09c84e254d4ef7f5be13cedee978190485e77e7d",
+        "sha": "09c84e254d4e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:25",
+        "at": "2026-12-22T12:25:39+09:00",
+        "title": "perf: 기기 성능에 맞춰 날씨 애니메이션 경량화",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/1755773942c0884d8320cb529df49f8b821e45d3",
+        "sha": "1755773942c0",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:12",
+        "at": "2026-12-22T12:12:59+09:00",
+        "title": "Merge pull request #43 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/22f4ea73df6cfdcf44b8e8b66ae9285c4bdf6b4f",
+        "sha": "22f4ea73df6c",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:12",
+        "at": "2026-12-22T12:12:59+09:00",
+        "title": "fix: 인증과 메인 화면 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/43",
+        "number": 43,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/43/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:12",
+        "at": "2026-12-22T12:12:32+09:00",
+        "title": "Merge pull request #42 from rentrella/codex/home-qa",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/4b35cf99dc03320d5b0f9508a4ff08de22c03fcc",
+        "sha": "4b35cf99dc03",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:12",
+        "at": "2026-12-22T12:12:32+09:00",
+        "title": "fix: 메인 화면 상태와 접근성 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/42",
+        "number": 42,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/42/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:11",
+        "at": "2026-12-22T12:11:38+09:00",
+        "title": "fix: 분실 신고 유형 선택으로 접수",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/41",
+        "number": 41,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/41/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:11",
+        "at": "2026-12-22T12:11:37+09:00",
+        "title": "Merge pull request #41 from rentrella/codex/weather-loss-ux",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e721d027b1f6c173eb8d9f88f9ec71bcd32636b3",
+        "sha": "e721d027b1f6",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:10",
+        "at": "2026-12-22T12:10:40+09:00",
+        "title": "Merge pull request #40 from rentrella/codex/auth-password-qa",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e8bd95d1504844047caadc91946c5da7c19f5a2b",
+        "sha": "e8bd95d15048",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "12:10",
+        "at": "2026-12-22T12:10:40+09:00",
+        "title": "fix: 회원가입 비밀번호 검증 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/40",
+        "number": 40,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/40/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:09",
+        "at": "2026-12-22T12:09:52+09:00",
+        "title": "test: 인증 날씨 신고 및 키보드 동작 검증",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/30d2f262821ed6ae8fc5291c5c0dd7d283cd1ab9",
+        "sha": "30d2f262821e",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:09",
+        "at": "2026-12-22T12:09:51+09:00",
+        "title": "fix: 분실 신고 유형 선택으로 접수",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/a70a5e3b96d2344bf100d364b8f2dd64cee53f6f",
+        "sha": "a70a5e3b96d2",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:09",
+        "at": "2026-12-22T12:09:51+09:00",
+        "title": "fix: 회원가입 비밀번호 검증과 인증 화면 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/ec38bd41eb717bc280ff29b0299229890f67ab66",
+        "sha": "ec38bd41eb71",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "12:09",
+        "at": "2026-12-22T12:09:51+09:00",
+        "title": "fix: 메인 강수량 표시와 탐색 및 날씨 접근성 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/519f42e06749ccfaf2f3c2980e6b571e2d31acb2",
+        "sha": "519f42e06749",
+        "source": "commit-search"
+      },
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-22",
+        "time": "12:04",
+        "at": "2026-12-22T12:04:25+09:00",
+        "title": "두더지 테마의 날씨 효과에 동작 줄이기 설정 적용",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/issues/39"
+      },
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-22",
+        "time": "12:04",
+        "at": "2026-12-22T12:04:24+09:00",
+        "title": "키보드로 우산 목록을 열면 새 화면으로 포커스가 이동하지 않음",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/issues/38"
+      },
+      {
+        "kind": "issue",
+        "event": "opened",
+        "date": "2026-12-22",
+        "time": "12:04",
+        "at": "2026-12-22T12:04:23+09:00",
+        "title": "메인 대여 상태 조회 실패 시 확인 중 문구가 계속 표시됨",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/issues/37"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "11:47",
+        "at": "2026-12-22T11:47:00+09:00",
+        "title": "perf: 메인 대여 상태 첫 렌더링 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/36",
+        "number": 36,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/36/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:46",
+        "at": "2026-12-22T11:46:59+09:00",
+        "title": "Merge pull request #36 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/d61f7fd3d430cd40b7d558da43d3485d19a6e599",
+        "sha": "d61f7fd3d430",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "11:46",
+        "at": "2026-12-22T11:46:13+09:00",
+        "title": "perf: 메인 첫 화면에 대여 상태 제공",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/35",
+        "number": 35,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/35/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:46",
+        "at": "2026-12-22T11:46:12+09:00",
+        "title": "Merge pull request #35 from rentrella/codex/home-rental-first-render",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0ad54b325f8c6ad9d450720649887f61d6ba2368",
+        "sha": "0ad54b325f8c",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:45",
+        "at": "2026-12-22T11:45:22+09:00",
+        "title": "perf: 메인 첫 화면에 대여 상태 제공",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/09ae9fe19fe5906266d5cb669a11ceaf69a55423",
+        "sha": "09ae9fe19fe5",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "11:12",
+        "at": "2026-12-22T11:12:07+09:00",
+        "title": "perf: 첫 화면 전환 사전 준비 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/34",
+        "number": 34,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/34/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:12",
+        "at": "2026-12-22T11:12:06+09:00",
+        "title": "Merge pull request #34 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0ab74c95dfb2c876a23d4f6256e36400bbca05de",
+        "sha": "0ab74c95dfb2",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "11:11",
+        "at": "2026-12-22T11:11:23+09:00",
+        "title": "perf: 첫 화면 전환과 문의 모달 사전 준비",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/33",
+        "number": 33,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/33/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:11",
+        "at": "2026-12-22T11:11:22+09:00",
+        "title": "Merge pull request #33 from rentrella/codex/first-interaction-preload",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0c891b3aa0dd055fa8bde68c4b5587b35862c311",
+        "sha": "0c891b3aa0dd",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "11:10",
+        "at": "2026-12-22T11:10:15+09:00",
+        "title": "perf: 첫 화면 전환과 문의 모달 사전 준비",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/6652ed4c953d7e9a636d2dd55d9bc1e9dc39e574",
+        "sha": "6652ed4c953d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "10:58",
+        "at": "2026-12-22T10:58:41+09:00",
+        "title": "refactor: 프론트 캐시 및 화면 로딩 개선 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/32",
+        "number": 32,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/32/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "10:58",
+        "at": "2026-12-22T10:58:40+09:00",
+        "title": "Merge pull request #32 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/aedb435fb4971d9a3f1d0339a51a942063d302e7",
+        "sha": "aedb435fb497",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "10:58",
+        "at": "2026-12-22T10:58:05+09:00",
+        "title": "refactor: 프론트 캐시·인증 동기화 및 화면 로딩 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/31",
+        "number": 31,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/31/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "10:58",
+        "at": "2026-12-22T10:58:04+09:00",
+        "title": "Merge pull request #31 from rentrella/codex/render-cache-refactor",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/822da7b1a499d4083ceac8e864af353886dc5ad7",
+        "sha": "822da7b1a499",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "10:57",
+        "at": "2026-12-22T10:57:15+09:00",
+        "title": "test: 캐시와 화면 전환 회귀 검증 추가",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/5afc74999b91e7b30d0890d6a15328b322700656",
+        "sha": "5afc74999b91",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "10:57",
+        "at": "2026-12-22T10:57:15+09:00",
+        "title": "refactor: 서버와 클라이언트 날씨 조회 통합",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/6cef9efa50abb1bf1f78db8e16f74aa805ef289e",
+        "sha": "6cef9efa50ab",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "10:57",
+        "at": "2026-12-22T10:57:15+09:00",
+        "title": "refactor: 계정 캐시와 화면별 데이터 로딩 분리",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0c8958fd0aeef7a9e744656addc54ef945552f11",
+        "sha": "0c8958fd0aee",
+        "source": "commit-search"
+      },
       {
         "kind": "pr",
         "event": "merged",
