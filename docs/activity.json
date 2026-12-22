@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-22T08:51:59.734718+00:00",
+  "updated_at": "2026-12-22T16:44:17.004674+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -940,7 +940,7 @@
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-22T08:51:43.564149+00:00",
+      "checked_at": "2026-12-22T16:43:45.803918+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -951,7 +951,18 @@
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-22T08:51:58.476314+00:00",
+      "checked_at": "2026-12-22T16:44:01.033024+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-23": {
+      "state": "indexed",
+      "checked_at": "2026-12-22T16:44:15.651006+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -962,7 +973,148 @@
     }
   },
   "days": {
+    "2026-12-23": [],
     "2026-12-22": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "23:16",
+        "at": "2026-12-22T23:16:20+09:00",
+        "title": "release: 대여·연체 상태 색상 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/70",
+        "number": 70,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/70/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "23:16",
+        "at": "2026-12-22T23:16:19+09:00",
+        "title": "Merge pull request #70 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/cdc50826a58d3b97b24ea565e16518088c6709dc",
+        "sha": "cdc50826a58d",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "23:15",
+        "at": "2026-12-22T23:15:46+09:00",
+        "title": "Merge pull request #69 from rentrella/codex/rental-status-palette-mix",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/86e9fd98c5a448c956d3aa7310f84941dfd72139",
+        "sha": "86e9fd98c5a4",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "23:15",
+        "at": "2026-12-22T23:15:46+09:00",
+        "title": "style: 대여·연체 상태 글씨 색상 조정",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/69",
+        "number": 69,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/69/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "23:15",
+        "at": "2026-12-22T23:15:10+09:00",
+        "title": "style: refine rental status text palette",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/6bba9377365a62023a07b0ee40ed19639713644f",
+        "sha": "6bba9377365a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "22:35",
+        "at": "2026-12-22T22:35:22+09:00",
+        "title": "release: 대여 상태 연두색 조정 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/68",
+        "number": 68,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/68/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "22:35",
+        "at": "2026-12-22T22:35:21+09:00",
+        "title": "Merge pull request #68 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/77dd2c9462bc9852ef2303f368015e532fdba4b8",
+        "sha": "77dd2c9462bc",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-22",
+        "time": "22:34",
+        "at": "2026-12-22T22:34:38+09:00",
+        "title": "style: 대여 중 상태를 초록빛 연두로 조정",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/67",
+        "number": 67,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/67/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "22:34",
+        "at": "2026-12-22T22:34:37+09:00",
+        "title": "Merge pull request #67 from rentrella/codex/green-rental-color",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/fb3b4a1e0ab79e909339f11a227c71e7fb3bc26b",
+        "sha": "fb3b4a1e0ab7",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-22",
+        "time": "22:33",
+        "at": "2026-12-22T22:33:01+09:00",
+        "title": "style: use fresh green for active rentals",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/f066c206c1dd3becee10687c3392128fa92465e2",
+        "sha": "f066c206c1dd",
+        "source": "commit-search"
+      },
       {
         "kind": "pr",
         "event": "merged",
