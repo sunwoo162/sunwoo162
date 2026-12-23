@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T21:58:05.248626+00:00",
+  "updated_at": "2026-12-23T23:55:35.706979+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -769,7 +769,7 @@
     },
     "2026-12-04": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:57:29.112004+00:00",
+      "checked_at": "2026-12-23T23:51:01.149173+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -779,7 +779,7 @@
     },
     "2026-12-05": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:57:40.862643+00:00",
+      "checked_at": "2026-12-23T23:51:13.656945+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -789,7 +789,7 @@
     },
     "2026-12-06": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:57:53.262270+00:00",
+      "checked_at": "2026-12-23T23:51:26.403312+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -799,7 +799,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:58:05.545401+00:00",
+      "checked_at": "2026-12-23T23:51:39.124377+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -809,7 +809,7 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:58:19.850684+00:00",
+      "checked_at": "2026-12-23T23:51:53.285147+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -819,7 +819,7 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:58:34.477526+00:00",
+      "checked_at": "2026-12-23T23:52:08.358049+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -829,7 +829,7 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:58:48.635971+00:00",
+      "checked_at": "2026-12-23T23:52:22.849711+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -839,7 +839,7 @@
     },
     "2026-12-11": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:59:01.425679+00:00",
+      "checked_at": "2026-12-23T23:52:36.280243+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -849,7 +849,7 @@
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:59:15.072959+00:00",
+      "checked_at": "2026-12-23T23:52:50.605573+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -859,7 +859,7 @@
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:59:30.410204+00:00",
+      "checked_at": "2026-12-23T23:53:06.666060+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -869,7 +869,7 @@
     },
     "2026-12-14": {
       "state": "indexed",
-      "checked_at": "2026-12-22T23:59:46.274583+00:00",
+      "checked_at": "2026-12-23T23:53:22.226661+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -879,7 +879,7 @@
     },
     "2026-12-15": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:00:01.752781+00:00",
+      "checked_at": "2026-12-23T23:53:37.229233+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -889,7 +889,7 @@
     },
     "2026-12-16": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:00:16.753808+00:00",
+      "checked_at": "2026-12-23T23:53:50.991798+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -899,7 +899,7 @@
     },
     "2026-12-17": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:00:29.049688+00:00",
+      "checked_at": "2026-12-23T23:54:02.462686+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -909,7 +909,7 @@
     },
     "2026-12-18": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:00:41.074090+00:00",
+      "checked_at": "2026-12-23T23:54:14.417599+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -919,7 +919,7 @@
     },
     "2026-12-19": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:00:53.141231+00:00",
+      "checked_at": "2026-12-23T23:54:26.469365+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -929,7 +929,7 @@
     },
     "2026-12-20": {
       "state": "indexed",
-      "checked_at": "2026-12-23T00:01:05.214928+00:00",
+      "checked_at": "2026-12-23T23:54:38.601830+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -939,51 +939,118 @@
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-23T09:55:44.604172+00:00",
+      "checked_at": "2026-12-23T23:54:52.117128+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-23T21:57:35.008314+00:00",
+      "checked_at": "2026-12-23T23:55:07.006170+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-23": {
       "state": "indexed",
-      "checked_at": "2026-12-23T21:57:49.722132+00:00",
+      "checked_at": "2026-12-23T23:55:21.667388+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-24": {
       "state": "indexed",
-      "checked_at": "2026-12-23T21:58:03.722085+00:00",
+      "checked_at": "2026-12-23T23:55:35.706872+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
-    "2026-12-24": [],
+    "2026-12-24": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "08:51",
+        "at": "2026-12-24T08:51:00+09:00",
+        "title": "가입 필수 동의 개편 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/93",
+        "number": 93,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/93/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:50",
+        "at": "2026-12-24T08:50:59+09:00",
+        "title": "Merge pull request #93 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/53345b4f1ee02f207f60daeba24959bfeec44e22",
+        "sha": "53345b4f1ee0",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "08:50",
+        "at": "2026-12-24T08:50:25+09:00",
+        "title": "가입 약관 통합 및 파손·분실 별도 동의",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/92",
+        "number": 92,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/92/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:50",
+        "at": "2026-12-24T08:50:24+09:00",
+        "title": "Merge pull request #92 from rentrella/codex/signup-damage-consent",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/eb55120dad88c72450420e99cc9e55cad5745581",
+        "sha": "eb55120dad88",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:49",
+        "at": "2026-12-24T08:49:48+09:00",
+        "title": "fix: require separate consent for umbrella damage terms",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/4010746c6f87954cee4b8d8d1ec52f00938f8211",
+        "sha": "4010746c6f87",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-23": [
       {
         "kind": "commit",
