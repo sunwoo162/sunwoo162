@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T09:56:20.215483+00:00",
+  "updated_at": "2026-12-23T17:15:06.061070+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -950,7 +950,7 @@
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-23T09:56:01.727986+00:00",
+      "checked_at": "2026-12-23T17:14:36.551024+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -961,7 +961,18 @@
     },
     "2026-12-23": {
       "state": "indexed",
-      "checked_at": "2026-12-23T09:56:18.181778+00:00",
+      "checked_at": "2026-12-23T17:14:50.747958+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-24": {
+      "state": "indexed",
+      "checked_at": "2026-12-23T17:15:04.767703+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -972,7 +983,201 @@
     }
   },
   "days": {
+    "2026-12-24": [],
     "2026-12-23": [
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:54",
+        "at": "2026-12-23T20:54:55+09:00",
+        "title": "Merge pull request #91 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/f02cc96fea9fd34e6ca4d2d0eb737211e6869110",
+        "sha": "f02cc96fea9f",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-23",
+        "time": "20:54",
+        "at": "2026-12-23T20:54:55+09:00",
+        "title": "회원가입 약관 개편 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/91",
+        "number": 91,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/91/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-23",
+        "time": "20:54",
+        "at": "2026-12-23T20:54:21+09:00",
+        "title": "회원가입 이용약관 및 개인정보 동의 개편",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/90",
+        "number": 90,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/90/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:54",
+        "at": "2026-12-23T20:54:20+09:00",
+        "title": "Merge pull request #90 from rentrella/codex/signup-policies-dev",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/3cf9847c9629aebf3ec473d9013318e391255a84",
+        "sha": "3cf9847c9629",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:53",
+        "at": "2026-12-23T20:53:46+09:00",
+        "title": "feat: separate signup terms and privacy consent",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/6302024b9a16b0485f3b3b48474e226aa018c984",
+        "sha": "6302024b9a16",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:10",
+        "at": "2026-12-23T20:10:40+09:00",
+        "title": "Merge pull request #87 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/6de2d0219c20d34f7b9dbfc750f6d905a8426394",
+        "sha": "6de2d0219c20",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-23",
+        "time": "20:10",
+        "at": "2026-12-23T20:10:40+09:00",
+        "title": "알림 수동 읽음 처리 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/87",
+        "number": 87,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/87/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:09",
+        "at": "2026-12-23T20:09:57+09:00",
+        "title": "Merge pull request #86 from rentrella/codex/manual-notification-read",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/bccbf2bb59686aae0d78bec929139545721a870a",
+        "sha": "bccbf2bb5968",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-23",
+        "time": "20:09",
+        "at": "2026-12-23T20:09:57+09:00",
+        "title": "알림 읽음 처리를 사용자 클릭으로 변경",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/86",
+        "number": 86,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/86/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "20:09",
+        "at": "2026-12-23T20:09:17+09:00",
+        "title": "fix: mark notifications read only on explicit action",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/a1adea4512b2a78251ef78beeb138e9e504e9601",
+        "sha": "a1adea4512b2",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "19:45",
+        "at": "2026-12-23T19:45:29+09:00",
+        "title": "Merge pull request #84 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/32a13e3240cbd4bf74af23103c4f0b8124cd033a",
+        "sha": "32a13e3240cb",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-23",
+        "time": "19:44",
+        "at": "2026-12-23T19:44:54+09:00",
+        "title": "알림 내역 보강 및 UI 그림자 정리",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/85",
+        "number": 85,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/85/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "19:44",
+        "at": "2026-12-23T19:44:53+09:00",
+        "title": "Merge pull request #85 from rentrella/codex/notification-history-dev",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/58eed22d8219a9602da8d23f5a74fe779083a0c0",
+        "sha": "58eed22d8219",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-23",
+        "time": "19:43",
+        "at": "2026-12-23T19:43:57+09:00",
+        "title": "feat: show API-backed notification history and flatten UI surfaces",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/80e09fedab6ad4991b7dd8e3837c1acd8273ef53",
+        "sha": "80e09fedab6a",
+        "source": "commit-search"
+      },
       {
         "kind": "pr",
         "event": "merged",
