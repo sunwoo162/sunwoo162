@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-23T23:55:35.706979+00:00",
+  "updated_at": "2026-12-24T02:36:54.924109+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -949,37 +949,332 @@
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-23T23:55:07.006170+00:00",
+      "checked_at": "2026-12-24T02:36:17.861730+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-23": {
       "state": "indexed",
-      "checked_at": "2026-12-23T23:55:21.667388+00:00",
+      "checked_at": "2026-12-24T02:36:37.736945+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-24": {
       "state": "indexed",
-      "checked_at": "2026-12-23T23:55:35.706872+00:00",
+      "checked_at": "2026-12-24T02:36:53.020385+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
     "2026-12-24": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "11:14",
+        "at": "2026-12-24T11:14:01+09:00",
+        "title": "배포: 마이페이지 스크롤과 초기 표시 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/101",
+        "number": 101,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/101/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "11:14",
+        "at": "2026-12-24T11:14:00+09:00",
+        "title": "Merge pull request #101 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/3e29aa6c6cd9fb277ff6f535f644c4b4213b7f04",
+        "sha": "3e29aa6c6cd9",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "11:13",
+        "at": "2026-12-24T11:13:16+09:00",
+        "title": "마이페이지 스크롤 모서리 및 초기 표시 개선",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/100",
+        "number": 100,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/100/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "11:13",
+        "at": "2026-12-24T11:13:15+09:00",
+        "title": "Merge pull request #100 from rentrella/codex/account-layout-performance",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/769c872babead01062171a01c7b14f8243d5d9ab",
+        "sha": "769c872babea",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "11:11",
+        "at": "2026-12-24T11:11:57+09:00",
+        "title": "test: expect the normal inquiry border after highlight",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/b23ee41bf3feaf2e051af86477f6e215932fdf03",
+        "sha": "b23ee41bf3fe",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "11:11",
+        "at": "2026-12-24T11:11:16+09:00",
+        "title": "fix: keep account panels rounded and remove loading dependencies",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/50624ac8121a88495a89feed5620f700d16594df",
+        "sha": "50624ac8121a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "10:58",
+        "at": "2026-12-24T10:58:11+09:00",
+        "title": "배포: 학생 화면 우산함 상태 및 자동 닫힘 타이머",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/99",
+        "number": 99,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/99/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:58",
+        "at": "2026-12-24T10:58:10+09:00",
+        "title": "Merge pull request #99 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/98946e6a1dc4ebc2677f82b4e2399815f6437e79",
+        "sha": "98946e6a1dc4",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:57",
+        "at": "2026-12-24T10:57:30+09:00",
+        "title": "Merge pull request #98 from rentrella/codex/student-slot-countdown",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/c21d6e01e8435a5865bedef0373ab601d3d4c471",
+        "sha": "c21d6e01e843",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "10:57",
+        "at": "2026-12-24T10:57:30+09:00",
+        "title": "우산함 열림 및 자동 닫힘 상태 표시",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/98",
+        "number": 98,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/98/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:56",
+        "at": "2026-12-24T10:56:38+09:00",
+        "title": "feat: show umbrella door progress and countdown",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/273641a6be832b7a1fd070dd324b0f2e3bdc85f3",
+        "sha": "273641a6be83",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "10:24",
+        "at": "2026-12-24T10:24:33+09:00",
+        "title": "알림 삭제 속도 개선 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/97",
+        "number": 97,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/97/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:24",
+        "at": "2026-12-24T10:24:32+09:00",
+        "title": "Merge pull request #97 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/d38474f9e5fa74d9b08f910a8e6ce0f1cc950f85",
+        "sha": "d38474f9e5fa",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "10:23",
+        "at": "2026-12-24T10:23:57+09:00",
+        "title": "읽은 알림 즉시 숨김과 카드 호버 제거",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/96",
+        "number": 96,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/96/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:23",
+        "at": "2026-12-24T10:23:56+09:00",
+        "title": "Merge pull request #96 from rentrella/codex/instant-alert-deletion",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/c6f49e51604b15f41aa7d6711cc613216c7a59f6",
+        "sha": "c6f49e51604b",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "10:23",
+        "at": "2026-12-24T10:23:02+09:00",
+        "title": "fix: remove read alerts from the list immediately",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e7594fa177629af360a3d44fac22614883acc474",
+        "sha": "e7594fa17762",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:57",
+        "at": "2026-12-24T08:57:34+09:00",
+        "title": "Merge pull request #95 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e4595b745d8a63dc06fc60d0d80bf16aa83d700f",
+        "sha": "e4595b745d8a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "08:57",
+        "at": "2026-12-24T08:57:34+09:00",
+        "title": "알림 카드 읽음 및 문의 접수 표시 배포",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/95",
+        "number": 95,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/95/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:56",
+        "at": "2026-12-24T08:56:59+09:00",
+        "title": "Merge pull request #94 from rentrella/codex/notification-cards-dev",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/89e9aa98e72c740261d51288c4313c8245e0d801",
+        "sha": "89e9aa98e72c",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-24",
+        "time": "08:56",
+        "at": "2026-12-24T08:56:59+09:00",
+        "title": "알림 카드 읽음 표시와 문의 접수 카드 수정",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/94",
+        "number": 94,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/94/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-24",
+        "time": "08:56",
+        "at": "2026-12-24T08:56:21+09:00",
+        "title": "fix: mark notifications read by clicking cards",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/10b85596f593ba1f55bee6a357164f12d3905a44",
+        "sha": "10b85596f593",
+        "source": "commit-search"
+      },
       {
         "kind": "pr",
         "event": "merged",
