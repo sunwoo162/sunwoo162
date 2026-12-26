@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-26T20:52:06.868143+00:00",
+  "updated_at": "2026-12-26T23:04:35.176968+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -799,7 +799,7 @@
     },
     "2026-12-07": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:33:20.747036+00:00",
+      "checked_at": "2026-12-26T23:00:02.628683+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -809,7 +809,7 @@
     },
     "2026-12-08": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:33:34.247945+00:00",
+      "checked_at": "2026-12-26T23:00:16.565506+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -819,7 +819,7 @@
     },
     "2026-12-09": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:33:48.853282+00:00",
+      "checked_at": "2026-12-26T23:00:31.071220+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -829,7 +829,7 @@
     },
     "2026-12-10": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:34:02.877728+00:00",
+      "checked_at": "2026-12-26T23:00:45.053061+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -839,7 +839,7 @@
     },
     "2026-12-11": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:34:15.839985+00:00",
+      "checked_at": "2026-12-26T23:00:58.155788+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -849,7 +849,7 @@
     },
     "2026-12-12": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:34:29.251321+00:00",
+      "checked_at": "2026-12-26T23:01:12.122711+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -859,7 +859,7 @@
     },
     "2026-12-13": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:34:44.018166+00:00",
+      "checked_at": "2026-12-26T23:01:27.125976+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -869,7 +869,7 @@
     },
     "2026-12-14": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:34:59.071243+00:00",
+      "checked_at": "2026-12-26T23:01:43.289807+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -879,7 +879,7 @@
     },
     "2026-12-15": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:35:14.194120+00:00",
+      "checked_at": "2026-12-26T23:01:58.327801+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -889,7 +889,7 @@
     },
     "2026-12-16": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:35:28.009403+00:00",
+      "checked_at": "2026-12-26T23:02:12.447828+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -899,7 +899,7 @@
     },
     "2026-12-17": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:35:39.689784+00:00",
+      "checked_at": "2026-12-26T23:02:24.376273+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -909,7 +909,7 @@
     },
     "2026-12-18": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:35:51.348232+00:00",
+      "checked_at": "2026-12-26T23:02:36.552569+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -919,7 +919,7 @@
     },
     "2026-12-19": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:36:03.002808+00:00",
+      "checked_at": "2026-12-26T23:02:48.530094+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -929,7 +929,7 @@
     },
     "2026-12-20": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:36:14.691243+00:00",
+      "checked_at": "2026-12-26T23:03:00.462241+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -939,7 +939,7 @@
     },
     "2026-12-21": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:36:27.568331+00:00",
+      "checked_at": "2026-12-26T23:03:13.454984+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -949,7 +949,7 @@
     },
     "2026-12-22": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:36:41.964837+00:00",
+      "checked_at": "2026-12-26T23:03:28.317098+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -959,7 +959,7 @@
     },
     "2026-12-23": {
       "state": "indexed",
-      "checked_at": "2026-12-25T23:36:59.173842+00:00",
+      "checked_at": "2026-12-26T23:03:45.234874+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -969,47 +969,43 @@
     },
     "2026-12-24": {
       "state": "indexed",
-      "checked_at": "2026-12-26T09:54:11.332053+00:00",
+      "checked_at": "2026-12-26T23:03:58.927442+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-25": {
       "state": "indexed",
-      "checked_at": "2026-12-26T20:51:42.091219+00:00",
+      "checked_at": "2026-12-26T23:04:11.706468+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-26": {
       "state": "indexed",
-      "checked_at": "2026-12-26T20:51:53.807852+00:00",
+      "checked_at": "2026-12-26T23:04:23.498726+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     },
     "2026-12-27": {
       "state": "indexed",
-      "checked_at": "2026-12-26T20:52:05.645381+00:00",
+      "checked_at": "2026-12-26T23:04:35.176885+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
-      "branch_scan": "public owned repositories, max 20 branches each"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
     }
   },
   "days": {
