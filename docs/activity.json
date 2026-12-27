@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-27T14:34:29.967631+00:00",
+  "updated_at": "2026-12-27T19:44:28.383884+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -990,7 +990,7 @@
     },
     "2026-12-26": {
       "state": "indexed",
-      "checked_at": "2026-12-27T14:34:16.825607+00:00",
+      "checked_at": "2026-12-27T19:44:00.017793+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1001,7 +1001,18 @@
     },
     "2026-12-27": {
       "state": "indexed",
-      "checked_at": "2026-12-27T14:34:28.787530+00:00",
+      "checked_at": "2026-12-27T19:44:13.965522+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-28": {
+      "state": "indexed",
+      "checked_at": "2026-12-27T19:44:26.848534+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1012,6 +1023,184 @@
     }
   },
   "days": {
+    "2026-12-28": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "03:20",
+        "at": "2026-12-28T03:20:12+09:00",
+        "title": "두더지 마을 UI 운영 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/105",
+        "number": 105,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/105/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "03:20",
+        "at": "2026-12-28T03:20:11+09:00",
+        "title": "Merge pull request #105 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0b570669acd1efea0a4b4e085bfc2c48659b985f",
+        "sha": "0b570669acd1",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "03:19",
+        "at": "2026-12-28T03:19:05+09:00",
+        "title": "Merge pull request #104 from rentrella/codex/burrow-ui",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/9d18a1ee1faaf5954cd39abfd28786c4bbee51e6",
+        "sha": "9d18a1ee1faa",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "03:19",
+        "at": "2026-12-28T03:19:05+09:00",
+        "title": "두더지 테마 UI를 우산 마을로 통합",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/104",
+        "number": 104,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/104/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "03:16",
+        "at": "2026-12-28T03:16:45+09:00",
+        "title": "design: 수첩 지면과 탭 전환 정리",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/e563c51054a40c9fa2e727ec13f6591534ad3328",
+        "sha": "e563c51054a4",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "03:15",
+        "at": "2026-12-28T03:15:38+09:00",
+        "title": "design: 두더지 테마 화면을 우산 마을로 연결",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/9f2db5f186ea23faa061e295b8fe124e68269f43",
+        "sha": "9f2db5f186ea",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "02:30",
+        "at": "2026-12-28T02:30:52+09:00",
+        "title": "Merge pull request #103 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/4a1febc3bacced65eb0969e5d9e1d52972297f4b",
+        "sha": "4a1febc3bacc",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "02:30",
+        "at": "2026-12-28T02:30:52+09:00",
+        "title": "두더지 테마 운영 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/103",
+        "number": 103,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/103/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "02:29",
+        "at": "2026-12-28T02:29:27+09:00",
+        "title": "두더지 테마를 서비스 전 화면에 적용",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/102",
+        "number": 102,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/102/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "02:29",
+        "at": "2026-12-28T02:29:26+09:00",
+        "title": "Merge pull request #102 from rentrella/codex/mole-theme-everywhere",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/0d4635480d668585038ea5d2b332cf46fc042578",
+        "sha": "0d4635480d66",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "02:27",
+        "at": "2026-12-28T02:27:49+09:00",
+        "title": "fix: 두더지 테마를 알림 팝업에도 적용",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/b87655e42e666e98a8bc6a5bb33e619b815eabe3",
+        "sha": "b87655e42e66",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "02:24",
+        "at": "2026-12-28T02:24:49+09:00",
+        "title": "fix: 두더지 테마에서 읽지 않은 알림 배경 구분",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/b09a86eb8aa582b1e82b9c876a7b6c36e791629c",
+        "sha": "b09a86eb8aa5",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "02:23",
+        "at": "2026-12-28T02:23:55+09:00",
+        "title": "feat: 두더지 테마를 서비스 전 화면에 적용",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/4a480351febdbeb88ad4d9fbb3ad25dfa3348e1f",
+        "sha": "4a480351febd",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-27": [],
     "2026-12-26": [],
     "2026-12-25": [],
