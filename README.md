@@ -4,7 +4,7 @@
 
 | 시간(KST) | 종류 | 작업 | 저장소 |
 |:--:|:--|:--|:--|
-| 08:16 | PR | [대여 중에는 두더지가 마우스를 보지 않게 되돌림 (opened)](https://github.com/rentrella/frontend/pull/106) | rentrella/frontend |
+| 08:16 | PR | [두더지 홈을 한 화면에 맞추고 마이페이지와 테마 전환을 고침 (opened)](https://github.com/rentrella/frontend/pull/106) | rentrella/frontend |
 | 03:20 | PR | [두더지 마을 UI 운영 반영 (opened/merged)](https://github.com/rentrella/frontend/pull/105) | rentrella/frontend |
 | 03:20 | Commit | [Merge pull request #105 from rentrella/devleop](https://github.com/rentrella/frontend/commit/0b570669acd1efea0a4b4e085bfc2c48659b985f) | rentrella/frontend |
 | 03:19 | Commit | [Merge pull request #104 from rentrella/codex/burrow-ui](https://github.com/rentrella/frontend/commit/9d18a1ee1faaf5954cd39abfd28786c4bbee51e6) | rentrella/frontend |

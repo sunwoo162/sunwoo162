@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-27T23:19:18.677294+00:00",
+  "updated_at": "2026-12-27T23:50:32.559466+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -989,33 +989,36 @@
     },
     "2026-12-26": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:18:53.679341+00:00",
+      "checked_at": "2026-12-27T23:50:05.870778+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-27": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:19:06.140574+00:00",
+      "checked_at": "2026-12-27T23:50:18.573983+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-28": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:19:18.677204+00:00",
+      "checked_at": "2026-12-27T23:50:31.353487+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
@@ -1026,7 +1029,7 @@
         "date": "2026-12-28",
         "time": "08:16",
         "at": "2026-12-28T08:16:20+09:00",
-        "title": "대여 중에는 두더지가 마우스를 보지 않게 되돌림",
+        "title": "두더지 홈을 한 화면에 맞추고 마이페이지와 테마 전환을 고침",
         "repo": "rentrella/frontend",
         "url": "https://github.com/rentrella/frontend/pull/106",
         "number": 106,
