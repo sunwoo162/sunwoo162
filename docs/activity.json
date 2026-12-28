@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-27T23:50:32.559466+00:00",
+  "updated_at": "2026-12-28T06:24:08.629502+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -989,7 +989,7 @@
     },
     "2026-12-26": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:50:05.870778+00:00",
+      "checked_at": "2026-12-28T06:23:37.296723+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1000,7 +1000,7 @@
     },
     "2026-12-27": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:50:18.573983+00:00",
+      "checked_at": "2026-12-28T06:23:52.339247+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1011,7 +1011,7 @@
     },
     "2026-12-28": {
       "state": "indexed",
-      "checked_at": "2026-12-27T23:50:31.353487+00:00",
+      "checked_at": "2026-12-28T06:24:06.812928+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1025,19 +1025,177 @@
     "2026-12-28": [
       {
         "kind": "pr",
-        "event": "opened",
+        "event": "merged",
         "date": "2026-12-28",
-        "time": "08:16",
-        "at": "2026-12-28T08:16:20+09:00",
+        "time": "09:58",
+        "at": "2026-12-28T09:58:45+09:00",
+        "title": "두더지 테마 로고 통일 운영 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/111",
+        "number": 111,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/111/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:58",
+        "at": "2026-12-28T09:58:44+09:00",
+        "title": "Merge pull request #111 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/ee45d830a0cd52020d03571879ad61c173711f23",
+        "sha": "ee45d830a0cd",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "09:58",
+        "at": "2026-12-28T09:58:10+09:00",
+        "title": "두더지 테마 로고와 메뉴를 통일하고 신고 버튼 테두리를 없앰",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/110",
+        "number": 110,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/110/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:58",
+        "at": "2026-12-28T09:58:09+09:00",
+        "title": "Merge pull request #110 from rentrella/fix/loss-button-border",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/cf58d822190aa6c3dbb86a9176afcbd748195184",
+        "sha": "cf58d822190a",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "09:32",
+        "at": "2026-12-28T09:32:12+09:00",
+        "title": "호버 효과 정리 운영 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/109",
+        "number": 109,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/109/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:32",
+        "at": "2026-12-28T09:32:11+09:00",
+        "title": "Merge pull request #109 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/74c2525fb4ff5036a0d212b67879dfb35d843a62",
+        "sha": "74c2525fb4ff",
+        "source": "commit-search"
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:31",
+        "at": "2026-12-28T09:31:37+09:00",
+        "title": "Merge pull request #108 from rentrella/fix/less-hover",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/b7d490cdddb7ea6deff92e755d55030e88abd5a1",
+        "sha": "b7d490cdddb7",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "09:31",
+        "at": "2026-12-28T09:31:37+09:00",
+        "title": "버튼과 탭의 호버 효과를 걷어냄",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/108",
+        "number": 108,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/108/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "09:26",
+        "at": "2026-12-28T09:26:02+09:00",
+        "title": "두더지 홈과 마이페이지 개선 운영 반영",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/pull/107",
+        "number": 107,
+        "status": "merged",
+        "commits_url": "https://github.com/rentrella/frontend/pull/107/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:26",
+        "at": "2026-12-28T09:26:01+09:00",
+        "title": "Merge pull request #107 from rentrella/devleop",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/477c00b83e9b38a7bc39fb132f903e57ccedf4ac",
+        "sha": "477c00b83e9b",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-28",
+        "time": "09:18",
+        "at": "2026-12-28T09:18:35+09:00",
         "title": "두더지 홈을 한 화면에 맞추고 마이페이지와 테마 전환을 고침",
         "repo": "rentrella/frontend",
         "url": "https://github.com/rentrella/frontend/pull/106",
         "number": 106,
-        "status": "open",
+        "status": "merged",
         "commits_url": "https://github.com/rentrella/frontend/pull/106/commits",
         "events": [
-          "opened"
+          "opened",
+          "merged"
         ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-28",
+        "time": "09:18",
+        "at": "2026-12-28T09:18:34+09:00",
+        "title": "Merge pull request #106 from rentrella/fix/mole-gaze",
+        "repo": "rentrella/frontend",
+        "url": "https://github.com/rentrella/frontend/commit/dcf6d8ddfb25bf06d192eb0e02a28bc35d9df723",
+        "sha": "dcf6d8ddfb25",
+        "source": "commit-search"
       },
       {
         "kind": "pr",
