@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T02:41:25.467241+00:00",
+  "updated_at": "2026-12-29T09:31:10.537385+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -1001,33 +1001,36 @@
     },
     "2026-12-27": {
       "state": "indexed",
-      "checked_at": "2026-12-29T02:40:57.930764+00:00",
+      "checked_at": "2026-12-29T09:30:40.730570+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-28": {
       "state": "indexed",
-      "checked_at": "2026-12-29T02:41:11.582945+00:00",
+      "checked_at": "2026-12-29T09:30:54.979485+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     },
     "2026-12-29": {
       "state": "indexed",
-      "checked_at": "2026-12-29T02:41:25.467156+00:00",
+      "checked_at": "2026-12-29T09:31:09.098411+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
       ],
       "notes": [],
-      "commit_scope": "GitHub commit-search index (not all unmerged branches)"
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
