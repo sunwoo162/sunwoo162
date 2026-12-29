@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T09:31:10.537385+00:00",
+  "updated_at": "2026-12-29T17:58:49.525747+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -1012,7 +1012,7 @@
     },
     "2026-12-28": {
       "state": "indexed",
-      "checked_at": "2026-12-29T09:30:54.979485+00:00",
+      "checked_at": "2026-12-29T17:58:19.843139+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1023,7 +1023,18 @@
     },
     "2026-12-29": {
       "state": "indexed",
-      "checked_at": "2026-12-29T09:31:09.098411+00:00",
+      "checked_at": "2026-12-29T17:58:35.007295+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2026-12-30": {
+      "state": "indexed",
+      "checked_at": "2026-12-29T17:58:47.972436+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1034,6 +1045,7 @@
     }
   },
   "days": {
+    "2026-12-30": [],
     "2026-12-29": [
       {
         "kind": "pr",
