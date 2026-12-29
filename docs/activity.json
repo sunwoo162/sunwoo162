@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2026-12-29T17:58:49.525747+00:00",
+  "updated_at": "2026-12-29T23:35:03.125864+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -1012,7 +1012,7 @@
     },
     "2026-12-28": {
       "state": "indexed",
-      "checked_at": "2026-12-29T17:58:19.843139+00:00",
+      "checked_at": "2026-12-29T23:34:33.568455+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1023,7 +1023,7 @@
     },
     "2026-12-29": {
       "state": "indexed",
-      "checked_at": "2026-12-29T17:58:35.007295+00:00",
+      "checked_at": "2026-12-29T23:34:48.531429+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1034,7 +1034,7 @@
     },
     "2026-12-30": {
       "state": "indexed",
-      "checked_at": "2026-12-29T17:58:47.972436+00:00",
+      "checked_at": "2026-12-29T23:35:01.854045+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1045,7 +1045,82 @@
     }
   },
   "days": {
-    "2026-12-30": [],
+    "2026-12-30": [
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-30",
+        "time": "08:22",
+        "at": "2026-12-30T08:22:00+09:00",
+        "title": "feat: 팀 홈과 설정 및 앱 목록에 서버 사용량과 한도 표시",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/232",
+        "number": 232,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/232/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-30",
+        "time": "08:21",
+        "at": "2026-12-30T08:21:58+09:00",
+        "title": "feat: 팀 홈과 설정 및 앱 목록에 서버 사용량과 한도 표시 (#232)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/d0387d5b0172d0b004400f42e9db545947aac7f3",
+        "sha": "d0387d5b0172",
+        "source": "commit-search"
+      },
+      {
+        "kind": "pr",
+        "event": "closed",
+        "date": "2026-12-30",
+        "time": "08:03",
+        "at": "2026-12-30T08:03:11+09:00",
+        "title": "refactor: 클라이언트 공통 구조와 학생 화면 상태 관리 정리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/230",
+        "number": 230,
+        "status": "closed",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/230/commits",
+        "events": [
+          "closed"
+        ]
+      },
+      {
+        "kind": "pr",
+        "event": "merged",
+        "date": "2026-12-30",
+        "time": "08:02",
+        "at": "2026-12-30T08:02:23+09:00",
+        "title": "refactor: 팀과 자원 화면의 조회 상태 및 검증 로직 분리",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/231",
+        "number": 231,
+        "status": "merged",
+        "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/231/commits",
+        "events": [
+          "opened",
+          "merged"
+        ]
+      },
+      {
+        "kind": "commit",
+        "event": "committed",
+        "date": "2026-12-30",
+        "time": "08:02",
+        "at": "2026-12-30T08:02:22+09:00",
+        "title": "refactor: 팀과 자원 화면의 조회 상태 및 검증 로직 분리 (#231)",
+        "repo": "GSMSV/GSMSV-Client-V2",
+        "url": "https://github.com/GSMSV/GSMSV-Client-V2/commit/1eed70aa4baf84edc98ec2096e863699f7254f7c",
+        "sha": "1eed70aa4baf",
+        "source": "commit-search"
+      }
+    ],
     "2026-12-29": [
       {
         "kind": "pr",
@@ -1057,7 +1132,7 @@
         "repo": "GSMSV/GSMSV-Client-V2",
         "url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/230",
         "number": 230,
-        "status": "open",
+        "status": "closed",
         "commits_url": "https://github.com/GSMSV/GSMSV-Client-V2/pull/230/commits",
         "events": [
           "opened"
