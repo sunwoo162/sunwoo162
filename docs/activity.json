@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-01T08:15:19.357798+00:00",
+  "updated_at": "2027-01-01T16:46:12.608742+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -1042,7 +1042,7 @@
     },
     "2026-12-31": {
       "state": "indexed",
-      "checked_at": "2027-01-01T08:15:06.147723+00:00",
+      "checked_at": "2027-01-01T16:45:46.624209+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1053,7 +1053,7 @@
     },
     "2027-01-01": {
       "state": "indexed",
-      "checked_at": "2027-01-01T08:15:17.955373+00:00",
+      "checked_at": "2027-01-01T16:45:58.806911+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1061,9 +1061,23 @@
       "notes": [],
       "commit_scope": "GitHub commit-search index (not all unmerged branches)",
       "branch_scan": "public owned repositories, max 20 branches each"
+    },
+    "2027-01-02": {
+      "state": "limited",
+      "checked_at": "2027-01-01T16:46:11.157166+00:00",
+      "sources": [
+        "github-commit-search",
+        "github-issue-search"
+      ],
+      "notes": [
+        "커밋 (검색 결과 제한/불완전)"
+      ],
+      "commit_scope": "GitHub commit-search index (not all unmerged branches)",
+      "branch_scan": "public owned repositories, max 20 branches each"
     }
   },
   "days": {
+    "2027-01-02": [],
     "2027-01-01": [],
     "2026-12-31": [],
     "2026-12-30": [
