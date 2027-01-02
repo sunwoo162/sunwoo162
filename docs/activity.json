@@ -1,7 +1,7 @@
 {
   "user": "sunwoo162",
   "timezone": "Asia/Seoul",
-  "updated_at": "2027-01-02T03:28:19.249916+00:00",
+  "updated_at": "2027-01-02T11:27:49.375369+00:00",
   "coverage": {
     "2026-10-16": {
       "state": "indexed",
@@ -1039,7 +1039,7 @@
     },
     "2026-12-31": {
       "state": "indexed",
-      "checked_at": "2027-01-02T03:27:54.328208+00:00",
+      "checked_at": "2027-01-02T11:27:23.593571+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1050,7 +1050,7 @@
     },
     "2027-01-01": {
       "state": "indexed",
-      "checked_at": "2027-01-02T03:28:06.225063+00:00",
+      "checked_at": "2027-01-02T11:27:35.889949+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
@@ -1061,7 +1061,7 @@
     },
     "2027-01-02": {
       "state": "indexed",
-      "checked_at": "2027-01-02T03:28:18.006238+00:00",
+      "checked_at": "2027-01-02T11:27:47.978932+00:00",
       "sources": [
         "github-commit-search",
         "github-issue-search"
